@@ -1,12 +1,30 @@
 {
   "spaceNews": [
     {
+      "title": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+      "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
+      "pubDate": "2026-11-28T19:17:04.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127_Cygnus_NG-25.jpeg",
+      "author": "Will Robinson-Smith",
+      "excerpt": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
+      "source": "Spaceflight Now"
+    },
+    {
       "title": "Live coverage: SpaceX to launch satellites for U.S. Space Force’s data network",
       "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
       "pubDate": "2026-11-28T14:05:09.000Z",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/04/20260414-Falcon-9-File.jpg",
       "author": "Will Robinson-Smith",
       "excerpt": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled during a window that opens at 8:39 p.m. PST / 11:39 p.m. EST on Nov. 28 (0439 UTC on Nov. 29).",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "Rocket Lab Electron launch marks new record for small-lift rocket",
+      "link": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/",
+      "pubDate": "2026-11-28T10:11:47.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261127-Night-Owls-Never-Sleep.jpg",
+      "author": "Will Robinson-Smith",
+      "excerpt": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
       "source": "Spaceflight Now"
     },
     {
@@ -469,15 +487,6 @@
       "source": "SpaceNews"
     },
     {
-      "title": "Vulcan failure investigation focuses on ‘inadequate fuel supply’ to booster engines",
-      "link": "https://spaceflightnow.com/2026/11/18/vulcan-failure-investigation-focuses-on-inadequate-fuel-supply-to-booster-engines/",
-      "pubDate": "2026-11-18T21:11:37.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261118-Vulcan-Wide.jpg",
-      "author": "Houston Harwood",
-      "excerpt": "United Launch Alliance said Wednesday that a preliminary review of flight data points to an inadequate supply of fuel to the Blue Origin-manufactured engines of its Vulcan rocket, rather than a problem with the engines themselves, as the reason Sunday's launch fell short of orbit with 40 Amazon Leo internet satellites ",
-      "source": "Spaceflight Now"
-    },
-    {
       "title": "All Points Logistics Announces Partnership with Expeditors for Space Prep Logistics Center at Kennedy Space Center",
       "link": "https://spacenews.com/all-points-logistics-announces-partnership-with-expeditors-for-space-prep-logistics-center-at-kennedy-space-center/",
       "pubDate": "2026-11-18T20:31:51.000Z",
@@ -485,15 +494,6 @@
       "author": "All Points Logistics",
       "excerpt": "MERRITT ISLAND, FL, November 18, 2026 — All Points Logistics has announced a partnership with Expeditors International of Washington, Inc. (NYSE: EXPD) to serve as the exclusive logistics provider for […] The post All Points Logistics Announces Partnership with Expeditors for Space Prep Logistics Center at Kennedy Spac",
       "source": "SpaceNews"
-    },
-    {
-      "title": "NASA’s Voyager 1 is one light-day from Earth",
-      "link": "https://spaceflightnow.com/2026/11/18/nasas-voyager-1-is-one-light-day-from-earth/",
-      "pubDate": "2026-11-18T17:46:40.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261118-Voyager.jpg",
-      "author": "Houston Harwood",
-      "excerpt": "NASA's Voyager 1 spacecraft became the first human-made object to reach a distance of one light-day from Earth early Wednesday, crossing the threshold at 5:16:07 a.m. EST (10:16:07 UTC) as it sped away from the sun at nearly 38,000 mph.",
-      "source": "Spaceflight Now"
     },
     {
       "title": "Origami and solar arrays",
@@ -860,30 +860,57 @@
   ],
   "nytNews": [
     {
-      "title": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
-      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-      "pubDate": "2026-11-28T16:22:55.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28syria-prisoner-01-bflz/28syria-prisoner-01-bflz-mediumSquareAt3X.jpg",
-      "author": "Raja Abdulrahim",
-      "excerpt": "Ahmed al-Shalh expected to perish in Sednaya prison. Abruptly released after a decade, he reveled in marriage and fatherhood but struggled to shake his ghosts.",
+      "title": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+      "link": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+      "pubDate": "2026-11-28T21:49:44.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28ISRAEL-ARAB-PARTY-bpcj/28ISRAEL-ARAB-PARTY-bpcj-mediumSquareAt3X.jpg",
+      "author": "Aaron Boxerman",
+      "excerpt": "Prime Minister Benjamin Netanyahu of Israel said he would give Gadi Eisenkot, the man trying to oust him, a first turn as prime minister if they formed a government together.",
       "source": "NYT"
     },
     {
-      "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
-      "link": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
-      "pubDate": "2026-11-28T14:48:44.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/magazine/06mag-interview-pascal-05/06mag-interview-pascal-05-mediumSquareAt3X.jpg",
-      "author": "Lulu Garcia-Navarro",
-      "excerpt": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.",
+      "title": "A Big Bookstore Arrives Near a Shop on the Corner. This Isn’t a Movie.",
+      "link": "https://www.nytimes.com/2026/11/28/nyregion/small-bookstore-barnes-and-noble.html",
+      "pubDate": "2026-11-28T20:51:18.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/28/nyregion/28met-bookstores-battle/28met-bookstores-battle-mediumSquareAt3X.jpg",
+      "author": "Nate Schweber",
+      "excerpt": "In a scenario straight out of “You’ve Got Mail,” a Barnes & Noble opened across from an indie bookstore. Some readers are rejoicing.",
+      "source": "NYT"
+    },
+    {
+      "title": "Macy’s Thanksgiving Day Parade Hits 100 (Give or Take a Couple of Days)",
+      "link": "https://www.nytimes.com/2026/11/28/nyregion/macys-thanksgiving-day-parade-100-nyc.html",
+      "pubDate": "2026-11-28T20:30:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/28/28met-parade-visual-28641-cover/28met-parade-visual-28641-cover-mediumSquareAt3X.jpg",
+      "author": "Vincent Alban For The New York Times and Maia Coleman",
+      "excerpt": "Severe weather bumped the parade from its usual schedule, but Saturday’s procession went smoothly.",
+      "source": "NYT"
+    },
+    {
+      "title": "Black Friday Shoppers Spend Big on Tech Despite Tight Budgets",
+      "link": "https://www.nytimes.com/2026/11/28/business/black-friday-shopping.html",
+      "pubDate": "2026-11-28T20:25:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28biz-black-friday-data-vztm/28biz-black-friday-data-vztm-mediumSquareAt3X.jpg",
+      "author": "Kim Bhasin",
+      "excerpt": "Sales rose 5.8 percent this year, with gains both online and in stores. “Consumers are indeed out there shopping,” Mastercard’s chief economist said.",
       "source": "NYT"
     },
     {
       "title": "Ukraine’s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
       "link": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-      "pubDate": "2026-11-28T13:25:27.000Z",
+      "pubDate": "2026-11-28T20:20:41.000Z",
       "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-ukraine-air-war-01-top-kgtp/28int-ukraine-air-war-01-top-kgtp-mediumSquareAt3X-v3.jpg",
       "author": "Marc Santora",
       "excerpt": "A campaign aimed at depriving Moscow’s war machine of fuel, weapons and money has been criticized by the Trump administration.",
+      "source": "NYT"
+    },
+    {
+      "title": "Pedro Pascal’s Life Began With a Rupture. He’s Still Coming to Terms With It.",
+      "link": "https://www.nytimes.com/2026/11/28/magazine/pedro-pascal-interview.html",
+      "pubDate": "2026-11-28T14:48:45.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/magazine/06mag-interview-pascal-05/06mag-interview-pascal-05-mediumSquareAt3X.jpg",
+      "author": "Lulu Garcia-Navarro",
+      "excerpt": "At 51, the actor and “Behemoth!” star is navigating his past and embracing his present.",
       "source": "NYT"
     },
     {
@@ -896,24 +923,6 @@
       "source": "NYT"
     },
     {
-      "title": "I Survived Auschwitz. A New Play Shows the Leisure Time of My Captors.",
-      "link": "https://www.nytimes.com/2026/11/28/opinion/holocaust-auschwitz-broadway-play-blueberries.html",
-      "pubDate": "2026-11-28T12:00:18.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/28/opinion/28Weiss/28Weiss-mediumSquareAt3X.jpg",
-      "author": "Irene Weiss",
-      "excerpt": "The SS guards weren’t monsters. They were human. That’s worse.",
-      "source": "NYT"
-    },
-    {
-      "title": "Retail Therapy",
-      "link": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
-      "pubDate": "2026-11-28T11:19:47.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/28themorning-nl/28themorning-nl-mediumSquareAt3X.jpg",
-      "author": "Melissa Kirsch",
-      "excerpt": "It’s holiday shopping season. Do not panic.",
-      "source": "NYT"
-    },
-    {
       "title": "Trump’s SNAP Cuts Are Costing Millions of Children Food Stamps",
       "link": "https://www.nytimes.com/2026/11/28/us/politics/snap-cuts-children-trump.html",
       "pubDate": "2026-11-28T10:02:18.000Z",
@@ -923,30 +932,30 @@
       "source": "NYT"
     },
     {
-      "title": "Canada’s Arctic Reservists Know the Land. Fewer Young People Do.",
-      "link": "https://www.nytimes.com/2026/11/28/world/canada/canada-rangers-quebec-arctic-military.html",
-      "pubDate": "2026-11-28T10:00:44.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28int-Canada-rangers-01-kzlq-copy-promo/28int-Canada-rangers-01-kzlq-mediumSquareAt3X.jpg",
-      "author": "Norimitsu Onishi and Renaud Philippe",
-      "excerpt": "Canada relies on Inuit and First Nations Rangers’ traditional knowledge of the land to protect its most inhospitable corners. But that knowledge is disappearing.",
+      "title": "This Seattle Engineering Marvel Hid a Mystery: Pyramids of Dead Fish",
+      "link": "https://www.nytimes.com/2026/11/28/us/dead-fish-mystery-seattle.html",
+      "pubDate": "2026-11-28T10:02:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25nat-seattle-deadfish-1-kgvm/25nat-seattle-deadfish-1-kgvm-mediumSquareAt3X.jpg",
+      "author": "Anna Griffin",
+      "excerpt": "What could have caused the piles of carcasses beneath the mile-and-a-half-long floating bridge that extended Seattle’s light rail across a lake?",
       "source": "NYT"
     },
     {
-      "title": "After Storms and Power Outages, Some Try Thanksgiving Do-Overs",
-      "link": "https://www.nytimes.com/2026/11/27/us/thanksgiving-delayed-storm.html",
-      "pubDate": "2026-11-28T02:07:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27nat-thanksgiving-do-over-1-ktwf/27nat-thanksgiving-do-over-1-ktwf-mediumSquareAt3X.jpg",
-      "author": "Katie Benner, Mack Liederman and Emma Schartz",
-      "excerpt": "Some Americans canceled or postponed Thanksgiving dinners amid power outages and storms. They were rescheduled to Friday, Saturday and beyond.",
+      "title": "France’s Bookstores, Beloved Curators of Literature, Are in a Deep Crisis",
+      "link": "https://www.nytimes.com/2026/11/27/world/europe/france-bookstore-crisis-closures.html",
+      "pubDate": "2026-11-27T23:11:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/27/multimedia/27int-france-bookshops-gmfk/27int-france-bookshops-gmfk-mediumSquareAt3X.jpg",
+      "author": "Giulia Imbert",
+      "excerpt": "Caught between rising costs and price regulations, French booksellers are closing at a record pace, depriving new authors of vital shelf space.",
       "source": "NYT"
     },
     {
-      "title": "My Balloon Training for the Macy’s Thanksgiving Day Parade",
-      "link": "https://www.nytimes.com/2026/11/25/podcasts/the-daily/dont-let-go-my-balloon-training-for-the-macys-thanksgiving-day-parade.html",
-      "pubDate": "2026-11-26T10:15:43.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/21/multimedia/daily-thanksgiving-promo-2-balloons-cwkg/daily-thanksgiving-promo-2-balloons-cwkg-mediumSquareAt3X.jpg",
-      "author": "Michael Barbaro and Graham Dickie",
-      "excerpt": "For the 100th parade, our host flew one of its icons.",
+      "title": "The National Popular Vote and the End of the Electoral College as We Know It",
+      "link": "https://www.nytimes.com/2026/11/23/opinion/national-popular-vote.html",
+      "pubDate": "2026-11-27T17:38:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/23/opinion/23wegman-image/23wegman-image-mediumSquareAt3X.jpg",
+      "author": "Jesse Wegman",
+      "excerpt": "A U.S. presidential election in which the winner is decided by who gets the most votes is almost a reality.",
       "source": "NYT"
     }
   ]
