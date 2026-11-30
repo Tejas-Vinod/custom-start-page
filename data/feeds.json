@@ -1,6 +1,51 @@
 {
   "spaceNews": [
     {
+      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
+      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
+      "pubDate": "2026-11-30T14:00:00.000Z",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&amp;ssl=1",
+      "author": "UARX Space",
+      "excerpt": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […] The post OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-Ho",
+      "source": "SpaceNews"
+    },
+    {
+      "title": "Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance",
+      "link": "https://payloadspace.com/exclusive-orbitinsure-and-sector88-are-building-a-black-box-for-space-insurance/",
+      "pubDate": "2026-11-30T13:59:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-1.13.35-PM-200x200.png",
+      "author": "Victoria Woodburn",
+      "excerpt": "ORBITInsure and sovereign AI platform Sector88 are building a black box for space insurance—an independent record of when a satellite or ground station goes down and when it comes back. The post Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "Kepler Raises $430M Series D as Sovereign Demand Grows",
+      "link": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
+      "pubDate": "2026-11-30T12:22:24.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/11/260623_T1-Floating_Post_Launch_Image_1920px-200x200.jpg",
+      "author": "Victoria Woodburn",
+      "excerpt": "Kepler closed a $430M Series D to help the Toronto company scale its space infrastructure—bringing its total raised to $650M+. The post Kepler Raises $430M Series D as Sovereign Demand Grows appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
+      "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
+      "pubDate": "2026-11-30T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
+      "source": "NASA"
+    },
+    {
+      "title": "Alpenglow Bathes Himalayas in Gold",
+      "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
+      "pubDate": "2026-11-30T05:01:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074.jpg?w=1440&#038;h=960&#038;fit=clip",
+      "author": "",
+      "excerpt": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
+      "source": "NASA"
+    },
+    {
       "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
       "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
       "pubDate": "2026-11-29T20:17:39.000Z",
@@ -28,12 +73,12 @@
       "source": "Spaceflight Now"
     },
     {
-      "title": "Live coverage: SpaceX to launch Falcon 9 rocket with satellites for U.S. Space Force’s data network",
+      "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network",
       "link": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/",
       "pubDate": "2026-11-28T14:05:09.000Z",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/04/20260414-Falcon-9-File.jpg",
       "author": "Will Robinson-Smith",
-      "excerpt": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled for 8:26 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
+      "excerpt": "The USSF-380 mission was the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base happened at 8:22 p.m. PST / 11:22 p.m. EST on Nov. 29 (0422 UTC on Nov. 30).",
       "source": "Spaceflight Now"
     },
     {
@@ -145,15 +190,6 @@
       "source": "NASA"
     },
     {
-      "title": "Seeking Refuge on Resolution Island",
-      "link": "https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/",
-      "pubDate": "2026-11-26T05:01:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/seeking-refuge-on-resolution-island/nzresolution_oli2_20251212.jpg?w=2048&#038;h=1949&#038;fit=clip",
-      "author": "",
-      "excerpt": "New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.",
-      "source": "NASA"
-    },
-    {
       "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
       "link": "https://spaceflightnow.com/2026/11/26/fcc-green-lights-spacexs-plan-to-launch-1-million-starmind-data-center-satellites/",
       "pubDate": "2026-11-26T01:27:58.000Z",
@@ -161,15 +197,6 @@
       "author": "Will Robinson-Smith",
       "excerpt": "The authorization granted by the Federal Communications Commission requires SpaceX to deploy the first of these satellites by Nov. 25, 2033. The full constellation is required to be operational no later than Nov. 25, 2040.",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement",
-      "link": "https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/",
-      "pubDate": "2026-11-25T19:06:56.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/lrs00622.jpg?w=2048",
-      "author": "Jennifer M. Dooren",
-      "excerpt": "How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Mentor-Protégé Agreemen",
-      "source": "NASA"
     },
     {
       "title": "BlackSky Acquires Data Science Firm EpochGeo",
@@ -469,15 +496,6 @@
       "source": "Payload"
     },
     {
-      "title": "Sophia Space Tests Orbital-Compute Software on Kepler Constellation",
-      "link": "https://payloadspace.com/sophia-space-tests-orbital-compute-software-on-kepler-constellation/",
-      "pubDate": "2026-11-19T05:00:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/11/Independently-operating-compute-TILEs-enable-incremental-scaling-parallel-workloads-and-system-evolution-without-redesign-eliminating-single-points-of-failure-200x200.jpeg",
-      "author": "Victoria Woodburn",
-      "excerpt": "Sophia Space has deployed its Sophia Orbital Operating System (SOOS) across multiple Kepler Communications optical-data-relay sats. The post Sophia Space Tests Orbital-Compute Software on Kepler Constellation appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "Flexell Space and ALATYR Sign MoU to Explore Solar Power Solutions for Orbital Data Centers",
       "link": "https://spacenews.com/flexell-space-and-alatyr-sign-mou-to-explore-solar-power-solutions-for-orbital-data-centers/",
       "pubDate": "2026-11-18T22:02:00.000Z",
@@ -512,15 +530,6 @@
       "author": "Leah Crane",
       "excerpt": "Astronomers have caught a giant star in the act of expanding and engulfing another star, and the process is more complex than anyone realised",
       "source": "New Scientist"
-    },
-    {
-      "title": "Exclusive: Inflection Space Systems Books First Orbital Mission",
-      "link": "https://payloadspace.com/exclusive-inflection-space-systems-books-first-orbital-mission/",
-      "pubDate": "2026-11-18T14:00:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/11/Pax_Render-1-200x200.png",
-      "author": "Victoria Woodburn",
-      "excerpt": "Inflection Space System's first mission, Pax, will launch NET 2028 on a rideshare booked through Exolaunch. The post Exclusive: Inflection Space Systems Books First Orbital Mission appeared first on Payload.",
-      "source": "Payload"
     },
     {
       "title": "We now know how radiation destroys electronics devices",
@@ -860,156 +869,174 @@
   ],
   "nytNews": [
     {
-      "title": "Who Might Be the Next Leader of the New York State Senate?",
-      "link": "https://www.nytimes.com/2026/11/29/nyregion/new-york-state-senate-majority-leader.html",
-      "pubDate": "2026-11-30T02:52:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29met-albany-power-vacuum-phfg/29met-albany-power-vacuum-phfg-mediumSquareAt3X.jpg",
-      "author": "Benjamin Oreskes",
-      "excerpt": "Andrea Stewart-Cousins had been unanimously re-elected as leader weeks before her sudden death on Friday. Several lawmakers are jousting to replace her.",
+      "title": "Trump Can’t Veto Blue State Governors",
+      "link": "https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html",
+      "pubDate": "2026-11-30T14:42:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/25/opinion/25adeoye/25adeoye-mediumSquareAt3X.png",
+      "author": "Rotimi Adeoye",
+      "excerpt": "By embracing interstate agreements, states controlled by Democrats can advance an affordability agenda without waiting for Congress or the president.",
       "source": "NYT"
     },
     {
       "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
       "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-      "pubDate": "2026-11-30T01:53:33.000Z",
+      "pubDate": "2026-11-30T14:37:58.000Z",
       "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg",
       "author": "Jason Horowitz and Carlos Barragán",
       "excerpt": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.",
       "source": "NYT"
     },
     {
-      "title": "Pedro Sánchez Loses Re-Election in Spain to Conservatives",
-      "link": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-      "pubDate": "2026-11-30T00:35:26.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-election-ledeall-photo2-pfqk/29int-spain-election-ledeall-photo2-pfqk-mediumSquareAt3X.jpg",
-      "author": "Jason Horowitz and Carlos Barragán",
-      "excerpt": "The loss by Prime Minister Pedro Sánchez on Sunday may let far-right politicians into the Spanish government for the first time in decades.",
+      "title": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
+      "link": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
+      "pubDate": "2026-11-30T14:35:59.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-markets-qbgc/30biz-markets-qbgc-mediumSquareAt3X.jpg",
+      "author": "Joe Rennison and Eshe Nelson",
+      "excerpt": "The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.",
       "source": "NYT"
     },
     {
-      "title": "If You Want Better Men, Start With Your Sons",
-      "link": "https://www.nytimes.com/2026/11/29/opinion/mother-duty-sons-men.html",
-      "pubDate": "2026-11-30T00:05:31.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29reeves-bqpg/29reeves-bqpg-mediumSquareAt3X.jpg",
-      "author": "Hope Reeves",
-      "excerpt": "I know my boys don’t love being berated by me about the perils of bad men. But it’s my duty, if I want to build a better world for women.",
+      "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
+      "pubDate": "2026-11-30T14:29:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg",
+      "author": "Carlos Barragán",
+      "excerpt": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
       "source": "NYT"
     },
     {
-      "title": "Gen Z New Yorkers Can’t Afford to Skip This Line",
-      "link": "https://www.nytimes.com/2026/11/29/nyregion/gen-z-job-hunt-waiting-in-line.html",
-      "pubDate": "2026-11-29T22:46:03.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/24/multimedia/24met-jobs-line1-01-tzjm/24met-jobs-line1-01-tzjm-mediumSquareAt3X.jpg",
-      "author": "Troy Closson",
-      "excerpt": "The labor market is brutal. Recruiters hardly ever return emails. A.I. avatars are conducting interviews. Cue the return of the IRL job hunt.",
+      "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
+      "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
+      "pubDate": "2026-11-30T14:17:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-gaza-bop-photo1-clbh/29int-gaza-bop-photo1-clbh-mediumSquareAt3X.jpg",
+      "author": "Adam Rasgon and Aaron Boxerman",
+      "excerpt": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
       "source": "NYT"
     },
     {
-      "title": "Mike Love, a Founding Beach Boy Who Turned Litigious, Dies at 85",
-      "link": "https://www.nytimes.com/2026/11/28/arts/music/mike-love-dead.html",
-      "pubDate": "2026-11-29T22:32:45.000Z",
-      "image": "https://static01.nyt.com/images/2026/10/13/obituaries/00love_mike-group/00love_mike-group-mediumSquareAt3X.jpg",
-      "author": "Jim Farber",
-      "excerpt": "He was a crucial part of the group’s tight harmonies and contributed lyrics to classic songs, but earned the ire of fans by repeatedly suing his bandmates.",
+      "title": "Our 2026 Cookie Week Recipes Are Here",
+      "link": "https://cooking.nytimes.com/article/2026-holiday-cookie-week-recipes",
+      "pubDate": "2026-11-30T14:15:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30FD-COOKIE-WEEK-PROMO-mbwk/30FD-COOKIE-WEEK-PROMO-mbwk-mediumSquareAt3X.jpg",
+      "author": "Vaughn Vreeland",
+      "excerpt": "Dazzling tiramisù bars, hypnotizing peppermint pinwheels and sweet-tart blood orange shortbreads: It’s time to get baking.",
       "source": "NYT"
     },
     {
-      "title": "Turnout reaches levels rarely seen in 50 years.",
-      "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
-      "pubDate": "2026-11-29T22:29:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29spain-election-turnout-gvfz/29spain-election-turnout-gvfz-mediumSquareAt3X.jpg",
-      "author": "Jason Horowitz and Carlos Barragán",
-      "excerpt": "",
+      "title": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+      "pubDate": "2026-11-30T13:55:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-assess-cmlq/30int-spain-assess-cmlq-mediumSquareAt3X.jpg",
+      "author": "Mark Landler",
+      "excerpt": "The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.",
       "source": "NYT"
     },
     {
-      "title": "Mike Love Hated (and Relished) Being the Beach Boys’ ‘Villain’",
-      "link": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-brian-wilson-beach-boys.html",
-      "pubDate": "2026-11-29T19:30:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29cul-love-appraisal-blzp/29cul-love-appraisal-blzp-mediumSquareAt3X.jpg",
-      "author": "Ben Sisario",
-      "excerpt": "In the band’s real and mythologized history, Love was the antagonist to Brian Wilson’s damaged hero. He was also an essential ingredient in the Beach Boys’ success.",
+      "title": "Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.",
+      "link": "https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html",
+      "pubDate": "2026-11-30T13:38:40.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/us/30nat-firing-squad-1/30nat-firing-squad-1-mediumSquareAt3X.jpg",
+      "author": "Dave Philipps",
+      "excerpt": "A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.",
       "source": "NYT"
     },
     {
-      "title": "Mike Love’s 6 Essential Beach Boys Songs",
-      "link": "https://www.nytimes.com/2026/11/29/arts/music/mike-love-beach-boys-songs.html",
-      "pubDate": "2026-11-29T19:27:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29cul-love-playlist/29cul-love-playlist-mediumSquareAt3X.jpg",
-      "author": "Jon Pareles",
-      "excerpt": "Love delivered doo-wop-flavored vocals and liked his lyrics romantic and upbeat.",
+      "title": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.",
+      "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
+      "pubDate": "2026-11-30T13:26:40.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-icc-duterte-wtk-01-jcph/30int-icc-duterte-wtk-01-jcph-mediumSquareAt3X.jpg",
+      "author": "Verena Hölzl, Aie Balagtas See and Jeanna Smialek",
+      "excerpt": "Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs. But he remains popular at home.",
       "source": "NYT"
     },
     {
-      "title": "Record Gold Prices Are Fueling Deadly Disease Outbreaks",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/gold-prices-mining-disease-tuberculosis-malaria-ebola.html",
-      "pubDate": "2026-11-29T19:23:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/18/multimedia/29int-gold-disease-promo1/29int-gold-disease-promo1-mediumSquareAt3X-v2.jpg",
-      "author": "Justin Scheck, Lynsey Addario, Arlette Bashizi, Adam Ferguson and Federico Rios",
-      "excerpt": "Illegal mining has boomed to meet a record-breaking demand for the precious metal. The mines have become incubators of some of the world’s deadliest diseases.",
+      "title": "A Real-Life Riff on ‘The Truman Show’ Shocks Denmark",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
+      "pubDate": "2026-11-30T13:08:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00denmark-show-01-htzf/00denmark-show-01-htzf-mediumSquareAt3X.jpg",
+      "author": "Amelia Nierenberg",
+      "excerpt": "A comedian thought his moviemaking dreams had come true. He had been tricked, for months, by a cast of nearly 150 people.",
       "source": "NYT"
     },
     {
-      "title": "No Sign of Unity Deal in Israel as Netanyahu-Eisenkot Talks End",
-      "link": "https://www.nytimes.com/2026/11/29/world/middleeast/unity-government-talks-netanyahu-eisenkot.html",
-      "pubDate": "2026-11-29T18:03:31.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-coalition-ktpq/20int-israel-coalition-ktpq-mediumSquareAt3X.jpg",
-      "author": "Isabel Kershner",
-      "excerpt": "Prime Minister Benjamin Netanyahu had said he would be open to sharing power with Gadi Eisenkot, his main rival. But no further talks between them have been announced.",
+      "title": "Jensen Huang in the Hot Seat",
+      "link": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
+      "pubDate": "2026-11-30T12:51:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30db-huang-hmjl/30db-huang-hmjl-mediumSquareAt3X.jpg",
+      "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount",
+      "excerpt": "Nvidia’s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.",
       "source": "NYT"
     },
     {
-      "title": "Somali Uber Driver Mohamed Yusuf Dies From Injuries 2 Weeks After Attack",
-      "link": "https://www.nytimes.com/2026/11/29/us/somali-uber-driver-minneapolis-dead-mohamed-yusuf.html",
-      "pubDate": "2026-11-29T17:30:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29xp-driver-gtbq/29xp-driver-gtbq-mediumSquareAt3X.jpg",
-      "author": "Leo Sands",
-      "excerpt": "Mohamed Yusuf, a father of five, had been in a coma since prosecutors say a passenger attacked him outside Minneapolis in the early hours of Nov. 14.",
+      "title": "ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.",
+      "link": "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
+      "pubDate": "2026-11-30T12:18:54.000Z",
+      "image": null,
+      "author": "Sejal Govindarao, Brian Conway, Hamed Aleaziz and Miriam Jordan",
+      "excerpt": "The death set off a scramble inside ICE to explain why Daphy Michel, who was 31 and had schizophrenia, had been released without safeguards.",
       "source": "NYT"
     },
     {
-      "title": "Republicans Split Over Trump’s MAGA Movement After Midterm Wipeout",
-      "link": "https://www.nytimes.com/2026/11/29/us/politics/trump-republicans-midterms-losses-maga-future.html",
-      "pubDate": "2026-11-29T17:09:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29pol-maga-lmgk/29pol-maga-lmgk-mediumSquareAt3X.jpg",
-      "author": "Tim Balk",
-      "excerpt": "A fight is escalating over the direction of the political movement that President Trump started.",
+      "title": "Health Care Is the Affordability Crisis",
+      "link": "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html",
+      "pubDate": "2026-11-30T11:49:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/opinion/30carroll-image/30carroll-image-mediumSquareAt3X.jpg",
+      "author": "Aaron E. Carroll",
+      "excerpt": "The amount America spends on health care is already huge, and it’s growing fast.",
       "source": "NYT"
     },
     {
-      "title": "‘I Am Not a Doomer’: Mark Cuban on Health Care, A.I. and Texas Politics",
-      "link": "https://www.nytimes.com/2026/11/29/business/mark-cuban-health-care-politics-ai-texas.html",
-      "pubDate": "2026-11-29T10:01:55.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29biz-corneroffice-cuban-1-qzmj/29biz-corneroffice-cuban-1-qzmj-mediumSquareAt3X.jpg",
-      "author": "Jordyn Holman",
-      "excerpt": "The Dallas-based billionaire’s latest venture is aimed at lowering the cost of medicine, and he is willing to work with Republicans, Democrats and artificial intelligence to get it done.",
+      "title": "Permission to Build",
+      "link": "https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html",
+      "pubDate": "2026-11-30T11:46:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/09/climate/09cli-permitting-bill-themorning/09cli-permitting-bill-themorning-mediumSquareAt3X.jpg",
+      "author": "Brad Plumer",
+      "excerpt": "We look at a big bill aimed at speeding up building.",
       "source": "NYT"
     },
     {
-      "title": "Mover’s Remorse: Conservatives Rethink Leaving California for Texas",
-      "link": "https://www.nytimes.com/2026/11/29/us/california-conservatives-texas-democrats.html",
-      "pubDate": "2026-11-29T10:00:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29nat-TX-CA-paul-bqkz/29nat-TX-CA-paul-bqkz-mediumSquareAt3X-v3.jpg",
-      "author": "J. David Goodman and Laurel Rosenhall",
-      "excerpt": "The Texas election results are reshaping relations between the nation’s two most populous states and forcing some conservatives to rethink their adopted home.",
+      "title": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
+      "link": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
+      "pubDate": "2026-11-30T11:12:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/04/multimedia/04Lebanon-resilience-01-tgzb/04Lebanon-resilience-01-tgzb-mediumSquareAt3X.jpg",
+      "author": "Abdi Latif Dahir and Laura Boushnak",
+      "excerpt": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
       "source": "NYT"
     },
     {
-      "title": "A Town in Portugal Is Home to Just One Full-Time Resident",
-      "link": "https://www.nytimes.com/2026/11/29/realestate/talasnal-portugal-one-man-town.html",
-      "pubDate": "2026-11-29T10:00:14.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/28/multimedia/28re-PORTUGAL-TOWN-tqfk/28re-PORTUGAL-TOWN-tqfk-mediumSquareAt3X.jpg",
-      "author": "Shannon Sims and Daniel Rodrigues",
-      "excerpt": "Destination: Talasnal, Portugal. Population: One.",
+      "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+      "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
+      "pubDate": "2026-11-30T10:04:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-Nvidia-Hut8-phbl/30dc-Nvidia-Hut8-phbl-mediumSquareAt3X-v2.jpg",
+      "author": "Eric Lipton",
+      "excerpt": "The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.",
       "source": "NYT"
     },
     {
-      "title": "How Six Americans Under 40 Are Saving for Retirement",
-      "link": "https://www.nytimes.com/2026/11/22/business/retirement-millennials-gen-z.html",
-      "pubDate": "2026-11-22T14:35:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/17/multimedia/00bizsun-retiring-save-01-v2-kqfw/00bizsun-retiring-save-01-v2-kqfw-mediumSquareAt3X-v3.jpg",
-      "author": "Lisa Rabasca Roepe",
-      "excerpt": "Whether they take a traditional path or go their own way, some younger workers are managing to build a nest egg while juggling other financial challenges.",
+      "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
+      "link": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
+      "pubDate": "2026-11-30T10:04:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/09/09/multimedia/30pol-rnc-wtk-hp-promo/30pol-rnc-wtk-hp-promo-mediumSquareAt3X-v2.jpg",
+      "author": "Bayliss Wagner",
+      "excerpt": "The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.",
+      "source": "NYT"
+    },
+    {
+      "title": "What Taiwan Can Teach America About Building a Chip Industry",
+      "link": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
+      "pubDate": "2026-11-30T10:00:57.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/02/multimedia/02biz-taiwan-chips-01-fhzl/02biz-taiwan-chips-01-fhzl-mediumSquareAt3X.jpg",
+      "author": "Steve Lohr",
+      "excerpt": "As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can — and cannot — accomplish.",
+      "source": "NYT"
+    },
+    {
+      "title": "Are We Closer Than We Think to World War III?",
+      "link": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
+      "pubDate": "2026-11-30T10:00:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00int-ideas-ww3-02-ptbf/00int-ideas-ww3-02-ptbf-mediumSquareAt3X.jpg",
+      "author": "Neil MacFarquhar",
+      "excerpt": "In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.",
       "source": "NYT"
     }
   ]
