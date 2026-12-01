@@ -1,7 +1,52 @@
 {
   "spaceNews": [
     {
-      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
+      "title": "December 2026: What’s in the sky this month?",
+      "link": "https://www.astronomy.com/observing/sky-this-month-december-2026/",
+      "pubDate": "2026-12-01T06:01:00.000Z",
+      "image": null,
+      "author": "Martin Ratcliffe",
+      "excerpt": "Planets, meteors, and an occultation greet us in the last month of the year. Saturn puts on a fine evening show, with Neptune nearby. It’s a great time to find Uranus in Taurus. Jupiter dominates the night and Mars is brightening — it’s time to refamiliarize yourself with its surface features. And brilliant Venus isCon",
+      "source": "Astronomy Magazine"
+    },
+    {
+      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+      "pubDate": "2026-12-01T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg?w=960&#038;h=1074&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional ",
+      "source": "NASA"
+    },
+    {
+      "title": "Nor’easter Churns Atlantic Waters",
+      "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+      "pubDate": "2026-12-01T05:00:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor’easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg",
+      "author": "",
+      "excerpt": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+      "source": "NASA"
+    },
+    {
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "pubDate": "2026-11-30T16:16:57.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55671962568-3431d239e2-o.jpg?w=1982",
+      "author": "HQ Web Team",
+      "excerpt": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were ab",
+      "source": "NASA"
+    },
+    {
+      "title": "CSO promotes Guardian Ethos at SSC all-call",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4660923/cso-promotes-guardian-ethos-at-ssc-all-call/",
+      "pubDate": "2026-11-30T15:21:00.000Z",
+      "image": "https://media.defense.gov/2026/Nov/24/2004038638/700/700/0/261124-X-X0813-1002.JPG",
+      "author": "Lisa Sodders",
+      "excerpt": "During the session, CSO outlined his three primary Lines of Effort, discussed the service's fiscal year 2027 budget request and joint force integration, highlighted commitments to military families, and recognized six SSC members for their outstanding leadership.",
+      "source": "Space Force"
+    },
+    {
+      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
       "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
       "pubDate": "2026-11-30T14:00:00.000Z",
       "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&amp;ssl=1",
@@ -145,24 +190,6 @@
       "source": "Astronomy Magazine"
     },
     {
-      "title": "APOD: 2026 November 27 – The Moon Watchers",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-27-the-moon-watchers/",
-      "pubDate": "2026-11-27T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Plenilunio1_2048r.jpg?w=2022&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 November 27 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
-      "source": "NASA"
-    },
-    {
-      "title": "Shivelyuch Socked In",
-      "link": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
-      "pubDate": "2026-11-27T05:01:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108.jpg?w=1440&#038;h=960&#038;fit=clip",
-      "author": "",
-      "excerpt": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
-      "source": "NASA"
-    },
-    {
       "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
       "link": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
       "pubDate": "2026-11-26T17:53:00.000Z",
@@ -179,15 +206,6 @@
       "author": "Alison Klesman",
       "excerpt": "Signs of the first magnetic fields around rocky worlds could be crucial for habitability. The post The closest exoplanets may host magnetic fields appeared first on Astronomy Magazine.",
       "source": "Astronomy Magazine"
-    },
-    {
-      "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-      "pubDate": "2026-11-26T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/Milky_Way_Lencois.jpg?w=2048&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professi",
-      "source": "NASA"
     },
     {
       "title": "FCC green lights SpaceX’s plan to launch 1 million ‘Starmind’ data center satellites",
@@ -460,15 +478,6 @@
       "source": "Astronomy Magazine"
     },
     {
-      "title": "Hear stars being born in Chandra’s new sonifications",
-      "link": "https://www.astronomy.com/science/hear-stars-being-born-in-chandras-new-sonifications/",
-      "pubDate": "2026-11-19T18:59:22.000Z",
-      "image": null,
-      "author": "Brooks Mendenhall",
-      "excerpt": "Every image of the cosmos is a translation of data. The X-rays collected by NASA’s Chandra X-ray Observatory and the infrared light gathered by the James Webb Space Telescope (JWST) are invisible to our eyes, so astronomers assign them colors we can see. Even optical observations, from Hubble to backyard astrophotograp",
-      "source": "Astronomy Magazine"
-    },
-    {
       "title": "The sweet spot for constellation size",
       "link": "https://spacenews.com/the-sweet-spot-for-constellation-size/",
       "pubDate": "2026-11-19T17:25:17.000Z",
@@ -602,15 +611,6 @@
       "author": "Pentagon News",
       "excerpt": "The DAF designated U.S. Air Force Chaplain (Brig. Gen.) David Kelley as the Chaplain of the Space Force to provide senior-level religious support advocacy for Guardians and their families.",
       "source": "Space Force"
-    },
-    {
-      "title": "Commercial Space Federation Welcomes CesiumAstro as a New Associate Member",
-      "link": "https://spacenews.com/commercial-space-federation-welcomes-cesiumastro-as-a-new-associate-member/",
-      "pubDate": "2026-11-13T18:00:00.000Z",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/05/Anniversary-Logo.jpg?fit=1024%2C883&amp;ssl=1",
-      "author": "Commercial Space Federation",
-      "excerpt": "November 13, 2026— Washington, D.C.—The Commercial Space Federation (CSF) is pleased to welcome CesiumAstro as its newest Associate Member. A global leader in advanced connectivity solutions for the space and […] The post Commercial Space Federation Welcomes CesiumAstro as a New Associate Member appeared first on Space",
-      "source": "SpaceNews"
     },
     {
       "title": "Vast data dump from Euclid space telescope reveals stunning galaxies",
@@ -764,18 +764,27 @@
       "author": "Pentagon News",
       "excerpt": "Airmen and Guardians must take action to update their RAC in the Virtual Military Personnel Flight and certify their Record of Emergency Data is accurate.",
       "source": "Space Force"
-    },
-    {
-      "title": "Department of the Air Force pilot program expands to help more military spouses",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4609375/department-of-the-air-force-pilot-program-expands-to-help-more-military-spouses/",
-      "pubDate": "2026-09-23T14:43:00.000Z",
-      "image": "https://media.defense.gov/2026/Sep/22/2004005646/700/700/0/260922-F-YT892-1002.JPG",
-      "author": "Jennifer Gonzalez",
-      "excerpt": "Administered by the AFPC and AFCS, the initiative connects active-duty spouses undergoing a permanent change of station with direct hiring opportunities.",
-      "source": "Space Force"
     }
   ],
   "industryNews": [
+    {
+      "title": "Boeing MQ-28 Ghost Bat successfully executes first air-to-ground strike ",
+      "link": "https://boeing.mediaroom.com/news-releases-statements?item=131739",
+      "pubDate": "2026-12-01T06:00:00.000Z",
+      "image": "https://boeing.mediaroom.com/file.php/102168/MQ28_MUGU_110426_GoPro_SDB01-+mediumres.jpg?thumbnail=144",
+      "author": "",
+      "excerpt": "- Mission demonstrates MQ-28 Collaborative Combat Aircraft’s expanding operational capability",
+      "source": "Boeing"
+    },
+    {
+      "title": "Department of Homeland Security Secures MH-60R/CG Helicopters for Integrated Maritime Security",
+      "link": "https://news.lockheedmartin.com/2026-11-30-Department-of-Homeland-Security-Secures-MH-60R-CG-Helicopters-for-Integrated-Maritime-Security",
+      "pubDate": "2026-11-30T23:20:00.000Z",
+      "image": "https://news.lockheedmartin.com/file.php/184264/MH-60R-CG_Cvr.jpg?thumbnail=144",
+      "author": "",
+      "excerpt": "Greater reach, safer operations and more time on scene for Coast Guard crews",
+      "source": "Lockheed Martin"
+    },
     {
       "title": "Lockheed Martin-developed JOINS to Test Robotic In-Space Welding",
       "link": "https://news.lockheedmartin.com/2026-11-29-Lockheed-Martin-developed-JOINS-to-Test-Robotic-In-Space-Welding",
@@ -831,15 +840,6 @@
       "source": "Lockheed Martin"
     },
     {
-      "title": "F-35C Lightning II Completes First Launch and Recovery Aboard a Gerald R. Ford-Class Aircraft Carrier",
-      "link": "https://news.lockheedmartin.com/2026-11-19-F-35C-Lightning-II-Completes-First-Launch-and-Recovery-Aboard-a-Gerald-R-Ford-Class-Aircraft-Carrier",
-      "pubDate": "2026-11-19T12:30:00.000Z",
-      "image": "https://news.lockheedmartin.com/file.php/184239/F35-sea-trials-1920.jpg?thumbnail=144",
-      "author": "",
-      "excerpt": "",
-      "source": "Lockheed Martin"
-    },
-    {
       "title": "Boeing and Philippine Airlines Finalize Order for up to 20 787 Dreamliners",
       "link": "https://boeing.mediaroom.com/2026-11-15-Boeing-and-Philippine-Airlines-Finalize-Order-for-up-to-20-787-Dreamliners",
       "pubDate": "2026-11-15T16:32:00.000Z",
@@ -856,61 +856,178 @@
       "author": "",
       "excerpt": "",
       "source": "Boeing"
-    },
-    {
-      "title": "Boeing: Travel Demand Propels Middle East Fleet to Double by 2045",
-      "link": "https://boeing.mediaroom.com/2026-11-03-Boeing-Travel-Demand-Propels-Middle-East-Fleet-to-Double-by-2045",
-      "pubDate": "2026-11-03T14:00:00.000Z",
-      "image": null,
-      "author": "",
-      "excerpt": "",
-      "source": "Boeing"
     }
   ],
   "nytNews": [
     {
-      "title": "Trump Can’t Veto Blue State Governors",
-      "link": "https://www.nytimes.com/2026/11/30/opinion/democrats-governors-trump-veto.html",
-      "pubDate": "2026-11-30T14:42:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/25/opinion/25adeoye/25adeoye-mediumSquareAt3X.png",
-      "author": "Rotimi Adeoye",
-      "excerpt": "By embracing interstate agreements, states controlled by Democrats can advance an affordability agenda without waiting for Congress or the president.",
+      "title": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+      "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+      "pubDate": "2026-12-01T06:47:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-nkorea-china-pbcz/30int-nkorea-china-pbcz-mediumSquareAt3X-v2.jpg",
+      "author": "Choe Sang-Hun and Lily Kuo",
+      "excerpt": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.",
       "source": "NYT"
     },
     {
-      "title": "Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?",
-      "link": "https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html",
-      "pubDate": "2026-11-30T14:37:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-spain-feijoo-qzbg/29int-spain-feijoo-qzbg-mediumSquareAt3X.jpg",
-      "author": "Jason Horowitz and Carlos Barragán",
-      "excerpt": "With Spain’s right-wing opposition triumphing at the polls, Mr. Feijóo, a mainstream conservative, is the favorite to head the next government.",
+      "title": "Canada Warns It Could Suspend Some Online Services After Possible A.I. Attack",
+      "link": "https://www.nytimes.com/2026/12/01/world/canada/canada-government-ai-cyberattack.html",
+      "pubDate": "2026-12-01T06:07:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-canada-hacked-qclh/01int-canada-hacked-qclh-mediumSquareAt3X.jpg",
+      "author": "Ian Austen",
+      "excerpt": "Hackers apparently using “A.I.-enabled tools” have been compromising online government services and sites for several weeks, the government said.",
       "source": "NYT"
     },
     {
-      "title": "Wall St. Faces Third Losing Month After A.I. Trade Unravels",
+      "title": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
+      "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+      "pubDate": "2026-12-01T06:04:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-nkorea-kim-train-bltc/01int-nkorea-kim-train-bltc-mediumSquareAt3X.jpg",
+      "author": "Choe Sang-Hun",
+      "excerpt": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
+      "source": "NYT"
+    },
+    {
+      "title": "I Was Foreign Minister of Britain. Trump Has Taught Us Not to Bank on America.",
+      "link": "https://www.nytimes.com/2026/12/01/opinion/david-lammy-brexit-trump.html",
+      "pubDate": "2026-12-01T06:00:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/01/opinion/01lammy/01lammy-mediumSquareAt3X.jpg",
+      "author": "David Lammy",
+      "excerpt": "It is now obvious that Britain needs to be back in a powerful bloc — one that we can help shape — for both security and prosperity.",
+      "source": "NYT"
+    },
+    {
+      "title": "Southern California Storm Threatens Flooding, Prompting L.A. Evacuation Warnings",
+      "link": "https://www.nytimes.com/2026/11/30/weather/la-rain-storm-forecast.html",
+      "pubDate": "2026-12-01T05:13:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-castorms-wcbt/30wea-castorms-wcbt-mediumSquareAt3X.jpg",
+      "author": "Nazaneen Ghaffar and Judson Jones",
+      "excerpt": "Weather forecasters have issued one of their most intense rain warnings for Tuesday.",
+      "source": "NYT"
+    },
+    {
+      "title": "Far Right’s Rise Reflects a Changed Spain. How Much Power Will It Wield?",
+      "link": "https://www.nytimes.com/2026/12/01/world/europe/spain-vox-far-right.html",
+      "pubDate": "2026-12-01T05:01:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/01int-spain-assess-01-htlk/01int-spain-assess-01-htlk-mediumSquareAt3X.jpg",
+      "author": "Jason Horowitz",
+      "excerpt": "Vox, a far-right party, is riding higher than any nationalist force since the end of Spain’s dictatorship, but the extent of its influence has yet to be decided.",
+      "source": "NYT"
+    },
+    {
+      "title": "U.N. Releases ‘Nature Relationship Index’ to Compare Countries",
+      "link": "https://www.nytimes.com/2026/12/01/climate/un-nature-relationship-index.html",
+      "pubDate": "2026-12-01T05:01:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/01/climate/01cli-UN-nature/01cli-UN-nature-mediumSquareAt3X.jpg",
+      "author": "Raymond Zhong",
+      "excerpt": "A handful of rich nations are top performers on a new U.N. index that assesses human bonds with the environment. Other wealthy countries are near the bottom of the pack.",
+      "source": "NYT"
+    },
+    {
+      "title": "Los Angeles Rain Isn’t Rare, but This Storm’s Intensity Might Be",
+      "link": "https://www.nytimes.com/2026/11/30/weather/la-rain-el-nino-california.html",
+      "pubDate": "2026-12-01T02:44:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30wea-intensity-vkjm/30wea-intensity-vkjm-mediumSquareAt3X.jpg",
+      "author": "Judson Jones",
+      "excerpt": "Here are the key things to know about the storm hitting Southern California this week.",
+      "source": "NYT"
+    },
+    {
+      "title": "Judge Delays Execution of Fort Hood Shooter",
+      "link": "https://www.nytimes.com/2026/11/30/us/politics/fort-hood-nidal-hasan-execution.html",
+      "pubDate": "2026-12-01T01:41:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/arts/2026-11-30T153455Z_1420251621_RC28YOAQUUV9_RTRMADP_3_USA-MILITARY-EXECUTION/2026-11-30T153455Z_1420251621_RC28YOAQUUV9_RTRMADP_3_USA-MILITARY-EXECUTION-mediumSquareAt3X.jpg",
+      "author": "John Ismay and Jenna Ebbers",
+      "excerpt": "Former Maj. Nidal Malik Hasan had been scheduled to die by firing squad on Thursday for the murders of 13 people at Fort Hood in 2009. The judge gave him until June 1 to file a full challenge.",
+      "source": "NYT"
+    },
+    {
+      "title": "Melania Trump’s Christmas Decorations: Flowers, Ribbons and a Hologram",
+      "link": "https://www.nytimes.com/2026/11/30/us/politics/melania-trump-white-house-christmas.html",
+      "pubDate": "2026-12-01T00:34:14.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-decorations-01-qgfw/30dc-decorations-01-qgfw-mediumSquareAt3X.jpg",
+      "author": "Shawn McCreesh and Haiyun Jiang",
+      "excerpt": "The White House holiday décor was pretty traditional, with the exception of the shimmering hologram Christmas tree.",
+      "source": "NYT"
+    },
+    {
+      "title": "An Earthquake Rattled Nerves in L.A. Now Comes a ‘Life-Threatening’ Storm.",
+      "link": "https://www.nytimes.com/2026/11/30/us/los-angeles-rain-earthquake-anxiety.html",
+      "pubDate": "2026-11-30T23:59:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30nat-la-anxiety-gphj/30nat-la-anxiety-gphj-mediumSquareAt3X.jpg",
+      "author": "Jill Cowan and Corina Knoll",
+      "excerpt": "Los Angeles residents are preparing for a deluge that could flood streets and cause mudslides. The region has become all too familiar with perilous moments.",
+      "source": "NYT"
+    },
+    {
+      "title": "A White House Ally Could Soon Assume Watchdog Role",
+      "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-eric-ueland-gao.html",
+      "pubDate": "2026-11-30T23:25:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-budget-oversight-01-kmqh/30dc-budget-oversight-01-kmqh-mediumSquareAt3X.jpg",
+      "author": "Tony Romm and Carl Hulse",
+      "excerpt": "If confirmed, Eric Ueland would receive a 15-year term leading an oversight agency that has recently uncovered a pattern of White House violations.",
+      "source": "NYT"
+    },
+    {
+      "title": "What the Senate Rumble Between Schumer and Van Hollen Means for Democrats",
+      "link": "https://www.nytimes.com/2026/11/30/us/politics/schumer-van-hollen-senate-democrats.html",
+      "pubDate": "2026-11-30T23:19:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/us/30pol-onpolitics-newsletter/30pol-onpolitics-newsletter-mediumSquareAt3X.png",
+      "author": "Jess Bidgood",
+      "excerpt": "The fight over Chuck Schumer reflects a big divide in his party.",
+      "source": "NYT"
+    },
+    {
+      "title": "Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.",
+      "link": "https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html",
+      "pubDate": "2026-11-30T23:04:33.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/us/30nat-firing-squad-1/30nat-firing-squad-1-mediumSquareAt3X.jpg",
+      "author": "Dave Philipps",
+      "excerpt": "The Army plans to execute a mass shooter at Fort Hood in Texas. The 1945 case of an Army deserter shows what might happen next.",
+      "source": "NYT"
+    },
+    {
+      "title": "Rockettes Director Abruptly Departs After Debut of ‘Edgy’ Dance",
+      "link": "https://www.nytimes.com/2026/11/30/arts/dance/rockettes-branam-radio-city-dolan.html",
+      "pubDate": "2026-11-30T22:35:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/01cul-rockettes-chief-lzhm/01cul-rockettes-chief-lzhm-mediumSquareAt3X.jpg",
+      "author": "Julia Jacobs",
+      "excerpt": "The producers of the “Christmas Spectacular” at Radio City Music Hall did not explain the circumstances of Julie Branam’s exit so early in the holiday run.",
+      "source": "NYT"
+    },
+    {
+      "title": "Health Care Is the Affordability Crisis",
+      "link": "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html",
+      "pubDate": "2026-11-30T21:34:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/opinion/30carroll-image/30carroll-image-mediumSquareAt3X.jpg",
+      "author": "Aaron E. Carroll",
+      "excerpt": "The amount America spends on health care is already huge, and it’s growing fast.",
+      "source": "NYT"
+    },
+    {
+      "title": "Wall St. Loses Ground for Third Straight Month as A.I. Trade Unravels",
       "link": "https://www.nytimes.com/2026/11/30/business/stocks-sp500-tech-october.html",
-      "pubDate": "2026-11-30T14:35:59.000Z",
+      "pubDate": "2026-11-30T21:05:30.000Z",
       "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30biz-markets-qbgc/30biz-markets-qbgc-mediumSquareAt3X.jpg",
       "author": "Joe Rennison and Eshe Nelson",
-      "excerpt": "The S&P 500 is on track for its worst monthly performance since March, despite a rally in the last week.",
+      "excerpt": "The S&P 500 had its worst monthly performance since March, despite a rally in the last week.",
       "source": "NYT"
     },
     {
-      "title": "Spain’s Far Right Weighs Joining Coalition, and Sánchez Quits as Socialist Chief",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-election-results-vox-feijoo.html",
-      "pubDate": "2026-11-30T14:29:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-feijoo-bvwp/30int-spain-feijoo-bvwp-mediumSquareAt3X.jpg",
-      "author": "Carlos Barragán",
-      "excerpt": "Vox, a far-right party, made large gains in the general election, helping to defeat Prime Minister Pedro Sánchez, who resigned as leader of the left-wing Socialist Party.",
+      "title": "For L.A. Mayor Karen Bass, Relief and a Few Regrets",
+      "link": "https://www.nytimes.com/2026/11/30/us/politics/los-angeles-mayor-karen-bass.html",
+      "pubDate": "2026-11-30T20:32:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29nat-ca-mayor-bass-kpth/29nat-ca-mayor-bass-kpth-mediumSquareAt3X.jpg",
+      "author": "Shawn Hubler",
+      "excerpt": "The outgoing mayor said in an interview that she knew her re-election bid would be an uphill fight. If she could redo the campaign, she would be more aggressive with her message, she said.",
       "source": "NYT"
     },
     {
-      "title": "Held Back on Gaza Deal, Trump Convenes Board of Peace",
-      "link": "https://www.nytimes.com/2026/11/30/world/middleeast/gaza-board-of-peace-trump.html",
-      "pubDate": "2026-11-30T14:17:37.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/29/multimedia/29int-gaza-bop-photo1-clbh/29int-gaza-bop-photo1-clbh-mediumSquareAt3X.jpg",
-      "author": "Adam Rasgon and Aaron Boxerman",
-      "excerpt": "President Trump’s aides have voiced increasing frustration over delays in his peace plan for Gaza, and have pressed Prime Minister Benjamin Netanyahu of Israel to move ahead with the truce.",
+      "title": "Deported to an Unfamiliar Country, a Mother Leaves 4 American Children Behind",
+      "link": "https://www.nytimes.com/2026/11/30/us/ice-deportation-iowa-family.html",
+      "pubDate": "2026-11-30T19:39:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30vid-iowa-deportation-vid-cover-thgv/30vid-iowa-deportation-vid-cover-thgv-mediumSquareAt3X.jpg",
+      "author": "Hamed Aleaziz",
+      "excerpt": "Fatou Traore’s sudden expulsion to Sierra Leone, a country she had never been to, shattered an Iowa family and put a 19-year-old U.S. citizen’s college dreams on hold.",
       "source": "NYT"
     },
     {
@@ -920,123 +1037,6 @@
       "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30FD-COOKIE-WEEK-PROMO-mbwk/30FD-COOKIE-WEEK-PROMO-mbwk-mediumSquareAt3X.jpg",
       "author": "Vaughn Vreeland",
       "excerpt": "Dazzling tiramisù bars, hypnotizing peppermint pinwheels and sweet-tart blood orange shortbreads: It’s time to get baking.",
-      "source": "NYT"
-    },
-    {
-      "title": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
-      "pubDate": "2026-11-30T13:55:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-spain-assess-cmlq/30int-spain-assess-cmlq-mediumSquareAt3X.jpg",
-      "author": "Mark Landler",
-      "excerpt": "The far right’s strong performance on Sunday could be a prelude to bigger nationalist wins in Europe over the coming year. But the picture is still complex.",
-      "source": "NYT"
-    },
-    {
-      "title": "Pete Hegseth Is Reviving Firing Squads. Here’s What Happened the Last Time.",
-      "link": "https://www.nytimes.com/2026/11/30/us/hegseth-army-firing-squad-execution-fort-hood.html",
-      "pubDate": "2026-11-30T13:38:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/30/us/30nat-firing-squad-1/30nat-firing-squad-1-mediumSquareAt3X.jpg",
-      "author": "Dave Philipps",
-      "excerpt": "A mass shooter at Fort Hood in Texas is scheduled for execution this week. The 1945 case of an Army deserter shows what might happen next.",
-      "source": "NYT"
-    },
-    {
-      "title": "Rodrigo Duterte, Former President of Philippines, Pleaded Not Guilty at His I.C.C. Trial. Here’s What to Know.",
-      "link": "https://www.nytimes.com/2026/11/29/world/asia/rodrigo-duterte-drug-war-icc-trial.html",
-      "pubDate": "2026-11-30T13:26:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30int-icc-duterte-wtk-01-jcph/30int-icc-duterte-wtk-01-jcph-mediumSquareAt3X.jpg",
-      "author": "Verena Hölzl, Aie Balagtas See and Jeanna Smialek",
-      "excerpt": "Rodrigo Duterte, the former president of the Philippines, is on trial at an international court for his brutal crackdown on drugs. But he remains popular at home.",
-      "source": "NYT"
-    },
-    {
-      "title": "A Real-Life Riff on ‘The Truman Show’ Shocks Denmark",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
-      "pubDate": "2026-11-30T13:08:37.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00denmark-show-01-htzf/00denmark-show-01-htzf-mediumSquareAt3X.jpg",
-      "author": "Amelia Nierenberg",
-      "excerpt": "A comedian thought his moviemaking dreams had come true. He had been tricked, for months, by a cast of nearly 150 people.",
-      "source": "NYT"
-    },
-    {
-      "title": "Jensen Huang in the Hot Seat",
-      "link": "https://www.nytimes.com/2026/11/30/business/dealbook/jensen-huang-washington-hearings.html",
-      "pubDate": "2026-11-30T12:51:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30db-huang-hmjl/30db-huang-hmjl-mediumSquareAt3X.jpg",
-      "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe, Sri Muppidi and Ian Mount",
-      "excerpt": "Nvidia’s newly reinstated chief executive is set to testify on Capitol Hill this week. Lawmakers want to know how advanced Nvidia chips ended up in China.",
-      "source": "NYT"
-    },
-    {
-      "title": "ICE Released a Mentally Ill Haitian Immigrant. Days Later, She Died.",
-      "link": "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html",
-      "pubDate": "2026-11-30T12:18:54.000Z",
-      "image": null,
-      "author": "Sejal Govindarao, Brian Conway, Hamed Aleaziz and Miriam Jordan",
-      "excerpt": "The death set off a scramble inside ICE to explain why Daphy Michel, who was 31 and had schizophrenia, had been released without safeguards.",
-      "source": "NYT"
-    },
-    {
-      "title": "Health Care Is the Affordability Crisis",
-      "link": "https://www.nytimes.com/2026/11/30/opinion/health-care-affordability-crisis.html",
-      "pubDate": "2026-11-30T11:49:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/30/opinion/30carroll-image/30carroll-image-mediumSquareAt3X.jpg",
-      "author": "Aaron E. Carroll",
-      "excerpt": "The amount America spends on health care is already huge, and it’s growing fast.",
-      "source": "NYT"
-    },
-    {
-      "title": "Permission to Build",
-      "link": "https://www.nytimes.com/2026/11/30/briefing/congress-building-bill.html",
-      "pubDate": "2026-11-30T11:46:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/09/climate/09cli-permitting-bill-themorning/09cli-permitting-bill-themorning-mediumSquareAt3X.jpg",
-      "author": "Brad Plumer",
-      "excerpt": "We look at a big bill aimed at speeding up building.",
-      "source": "NYT"
-    },
-    {
-      "title": "Amid Israel-Hezbollah Conflict, How Life Goes On in Lebanon",
-      "link": "https://www.nytimes.com/2026/11/30/world/middleeast/beyond-resilience-beirut-lebanon.html",
-      "pubDate": "2026-11-30T11:12:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/04/multimedia/04Lebanon-resilience-01-tgzb/04Lebanon-resilience-01-tgzb-mediumSquareAt3X.jpg",
-      "author": "Abdi Latif Dahir and Laura Boushnak",
-      "excerpt": "The country’s people are known for enduring through hardship and turmoil, but many are exhausted by the suffering and dread of daily life after another year of conflict.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
-      "link": "https://www.nytimes.com/2026/11/30/us/politics/trump-family-nvidia-investments-ai-crypto.html",
-      "pubDate": "2026-11-30T10:04:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/30/multimedia/30dc-Nvidia-Hut8-phbl/30dc-Nvidia-Hut8-phbl-mediumSquareAt3X-v2.jpg",
-      "author": "Eric Lipton",
-      "excerpt": "The Trump family is invested in data center and artificial intelligence firms that have partnerships with Nvidia, creating new concerns about conflicts of interest.",
-      "source": "NYT"
-    },
-    {
-      "title": "Challenge to Trump’s R.N.C. Pick Tests His Hold on the G.O.P.",
-      "link": "https://www.nytimes.com/2026/11/30/us/politics/rnc-chair-race-trump-republicans.html",
-      "pubDate": "2026-11-30T10:04:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/09/09/multimedia/30pol-rnc-wtk-hp-promo/30pol-rnc-wtk-hp-promo-mediumSquareAt3X-v2.jpg",
-      "author": "Bayliss Wagner",
-      "excerpt": "The battle to lead the party after a midterm trouncing is emerging as an early testing ground of whether Republicans are willing to defy President Trump.",
-      "source": "NYT"
-    },
-    {
-      "title": "What Taiwan Can Teach America About Building a Chip Industry",
-      "link": "https://www.nytimes.com/2026/11/30/business/taiwan-chips-industrial-policy.html",
-      "pubDate": "2026-11-30T10:00:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/02/multimedia/02biz-taiwan-chips-01-fhzl/02biz-taiwan-chips-01-fhzl-mediumSquareAt3X.jpg",
-      "author": "Steve Lohr",
-      "excerpt": "As Washington pours billions into semiconductor manufacturing, an earlier experiment in Taiwan offers lessons in what government can — and cannot — accomplish.",
-      "source": "NYT"
-    },
-    {
-      "title": "Are We Closer Than We Think to World War III?",
-      "link": "https://www.nytimes.com/2026/11/30/world/europe/world-war-3-iran-ukraine-nuclear-trump.html",
-      "pubDate": "2026-11-30T10:00:32.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/24/multimedia/00int-ideas-ww3-02-ptbf/00int-ideas-ww3-02-ptbf-mediumSquareAt3X.jpg",
-      "author": "Neil MacFarquhar",
-      "excerpt": "In a world increasingly at war, the danger is rising that regional conflicts could merge, pitting great powers directly against one another.",
       "source": "NYT"
     }
   ]
