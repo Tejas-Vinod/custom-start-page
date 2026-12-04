@@ -1,6 +1,42 @@
 {
   "spaceNews": [
     {
+      "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
+      "link": "https://payloadspace.com/vardas-prescription-for-growth-from-ceo-will-bruey/",
+      "pubDate": "2026-12-04T14:00:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/varda-factory-headquarters-1-200x200.png",
+      "author": "Douglas Gorman",
+      "excerpt": "“If we are crystallizing commercial drugs…with the platform to do this three times in 30 days, the cat's out of the bag that this thing is going to take off.” The post Varda’s Prescription for Growth, From CEO Will Bruey appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "China and the US are racing to put astronauts on the moon – who will win?",
+      "link": "https://www.newscientist.com/article/2602530-china-and-the-us-are-racing-to-put-astronauts-on-the-moon-who-will-win/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2026-12-04T09:00:00.000Z",
+      "image": null,
+      "author": "Robin George Andrews",
+      "excerpt": "This century’s space race is heating up. Columnist Robin George Andrews lays out the plans, including the US’s collaborative approach and China’s clandestine programme",
+      "source": "New Scientist"
+    },
+    {
+      "title": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
+      "link": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/",
+      "pubDate": "2026-12-04T08:00:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/image1-e1796329727256-200x200.jpg",
+      "author": "Douglas Gorman",
+      "excerpt": "The first petrol stations started popping up a decade or two after the invention of petrol-powered cars. For satellites, this milestone is taking a lot longer. But fear not—ESA working to fix that. The post Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "The Sky This Week from December 4 to 11: Catch Mercury and the Moon",
+      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-4-to-11-2026/",
+      "pubDate": "2026-12-04T06:00:00.000Z",
+      "image": null,
+      "author": "Alison Klesman",
+      "excerpt": "Friday, December 4Last week, we viewed the Winter Hexagon, which has cleared the eastern horizon by 10 P.M. local time. This week, we’re looking within this large asterism for a smaller one: the Winter Triangle, the cold-weather counterpart of the more famous Summer Triangle that is now setting in the west on December ",
+      "source": "Astronomy Magazine"
+    },
+    {
       "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
       "pubDate": "2026-12-04T05:05:00.000Z",
@@ -361,24 +397,6 @@
       "source": "SpaceNews"
     },
     {
-      "title": "Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance",
-      "link": "https://payloadspace.com/exclusive-orbitinsure-and-sector88-are-building-a-black-box-for-space-insurance/",
-      "pubDate": "2026-11-30T13:59:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-1.13.35-PM-200x200.png",
-      "author": "Victoria Woodburn",
-      "excerpt": "ORBITInsure and sovereign AI platform Sector88 are building a black box for space insurance—an independent record of when a satellite or ground station goes down and when it comes back. The post Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
-      "title": "Kepler Raises $430M Series D as Sovereign Demand Grows",
-      "link": "https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/",
-      "pubDate": "2026-11-30T12:22:24.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/11/260623_T1-Floating_Post_Launch_Image_1920px-200x200.jpg",
-      "author": "Victoria Woodburn",
-      "excerpt": "Kepler closed a $430M Series D to help the Toronto company scale its space infrastructure—bringing its total raised to $650M+. The post Kepler Raises $430M Series D as Sovereign Demand Grows appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
       "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
       "pubDate": "2026-11-28T19:17:04.000Z",
@@ -604,15 +622,6 @@
       "source": "Astronomy Magazine"
     },
     {
-      "title": "What satellites leave behind",
-      "link": "https://www.astronomy.com/science/what-satellites-leave-behind/",
-      "pubDate": "2026-11-19T20:56:19.000Z",
-      "image": null,
-      "author": "Brooks Mendenhall",
-      "excerpt": "Metals from reentering objects are accumulating in the stratosphere in what amounts to an uncontrolled geoengineering experiment. The post What satellites leave behind appeared first on Astronomy Magazine.",
-      "source": "Astronomy Magazine"
-    },
-    {
       "title": "The sweet spot for constellation size",
       "link": "https://spacenews.com/the-sweet-spot-for-constellation-size/",
       "pubDate": "2026-11-19T17:25:17.000Z",
@@ -664,15 +673,6 @@
       "image": null,
       "author": "Matthew Sparkes",
       "excerpt": "Just one nuclear explosion in space would have global and long-lasting repercussions, disabling almost every satellite and creating technological chaos from which it would take years to recover, warn experts",
-      "source": "New Scientist"
-    },
-    {
-      "title": "The end of the universe could emerge suddenly from nothing",
-      "link": "https://www.newscientist.com/article/2598817-the-end-of-the-universe-could-emerge-suddenly-from-nothing/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-11-16T09:00:00.000Z",
-      "image": null,
-      "author": "Leah Crane",
-      "excerpt": "A bubble of absolutely nothing – truly empty space – could be out there in the cosmos. Columnist Leah Crane explores how that could exist, and the peril it puts us in",
       "source": "New Scientist"
     },
     {
@@ -869,6 +869,159 @@
   ],
   "nytNews": [
     {
+      "title": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
+      "pubDate": "2026-12-04T14:37:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-midterm-money-twgp/03pol-midterm-money-twgp-mediumSquareAt3X.jpg",
+      "author": "Theodore Schleifer",
+      "excerpt": "New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.",
+      "source": "NYT"
+    },
+    {
+      "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
+      "link": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
+      "pubDate": "2026-12-04T13:55:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-fed-wvpc/04biz-jobs-report-fed-wvpc-mediumSquareAt3X.jpg",
+      "author": "Colby Smith",
+      "excerpt": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+      "source": "NYT"
+    },
+    {
+      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+      "pubDate": "2026-12-04T13:53:15.000Z",
+      "image": null,
+      "author": "Polina Ivanova",
+      "excerpt": "The authorities said that the situation was under control.",
+      "source": "NYT"
+    },
+    {
+      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
+      "pubDate": "2026-12-04T12:50:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02Turkey-antiquities-01-jzgh/02Turkey-antiquities-01-jzgh-mediumSquareAt3X.jpg",
+      "author": "Ben Hubbard and Elif Ince",
+      "excerpt": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
+      "source": "NYT"
+    },
+    {
+      "title": "What France’s Current Political Moment Shares With Its Fascist Past",
+      "link": "https://www.nytimes.com/2026/12/04/magazine/vichy-france-national-rally.html",
+      "pubDate": "2026-12-04T12:40:36.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/13/magazine/13mag-context-PROMO/13mag-context-PROMO-mediumSquareAt3X.jpg",
+      "author": "Madeleine Schwartz",
+      "excerpt": "In four new films about the Vichy era, French viewers see heralds of the future.",
+      "source": "NYT"
+    },
+    {
+      "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
+      "link": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
+      "pubDate": "2026-12-04T12:21:51.000Z",
+      "image": "https://static01.nyt.com/images/2026/09/22/multimedia/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt-mediumSquareAt3X-v3.jpg",
+      "author": "John Darnton",
+      "excerpt": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
+      "source": "NYT"
+    },
+    {
+      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
+      "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
+      "pubDate": "2026-12-04T12:12:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-mediumSquareAt3X.jpg",
+      "author": "Sui-Lee Wee, Paul Mozur and Xinyun Wu",
+      "excerpt": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
+      "source": "NYT"
+    },
+    {
+      "title": "On the Grill",
+      "link": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
+      "pubDate": "2026-12-04T11:44:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04themorning-nl-TOP-01-klbc/04themorning-nl-TOP-01-klbc-mediumSquareAt3X.jpg",
+      "author": "Sam Sifton",
+      "excerpt": "Senators from both parties pummeled Jensen Huang of Nvidia.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
+      "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
+      "pubDate": "2026-12-04T11:43:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04pol-trump-cash-fwgp/04pol-trump-cash-fwgp-mediumSquareAt3X-v2.jpg",
+      "author": "Shane Goldmacher",
+      "excerpt": "The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.",
+      "source": "NYT"
+    },
+    {
+      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
+      "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
+      "pubDate": "2026-12-04T10:04:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00biz-nvidia-future-1-tcgb/00biz-nvidia-future-1-tcgb-mediumSquareAt3X-v2.jpg",
+      "author": "Kalley Huang",
+      "excerpt": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.",
+      "source": "NYT"
+    },
+    {
+      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
+      "link": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+      "pubDate": "2026-12-04T10:02:55.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00CLI-ANCHOVIES-GONE-01-hckf/00CLI-ANCHOVIES-GONE-01-hckf-mediumSquareAt3X.jpg",
+      "author": "David Gelles",
+      "excerpt": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
+      "source": "NYT"
+    },
+    {
+      "title": "Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?",
+      "link": "https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html",
+      "pubDate": "2026-12-04T10:02:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/2026-11-30-disinfo-superintelligence-index/2026-11-30-disinfo-superintelligence-index-mediumSquareAt3X-v4.png",
+      "author": "Stuart A. Thompson",
+      "excerpt": "An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.",
+      "source": "NYT"
+    },
+    {
+      "title": "Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband",
+      "link": "https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html",
+      "pubDate": "2026-12-04T10:02:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25nat-omar-husband-1-mblv/25nat-omar-husband-1-mblv-mediumSquareAt3X.jpg",
+      "author": "Ernesto Londoño",
+      "excerpt": "A subpoena shows that federal investigators are scrutinizing a lawsuit involving the Minnesota Democrat’s husband, Tim Mynett, and a cannabis venture.",
+      "source": "NYT"
+    },
+    {
+      "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
+      "link": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
+      "pubDate": "2026-12-04T10:02:01.000Z",
+      "image": null,
+      "author": "Brian X. Chen, Kalley Huang and Andria Lo",
+      "excerpt": "The latest Apple Watch and a new Amazon bracelet use A.I. software to overhear and recap everyday chitchat. In our tests, it unnerved people around us.",
+      "source": "NYT"
+    },
+    {
+      "title": "She Lived Out of a Car as a Child. Soon She’ll Lead the Texas Supreme Court.",
+      "link": "https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html",
+      "pubDate": "2026-12-04T10:01:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-texas-courts-1-lqwt/04nat-texas-courts-1-lqwt-mediumSquareAt3X.jpg",
+      "author": "Lauren McGaughy",
+      "excerpt": "The first female chief justice elected to the high court, Maggie Ellis is part of a wave of Democratic judges who could reshape Texas law.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Real Way A.I. Is Going to Ruin Our Lives",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
+      "pubDate": "2026-12-04T10:01:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/opinion/04tarnoff-still/04tarnoff-still-mediumSquareAt3X.jpg",
+      "author": "Ben Tarnoff",
+      "excerpt": "Because L.L.M.s are exceptionally good at helping humans deceive one another, they make a cheap and easy vehicle for scams.",
+      "source": "NYT"
+    },
+    {
+      "title": "Ronny Chieng Cheers Jensen Huang for Repping the Culture",
+      "link": "https://www.nytimes.com/2026/12/04/arts/television/late-night-jensen-huang-affair.html",
+      "pubDate": "2026-12-04T06:56:47.000Z",
+      "image": null,
+      "author": "Trish Bendix",
+      "excerpt": "“I haven’t seen this many people pile on an Asian man since Bruce Lee,” Chieng said on “The Daily Show.”",
+      "source": "NYT"
+    },
+    {
       "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
       "link": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
       "pubDate": "2026-12-04T05:02:09.000Z",
@@ -878,210 +1031,12 @@
       "source": "NYT"
     },
     {
-      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get them Back.",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-      "pubDate": "2026-12-04T05:01:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02Turkey-antiquities-01-jzgh/02Turkey-antiquities-01-jzgh-mediumSquareAt3X.jpg",
-      "author": "Ben Hubbard and Elif Ince",
-      "excerpt": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-      "pubDate": "2026-12-04T03:47:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04pol-trump-cash-fwgp/04pol-trump-cash-fwgp-mediumSquareAt3X.jpg",
-      "author": "Shane Goldmacher",
-      "excerpt": "The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.",
-      "source": "NYT"
-    },
-    {
-      "title": "Hundreds of Animals Found Dead at Flooded Southern California Ranch",
-      "link": "https://www.nytimes.com/2026/12/03/us/california-ranch-animals-dead-storm.html",
-      "pubDate": "2026-12-04T02:12:26.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-storm-animals-tlcz/03nat-storm-animals-tlcz-mediumSquareAt3X.jpg",
-      "author": "Madison Malone Kircher and Livia Albeck-Ripka",
-      "excerpt": "The ranch, in a suburb of Ventura County, was inundated by floodwaters on Tuesday when a nearby levee breached, local officials said.",
-      "source": "NYT"
-    },
-    {
-      "title": "Takeaways From a Contentious Senate Hearing With Jensen Huang, Nvidia’s CEO",
-      "link": "https://www.nytimes.com/2026/12/03/business/jensen-huang-senate-hearing-takeaways.html",
-      "pubDate": "2026-12-04T01:51:18.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03jensen-huang-live-takeaways-tqbg/03jensen-huang-live-takeaways-tqbg-mediumSquareAt3X.jpg",
-      "author": "The New York Times",
-      "excerpt": "For about three hours, the questioning of the Nvidia chief executive was fierce. “You don’t have credibility here,” one senator told him.",
-      "source": "NYT"
-    },
-    {
       "title": "The Key Moment in Jensen Huang’s Senate Testimony",
       "link": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html",
       "pubDate": "2026-12-04T01:46:45.000Z",
       "image": "https://static01.nyt.com/images/2026/12/06/multimedia/03witt1/06huangPrint-klbw-mediumSquareAt3X.jpg",
       "author": "Stephen Witt",
       "excerpt": "The Nvidia C.E.O. seemed particularly unnerved in one telling moment.",
-      "source": "NYT"
-    },
-    {
-      "title": "In Kyiv’s Cultural Heart, Shattered Windows and Broken Lives",
-      "link": "https://www.nytimes.com/2026/12/03/arts/music/kyiv-ukraine-russia-airstrikes-opera-house.html",
-      "pubDate": "2026-12-04T01:39:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03cul-ukraine-opera-mvpw/03cul-ukraine-opera-mvpw-mediumSquareAt3X.jpg",
-      "author": "Adam Nagourney and Jonathan Abrams",
-      "excerpt": "Ukraine’s pre-eminent opera house has kept up performances throughout the war. Then a Russian drone strike damaged the building and killed an 80-year-old orchestra member.",
-      "source": "NYT"
-    },
-    {
-      "title": "After U.S. Arrests Russian Journalist, Moscow Warns of Payback",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/russian-journalist-arrest-payback.html",
-      "pubDate": "2026-12-04T01:04:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-russia-arrest-vwhb/03dc-russia-arrest-vwhb-mediumSquareAt3X.jpg",
-      "author": "Michael Crowley",
-      "excerpt": "The Homeland Security Department said the reporter was a “criminal illegal alien.” The Russian Foreign Ministry denounced the arrest as “unlawful.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Mamdani Uses His Influence in NY Senate Majority Leader Race",
-      "link": "https://www.nytimes.com/2026/12/03/nyregion/mamdani-senate-majority-leader-mayer.html",
-      "pubDate": "2026-12-04T00:08:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03met-majority-leader-promo-gphz/03met-majority-leader-promo-gphz-mediumSquareAt3X.jpg",
-      "author": "Benjamin Oreskes, Sally Goldenberg and Dana Rubinstein",
-      "excerpt": "Mayor Zohran Mamdani began to tell lawmakers that he supported Senator Shelley Mayer to lead the State Senate, but some Democrats didn’t welcome his involvement.",
-      "source": "NYT"
-    },
-    {
-      "title": "Court Ruling Could Lead to Pause on Military Ban on Trans Members",
-      "link": "https://www.nytimes.com/2026/12/03/us/military-ban-transgender-lawsuit-class-action.html",
-      "pubDate": "2026-12-04T00:04:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-military-trans-1-wqvz/03nat-military-trans-1-wqvz-mediumSquareAt3X.jpg",
-      "author": "Jacey Fortin and Dave Philipps",
-      "excerpt": "A federal judge said that a lawsuit challenging the ban could be pursued as a class action. That could extend protections to thousands of other transgender troops.",
-      "source": "NYT"
-    },
-    {
-      "title": "Democrats’ 2028 Presidential Primary Has a Wild-Card State",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/new-hampshire-democratic-2028-primary-election.html",
-      "pubDate": "2026-12-03T23:56:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-onpolitics01-photo-jkwf/03pol-onpolitics01-photo-jkwf-mediumSquareAt3X.jpg",
-      "author": "Jess Bidgood",
-      "excerpt": "It’s small, cold and famously protective of its first-in-the-nation status.",
-      "source": "NYT"
-    },
-    {
-      "title": "Russia Pushes Widely Dismissed Tale of French-British Plot",
-      "link": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
-      "pubDate": "2026-12-03T23:31:14.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/world/03int-russia-disinformation-001/03int-russia-disinformation-001-mediumSquareAt3X.jpg",
-      "author": "Eric Nagourney and Paul Sonne",
-      "excerpt": "A widely derided “transcript” of the French and British leaders plotting against Russia has all the hallmarks of a state-sponsored disinformation campaign, analysts say.",
-      "source": "NYT"
-    },
-    {
-      "title": "Senators Rebuke Nvidia CEO Jensen Huang in Combative 3-Hour Hearing",
-      "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate-hearing.html",
-      "pubDate": "2026-12-03T22:43:33.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-nvidia-ledeall-sub-tjgk/03biz-nvidia-ledeall-sub-tjgk-mediumSquareAt3X.jpg",
-      "author": "Cecilia Kang, Tripp Mickle, Ana Swanson and Catie Edmondson",
-      "excerpt": "In his first public accounting for revelations of an affair with a woman who has been linked to Chinese intelligence, Jensen Huang repeatedly stumbled under withering questioning.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Signals That His Support for Nvidia’s Jensen Huang Has Its Limits",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-nvidia-jensen-huang.html",
-      "pubDate": "2026-12-03T22:41:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-nvidia-fallout-kmhp/03dc-nvidia-fallout-kmhp-mediumSquareAt3X.jpg",
-      "author": "Maggie Haberman, Jonathan Swan and Ana Swanson",
-      "excerpt": "President Trump told The New York Times that Republicans should feel free to investigate Mr. Huang and his company. His remarks come as his embrace of Nvidia’s chief executive becomes a political liability.",
-      "source": "NYT"
-    },
-    {
-      "title": "A Bar Exam Tampering Scandal Upends Arkansas’s Legal Profession",
-      "link": "https://www.nytimes.com/2026/12/03/us/arkansas-lawyers-bar-exam-tampering.html",
-      "pubDate": "2026-12-03T21:36:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-arkansas-lawyers-vjzq/03nat-arkansas-lawyers-vjzq-mediumSquareAt3X.jpg",
-      "author": "Alan Blinder",
-      "excerpt": "An alleged scheme to manipulate bar exam scores over five years has led to 65 felony counts and upended the legal profession in the state.",
-      "source": "NYT"
-    },
-    {
-      "title": "Marco Rubio Has Disqualified Himself From the Presidency",
-      "link": "https://www.nytimes.com/2026/12/03/opinion/rubio-trump-presidency-ozturk-iran.html",
-      "pubDate": "2026-12-03T21:36:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/opinion/03french-newsletter/03french-newsletter-mediumSquareAt3X.jpg",
-      "author": "David French",
-      "excerpt": "The secretary of state will not save the G.O.P.",
-      "source": "NYT"
-    },
-    {
-      "title": "Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
-      "pubDate": "2026-12-03T21:21:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03dc-pentagon-budget-lkzc/03dc-pentagon-budget-lkzc-mediumSquareAt3X.jpg",
-      "author": "Helene Cooper",
-      "excerpt": "Defense Secretary Pete Hegseth has defended his initial request for $1.5 trillion as a “generational investment.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Nvidia’s Jensen Huang Faces Public Scolding at Senate Hearing",
-      "link": "https://www.nytimes.com/2026/12/03/technology/jensen-huang-nvidia-senate.html",
-      "pubDate": "2026-12-03T20:49:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03biz-jensen-scene-1-zwhp/03biz-jensen-scene-1-zwhp-mediumSquareAt3X.jpg",
-      "author": "David McCabe and Kalley Huang",
-      "excerpt": "Nvidia’s Jensen Huang arrived on Capitol Hill in a chauffeured Mercedes-Maybach. His appearance in a Senate hearing was not nearly so polished.",
-      "source": "NYT"
-    },
-    {
-      "title": "Regulation of High-Speed E-Bikes Passes in NYC",
-      "link": "https://www.nytimes.com/2026/12/03/nyregion/nyc-e-bikes-safety-streets-regulations.html",
-      "pubDate": "2026-12-03T20:43:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03met-ebike-bills-gcvt/03met-ebike-bills-gcvt-mediumSquareAt3X.jpg",
-      "author": "Stefanos Chen",
-      "excerpt": "The City Council, which has introduced nearly two dozen bills to regulate electric bikes and scooters, approved six of them.",
-      "source": "NYT"
-    },
-    {
-      "title": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
-      "link": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
-      "pubDate": "2026-12-03T20:21:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/world/03int-vatican-abuse-03/03int-vatican-abuse-03-mediumSquareAt3X.jpg",
-      "author": "Elisabetta Povoledo",
-      "excerpt": "Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.",
-      "source": "NYT"
-    },
-    {
-      "title": "Oregon Supreme Court Upholds Limits on Gun Magazine Capacity",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/oregon-supreme-court-gun-control.html",
-      "pubDate": "2026-12-03T20:02:21.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03nat-oregon-guncontrol-1-hvkl/03nat-oregon-guncontrol-1-hvkl-mediumSquareAt3X.jpg",
-      "author": "Anna Griffin",
-      "excerpt": "The ruling from the state’s high court came four years after Oregon voters narrowly approved a suite of gun control measures, including the magazine limits.",
-      "source": "NYT"
-    },
-    {
-      "title": "In AR-15 Case, Justice Amy Coney Barrett Emerges as Pivotal Figure",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/the-docket-barrett-guns.html",
-      "pubDate": "2026-12-03T17:01:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03thedocket-nl-coney-cvbg/03thedocket-nl-coney-cvbg-mediumSquareAt3X-v2.jpg",
-      "author": "Adam Liptak",
-      "excerpt": "At Supreme Court arguments over banning the weapons, she appeared to sketch out a plan to address gun violence.",
-      "source": "NYT"
-    },
-    {
-      "title": "Best TV Shows of 2026",
-      "link": "https://www.nytimes.com/2026/12/03/arts/television/best-tv-shows-2026.html",
-      "pubDate": "2026-12-03T15:24:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/arts/03cul-best-tv-promo/03cul-best-tv-promo-mediumSquareAt3X.jpg",
-      "author": "James Poniewozik and Caroline Darya Framke",
-      "excerpt": "Our television critics on the best shows of the year.",
-      "source": "NYT"
-    },
-    {
-      "title": "The TV Shows the Most Times Readers Want to Watch",
-      "link": "https://www.nytimes.com/2026/12/03/arts/television/most-saved-tv-shows-2026.html",
-      "pubDate": "2026-12-03T10:03:51.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03cul-best-tv-saves-kjvf/03cul-best-tv-saves-kjvf-mediumSquareAt3X.jpg",
-      "author": "The New York Times",
-      "excerpt": "This year, The Times listed the best TV shows of the 21st century. Here are the ones that were saved on the most reader watch lists.",
       "source": "NYT"
     }
   ]
