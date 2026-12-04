@@ -1,6 +1,60 @@
 {
   "spaceNews": [
     {
+      "title": "Astronomers catch a comet masquerading as an asteroid",
+      "link": "https://www.astronomy.com/science/astronomers-catch-a-comet-masquerading-as-an-asteroid/",
+      "pubDate": "2026-12-04T22:00:00.000Z",
+      "image": null,
+      "author": "Alison Klesman",
+      "excerpt": "For nearly 30 years, the near-Earth object 1998 SH2 appeared to be an ordinary asteroid: a 1,250-foot-wide (380 meters) chunk of rock orbiting the Sun. Then astronomers aimed radar at it in August 2025 as it passed close to Earth — and found nothing where predictions said the object should be. A few days later,Continue",
+      "source": "Astronomy Magazine"
+    },
+    {
+      "title": "SpaceX launches Canadian radar-imaging satellites from Cape Canaveral",
+      "link": "https://spaceflightnow.com/2026/12/04/spacex-launches-canadian-radar-imaging-satellites-from-cape-canaveral/",
+      "pubDate": "2026-12-04T21:48:47.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261204_MDA_Chorus_launch_JP-1.jpeg",
+      "author": "Houston Harwood",
+      "excerpt": "The Falcon 9 roared above Space Launch Complex 40 at Cape Canaveral Space Force Station on time, at 7:55 a.m. EST (1255 UTC), before tilting into a northeasterly trajectory and accelerating to more than 20 times the speed of sound, powering its payloads to their destination orbits. Along with the two radar-imaging spac",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "Artemis III Crew Inspects Orion",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "pubDate": "2026-12-04T17:19:39.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261117-ph-kls01-0048orig.jpg?w=2048",
+      "author": "HQ Web Team",
+      "excerpt": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will c",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "pubDate": "2026-12-04T15:22:27.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+      "author": "Lauren E. Low",
+      "excerpt": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec. 8, to share progress toward a sustained presence on the lunar surface with international and commercial partners. The agency’s delegation, led by NASA Administrator Jared Isaacman, will take part in the following a",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "pubDate": "2026-12-04T15:01:22.000Z",
+      "image": "https://images-assets.nasa.gov/image/art002e016281/art002e016281~large.jpg?w=1920&amp;h=1440&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+      "author": "Katrina Lee",
+      "excerpt": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer tracking campaign shows organizations around the world can successf",
+      "source": "NASA"
+    },
+    {
+      "title": "AFAS offers free GED program for spouses, children",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4668520/afas-offers-free-ged-program-for-spouses-children/",
+      "pubDate": "2026-12-04T14:00:00.000Z",
+      "image": "https://media.defense.gov/2026/Nov/06/2004024281/700/700/0/260429-F-NX073-1213.PNG",
+      "author": "Pentagon News",
+      "excerpt": "The initiative covers study materials, 24/7 tutoring, practice tests, academic advising and exam vouchers for active-duty, Guard, Reserve and retired Department of the Air Force families.",
+      "source": "Space Force"
+    },
+    {
       "title": "Varda’s Prescription for Growth, From CEO Will Bruey",
       "link": "https://payloadspace.com/vardas-prescription-for-growth-from-ceo-will-bruey/",
       "pubDate": "2026-12-04T14:00:00.000Z",
@@ -55,7 +109,7 @@
       "source": "NASA"
     },
     {
-      "title": "SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
+      "title": "Launch preview: SpaceX Falcon 9 rocket to launch Canadian radar-imaging satellites from Cape Canaveral",
       "link": "https://spaceflightnow.com/2026/12/04/spacex-falcon-9-rocket-to-launch-canadian-radar-imaging-satellites-from-cape-canaveral/",
       "pubDate": "2026-12-04T01:38:38.000Z",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261203-Chorus.jpg",
@@ -85,7 +139,7 @@
       "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
       "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
       "pubDate": "2026-12-03T19:27:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/america’s-first-homestead-claim/homesteadnhp_oli2_20261005_th.jpg?w=300&#038;h=300&#038;fit=clip",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=300&#038;h=300&#038;fit=clip",
       "author": "",
       "excerpt": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
       "source": "NASA"
@@ -181,33 +235,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-      "pubDate": "2026-12-03T07:56:43.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05082_opgs_edr_ncam_NLB_848650746EDR_F1270000NCAM00353M_.jpg?w=1024&#038;h=1024&#038;fit=clip",
-      "author": "",
-      "excerpt": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov. 23, 2026 This Thursday, our American colleagues will celebrate Thanksgiving, a chance to stop, relax with friends and family, and to ",
-      "source": "NASA"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/",
-      "pubDate": "2026-12-03T07:12:31.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/november/https___mars.nasa.gov_msl-raw-images_msss_05077_mcam_5077ML1102810451307258C00_DXXX.jpg?w=672&#038;h=896&#038;fit=clip",
-      "author": "",
-      "excerpt": "Written by Amelie Roberts, Research Scientist at Johns Hopkins University Earth planning date: Friday, Nov. 19, 2026 This week, Curiosity dedicated a large portion of its dedicated science time to image these beautifully striped buttes towering hundreds of meters above the rover. Our observations included a 360-degree ",
-      "source": "NASA"
-    },
-    {
-      "title": "APOD: 2026 December 3 – The Dragon’s Egg",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-3-the-dragons-egg/",
-      "pubDate": "2026-12-03T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/dragon_egg.jpg?w=2048&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 3 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professio",
-      "source": "NASA"
-    },
-    {
       "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
       "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
       "pubDate": "2026-12-03T02:00:00.000Z",
@@ -274,7 +301,7 @@
       "title": "DAF publishes updated sexual assault prevention and response program instruction, enhancing victim support and independent oversight",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4661438/daf-publishes-updated-sexual-assault-prevention-and-response-program-instructio/",
       "pubDate": "2026-12-02T13:00:00.000Z",
-      "image": null,
+      "image": "https://media.defense.gov/2026/Dec/04/2004040616/700/700/0/261204-F-AF999-1036.PNG",
       "author": "Pentagon News",
       "excerpt": "The Department of the Air Force published DAFI 90-6001, consolidating statutory mandates and Department of War policy to transition installation sexual assault response coordinators to command-level oversight while expanding reporting avenues, recovery care and advocacy services across the total force.",
       "source": "Space Force"
@@ -541,15 +568,6 @@
       "source": "Spaceflight Now"
     },
     {
-      "title": "As it happened: NG-25 preview news teleconference",
-      "link": "https://spaceflightnow.com/2026/11/23/as-it-happened-ng-25-preview-news-teleconference/",
-      "pubDate": "2026-11-23T18:00:35.000Z",
-      "image": null,
-      "author": "Will Robinson-Smith",
-      "excerpt": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
-      "source": "Spaceflight Now"
-    },
-    {
       "title": "The amazing Crab Nebula",
       "link": "https://www.astronomy.com/observing/the-amazing-crab-nebula/",
       "pubDate": "2026-11-23T16:00:00.000Z",
@@ -611,15 +629,6 @@
       "author": "Leah Crane",
       "excerpt": "After an eight-year voyage towards the sun, the BepiColombo spacecraft can finally begin its mission to unpick the many mysteries of our solar system's smallest planet",
       "source": "New Scientist"
-    },
-    {
-      "title": "The Sky This Week from November 20 to 27: Uranus at opposition",
-      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-november-20-to-27-2026/",
-      "pubDate": "2026-11-20T06:00:00.000Z",
-      "image": null,
-      "author": "Alison Klesman",
-      "excerpt": "Friday, November 20The Moon passes 5° north of Neptune at 8 A.M. EST, then passes 7° north of Saturn at 8 P.M. EST. They remain visible all evening, forming a triangle in southern Pisces and northern Cetus. The Moon and Saturn are visible to the naked eye, but Neptune will be invisible without binoculars orContinue rea",
-      "source": "Astronomy Magazine"
     },
     {
       "title": "The sweet spot for constellation size",
@@ -764,15 +773,6 @@
       "author": "Pentagon News",
       "excerpt": "The United States Space Force is launching Guardian Spark, a new annual outreach program that connects Guardians with students in grades 3 to 12 to share the mission, people and opportunities behind the nation’s newest military service.",
       "source": "Space Force"
-    },
-    {
-      "title": "First Guardians complete Jungle Operations Training Course in Panama",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4622101/first-guardians-complete-jungle-operations-training-course-in-panama/",
-      "pubDate": "2026-10-08T15:16:17.000Z",
-      "image": "https://media.defense.gov/2026/Oct/08/2004013362/700/700/0/260925-A-LY455-1368.JPG",
-      "author": "U.S. Army Sgt. Alyssa Norton",
-      "excerpt": "Two U.S. Space Force officers became the first Guardians to complete the Jungle Operations Training Course-Panama at Aeronaval Base Cristóbal Colón.",
-      "source": "Space Force"
     }
   ],
   "industryNews": [
@@ -869,174 +869,156 @@
   ],
   "nytNews": [
     {
-      "title": "Dark Money and Sly Tricks Were Everywhere in Final Days of Midterms",
-      "link": "https://www.nytimes.com/2026/12/04/us/politics/midterm-elections-dark-money.html",
-      "pubDate": "2026-12-04T14:37:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03pol-midterm-money-twgp/03pol-midterm-money-twgp-mediumSquareAt3X.jpg",
-      "author": "Theodore Schleifer",
-      "excerpt": "New filings revealed a surge of late money from shadowy groups tied to both parties, showing the increasingly opaque nature of spending on American elections.",
+      "title": "Job Market Treads Water as a Shrinking Work Force Meets Lower Hiring",
+      "link": "https://www.nytimes.com/2026/12/04/business/economy/november-jobs-report-labor-market.html",
+      "pubDate": "2026-12-04T22:01:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-lmpg/04biz-jobs-report-lmpg-mediumSquareAt3X.jpg",
+      "author": "Lydia DePillis",
+      "excerpt": "Employers shed jobs in November while the unemployment rate sank, showing a tight supply of workers even with anemic job creation.",
       "source": "NYT"
     },
     {
-      "title": "Despite Lackluster Job Gains, Fed Remains Focused on Inflation",
-      "link": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-      "pubDate": "2026-12-04T13:55:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-fed-wvpc/04biz-jobs-report-fed-wvpc-mediumSquareAt3X.jpg",
-      "author": "Colby Smith",
-      "excerpt": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
+      "title": "John Bolton Is Sentenced to 6 Months for Mishandling Classified Information",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/bolton-prison-classified-information.html",
+      "pubDate": "2026-12-04T21:25:31.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-bolton-mjhp/dc-bolton-mjhp-mediumSquareAt3X.jpg",
+      "author": "Glenn Thrush",
+      "excerpt": "The prison sentence was a stunning fall for John Bolton, a hawkish foreign policy expert who clashed with the president as national security adviser in the first Trump administration.",
       "source": "NYT"
     },
     {
-      "title": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-      "pubDate": "2026-12-04T13:53:15.000Z",
+      "title": "Taiwan Chip Giant’s U.S. Factory In the Spotlight Amid Global A.I. Contest",
+      "link": "https://www.nytimes.com/2026/12/04/technology/taiwan-tsmc-ai-chips-arizona-trump.html",
+      "pubDate": "2026-12-04T21:06:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/TSMC-jensen-fkgv/TSMC-jensen-fkgv-mediumSquareAt3X.jpg",
+      "author": "Don Clark",
+      "excerpt": "President Trump visited the Arizona manufacturing complex of Taiwan Semiconductor Manufacturing Company, the world’s leading producer of advanced chips, on Friday.",
+      "source": "NYT"
+    },
+    {
+      "title": "Judge Allows Closure of Kennedy Center for Trump’s Renovation Plan",
+      "link": "https://www.nytimes.com/2026/12/04/arts/kennedy-center-closure-renovation-allowed.html",
+      "pubDate": "2026-12-04T20:52:45.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04cul-kennedy-closure-bwhk/04cul-kennedy-closure-bwhk-mediumSquareAt3X.jpg",
+      "author": "Julia Jacobs and Zach Montague",
+      "excerpt": "The center says shuttering the center’s main building is the best way to make necessary repairs. The president suggested they would not begin until his efforts were recognized.",
+      "source": "NYT"
+    },
+    {
+      "title": "Supreme Court Allows Execution of Fort Hood Shooter, Nidal Malik Hasan",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/supreme-court-fort-hood-hasan.html",
+      "pubDate": "2026-12-04T20:48:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00dc-scotus-hasan-tbmz/00dc-scotus-hasan-tbmz-mediumSquareAt3X.jpg",
+      "author": "Abbie VanSickle",
+      "excerpt": "Lawyers for former Maj. Nidal Malik Hasan had asked the justices to pause his execution to give him the opportunity challenge his conviction and death sentence in the federal courts.",
+      "source": "NYT"
+    },
+    {
+      "title": "Siding With D.C. and Virginia, Judge Keeps Trump’s Triumphal Arch on Hold",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/trump-arch-injunction.html",
+      "pubDate": "2026-12-04T20:45:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-arch-zjqt/04dc-arch-zjqt-mediumSquareAt3X.jpg",
+      "author": "Zach Montague",
+      "excerpt": "Construction had been temporarily halted in parallel cases in two districts, with Democrats poised to scrutinize the project further after taking control of Congress.",
+      "source": "NYT"
+    },
+    {
+      "title": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+      "pubDate": "2026-12-04T20:22:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-china-cyber-kvzh/04dc-china-cyber-kvzh-mediumSquareAt3X.jpg",
+      "author": "Dustin Volz, Julian E. Barnes and Glenn Thrush",
+      "excerpt": "Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.",
+      "source": "NYT"
+    },
+    {
+      "title": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+      "link": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
+      "pubDate": "2026-12-04T20:17:51.000Z",
       "image": null,
-      "author": "Polina Ivanova",
-      "excerpt": "The authorities said that the situation was under control.",
+      "author": "Tung Ngo and Karla Adam",
+      "excerpt": "Than Nhon pulled a man from the tracks just before a train passed. Only after rescuing him did he realize it was his friend Nguyen Dinh Dinh.",
       "source": "NYT"
     },
     {
-      "title": "Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.",
-      "link": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-      "pubDate": "2026-12-04T12:50:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02Turkey-antiquities-01-jzgh/02Turkey-antiquities-01-jzgh-mediumSquareAt3X.jpg",
-      "author": "Ben Hubbard and Elif Ince",
-      "excerpt": "Zeynep Boz’s work seeking to bring home looted Turkish antiquities has put her at odds with prominent museums and wealthy collectors.",
+      "title": "Democrats Keep Schumer and Jeffries, Showing the Clout of the Center",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/democrats-schumer-jeffries-centrism.html",
+      "pubDate": "2026-12-04T20:09:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-Democrats-wmcj/04dc-Democrats-wmcj-mediumSquareAt3X-v2.jpg",
+      "author": "Annie Karni",
+      "excerpt": "The overwhelming victories by the two established leaders demonstrated that while the party’s loudest voices are on the far left, its base of power in Congress remains in the middle.",
       "source": "NYT"
     },
     {
-      "title": "What France’s Current Political Moment Shares With Its Fascist Past",
-      "link": "https://www.nytimes.com/2026/12/04/magazine/vichy-france-national-rally.html",
-      "pubDate": "2026-12-04T12:40:36.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/13/magazine/13mag-context-PROMO/13mag-context-PROMO-mediumSquareAt3X.jpg",
-      "author": "Madeleine Schwartz",
-      "excerpt": "In four new films about the Vichy era, French viewers see heralds of the future.",
+      "title": "Jensen Huang’s Testimony Reveals Blind Spot on China",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/jensen-huang-china-blind-spot.html",
+      "pubDate": "2026-12-04T19:49:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04dc-HUANG-ASSESS-pgzf/04dc-HUANG-ASSESS-pgzf-mediumSquareAt3X.jpg",
+      "author": "David E. Sanger",
+      "excerpt": "The Nvidia chief’s testimony raised the question of whether his seeming innocence about the security environment was an act, or whether he truly didn’t notice what was happening across the globe.",
       "source": "NYT"
     },
     {
-      "title": "There’s More Than One Way to Smuggle a Story Out of Communist Poland",
-      "link": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
-      "pubDate": "2026-12-04T12:21:51.000Z",
-      "image": "https://static01.nyt.com/images/2026/09/22/multimedia/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt/00-PROJECTS-175-EYEWITNESS-POLAND-lmkt-mediumSquareAt3X-v3.jpg",
-      "author": "John Darnton",
-      "excerpt": "Defiant shipyard workers showed this reporter that Communism wasn’t long for this world.",
+      "title": "Eric Trump’s New Venture Fund, Perigon, Promises Special Access to Deals",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/eric-trump-perigon.html",
+      "pubDate": "2026-12-04T18:22:18.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/dc-erictrump-fund-qlvz/dc-erictrump-fund-qlvz-mediumSquareAt3X.jpg",
+      "author": "Maureen Farrell and Eric Lipton",
+      "excerpt": "The second son of President Trump joins his older brother by entering the venture capital industry, creating new conflict-of-interest questions.",
       "source": "NYT"
     },
     {
-      "title": "Scams, Lawsuits and Data Centers: The Man Married to Alice Huang",
-      "link": "https://www.nytimes.com/2026/12/04/business/alice-huang-husband-nvidia.html",
-      "pubDate": "2026-12-04T12:12:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/business/00huang-family/00huang-family-mediumSquareAt3X.jpg",
-      "author": "Sui-Lee Wee, Paul Mozur and Xinyun Wu",
-      "excerpt": "Kang Wei spent two decades operating in the gray zone of Chinese finance. He emerged from failed deals and fraud accusations to build the data centers at the heart of the Nvidia spy saga.",
-      "source": "NYT"
-    },
-    {
-      "title": "On the Grill",
-      "link": "https://www.nytimes.com/2026/12/04/briefing/jensen-huang-nvidia.html",
-      "pubDate": "2026-12-04T11:44:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04themorning-nl-TOP-01-klbc/04themorning-nl-TOP-01-klbc-mediumSquareAt3X.jpg",
-      "author": "Sam Sifton",
-      "excerpt": "Senators from both parties pummeled Jensen Huang of Nvidia.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Super PAC Spent Nearly All Its Cash, $471 Million, on Midterm Losses",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/trump-maga-inc-midterm-elections-republican-party.html",
-      "pubDate": "2026-12-04T11:43:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04pol-trump-cash-fwgp/04pol-trump-cash-fwgp-mediumSquareAt3X-v2.jpg",
-      "author": "Shane Goldmacher",
-      "excerpt": "The president’s group, MAGA Inc., had just $3.5 million left as of late last month, new filings showed, as he enters the lame-duck phase of his second term.",
-      "source": "NYT"
-    },
-    {
-      "title": "Nvidia’s Future Is One of Unrelenting Scrutiny",
-      "link": "https://www.nytimes.com/2026/12/04/technology/nvidia-jensen-huang-future.html",
-      "pubDate": "2026-12-04T10:04:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00biz-nvidia-future-1-tcgb/00biz-nvidia-future-1-tcgb-mediumSquareAt3X-v2.jpg",
-      "author": "Kalley Huang",
-      "excerpt": "Jensen Huang’s testimony did not satisfy lawmakers, who said they would keep focusing on his company’s role in national security.",
-      "source": "NYT"
-    },
-    {
-      "title": "El Niño Drives Peru’s Anchovies Out of Reach",
-      "link": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-      "pubDate": "2026-12-04T10:02:55.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00CLI-ANCHOVIES-GONE-01-hckf/00CLI-ANCHOVIES-GONE-01-hckf-mediumSquareAt3X.jpg",
-      "author": "David Gelles",
-      "excerpt": "El Niño is sending shock waves through the global seafood industry by driving anchovies, a key ingredient in food for farmed fish, beyond the reach of fishermen.",
-      "source": "NYT"
-    },
-    {
-      "title": "Who Is Using ‘Super Intelligence,’ Trump’s Preferred A.I. Term?",
-      "link": "https://www.nytimes.com/2026/12/04/technology/trump-super-intelligence-use.html",
-      "pubDate": "2026-12-04T10:02:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/2026-11-30-disinfo-superintelligence-index/2026-11-30-disinfo-superintelligence-index-mediumSquareAt3X-v4.png",
-      "author": "Stuart A. Thompson",
-      "excerpt": "An analysis of corporate filings, transcripts and social media posts shows the term is not being widely used.",
-      "source": "NYT"
-    },
-    {
-      "title": "Subpoena Suggests Prosecutors Are Investigating Ilhan Omar’s Husband",
-      "link": "https://www.nytimes.com/2026/12/04/us/ilhan-omar-husband-investigation-cannabis.html",
-      "pubDate": "2026-12-04T10:02:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25nat-omar-husband-1-mblv/25nat-omar-husband-1-mblv-mediumSquareAt3X.jpg",
-      "author": "Ernesto Londoño",
-      "excerpt": "A subpoena shows that federal investigators are scrutinizing a lawsuit involving the Minnesota Democrat’s husband, Tim Mynett, and a cannabis venture.",
-      "source": "NYT"
-    },
-    {
-      "title": "Apple and Amazon Want to Help Us Remember Everything. Is This a Good Idea?",
-      "link": "https://www.nytimes.com/2026/12/04/technology/personaltech/apple-watch-amazon-bee-recorded-conversations.html",
-      "pubDate": "2026-12-04T10:02:01.000Z",
+      "title": "What’s a Neocloud? The A.I. Bet You Didn’t Know You Were Making.",
+      "link": "https://www.nytimes.com/2026/12/04/opinion/neocloud-ai-debt-retirement-fund.html",
+      "pubDate": "2026-12-04T18:20:01.000Z",
       "image": null,
-      "author": "Brian X. Chen, Kalley Huang and Andria Lo",
-      "excerpt": "The latest Apple Watch and a new Amazon bracelet use A.I. software to overhear and recap everyday chitchat. In our tests, it unnerved people around us.",
+      "author": "Natasha Sarin, Emily Holzknecht and Brandon Belk-Yee",
+      "excerpt": "The economist Natasha Sarin explains the multibillion-dollar question looming over A.I.",
       "source": "NYT"
     },
     {
-      "title": "She Lived Out of a Car as a Child. Soon She’ll Lead the Texas Supreme Court.",
-      "link": "https://www.nytimes.com/2026/12/04/us/maggie-ellis-texas-supreme-court.html",
-      "pubDate": "2026-12-04T10:01:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-texas-courts-1-lqwt/04nat-texas-courts-1-lqwt-mediumSquareAt3X.jpg",
-      "author": "Lauren McGaughy",
-      "excerpt": "The first female chief justice elected to the high court, Maggie Ellis is part of a wave of Democratic judges who could reshape Texas law.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Real Way A.I. Is Going to Ruin Our Lives",
-      "link": "https://www.nytimes.com/2026/12/04/opinion/technology/ai-scams-cyberattacks-destroy-trust.html",
-      "pubDate": "2026-12-04T10:01:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/opinion/04tarnoff-still/04tarnoff-still-mediumSquareAt3X.jpg",
-      "author": "Ben Tarnoff",
-      "excerpt": "Because L.L.M.s are exceptionally good at helping humans deceive one another, they make a cheap and easy vehicle for scams.",
-      "source": "NYT"
-    },
-    {
-      "title": "Ronny Chieng Cheers Jensen Huang for Repping the Culture",
-      "link": "https://www.nytimes.com/2026/12/04/arts/television/late-night-jensen-huang-affair.html",
-      "pubDate": "2026-12-04T06:56:47.000Z",
-      "image": null,
-      "author": "Trish Bendix",
-      "excerpt": "“I haven’t seen this many people pile on an Asian man since Bruce Lee,” Chieng said on “The Daily Show.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/democrats-260-house-seats-minnesota-jake-johnson.html",
-      "pubDate": "2026-12-04T05:02:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00pol-dems-house-260-gbmz/00pol-dems-house-260-gbmz-mediumSquareAt3X.jpg",
+      "title": "TikTok’s Stocking the Capitol Rates Candidates on Super PAC and Corporate Cash Ties",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/tiktok-candidates-corporate-pac-money.html",
+      "pubDate": "2026-12-04T18:16:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00pol-campaign-finance-influencer01-photo-mzbh/00pol-campaign-finance-influencer01-photo-mzbh-mediumSquareAt3X.jpg",
       "author": "John Yoon",
-      "excerpt": "Adding to the Democrats’ midterm wave, a former high school math teacher unseated a Republican incumbent in southern Minnesota.",
+      "excerpt": "Social-media creators are turning dry campaign filings into viral content, captivating voters, boosting outsider candidates and irritating incumbents.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Trump and Kennedy Have Overruled F.D.A. Scientists on Product Safety",
+      "link": "https://www.nytimes.com/2026/12/04/health/fda-trump-kennedy-interference.html",
+      "pubDate": "2026-12-04T17:26:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/10/07/multimedia/00dc-fda-interefence/00dc-fda-interefence-mediumSquareAt3X-v2.jpg",
+      "author": "Christina Jewett",
+      "excerpt": "The actions represent an unusual level of interference in an agency that is supposed to be nonpolitical and driven by science.",
       "source": "NYT"
     },
     {
       "title": "The Key Moment in Jensen Huang’s Senate Testimony",
       "link": "https://www.nytimes.com/2026/12/03/opinion/jensen-huang-nvidia-testimony-hearing.html",
-      "pubDate": "2026-12-04T01:46:45.000Z",
+      "pubDate": "2026-12-04T17:06:43.000Z",
       "image": "https://static01.nyt.com/images/2026/12/06/multimedia/03witt1/06huangPrint-klbw-mediumSquareAt3X.jpg",
       "author": "Stephen Witt",
       "excerpt": "The Nvidia C.E.O. seemed particularly unnerved in one telling moment.",
+      "source": "NYT"
+    },
+    {
+      "title": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
+      "link": "https://www.nytimes.com/2026/12/04/business/economy/jobs-economy-labor-market-size.html",
+      "pubDate": "2026-12-04T16:22:59.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04biz-jobs-report-labor-market-qlmc/04biz-jobs-report-labor-market-qlmc-mediumSquareAt3X.jpg",
+      "author": "Ben Casselman",
+      "excerpt": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Tragic Last Stop in a Bus Driver’s Joyful Life",
+      "link": "https://www.nytimes.com/2026/12/04/us/bus-driver-shot-culver-city-los-angeles.html",
+      "pubDate": "2026-12-04T10:02:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/04nat-bus-driver-gvjw/04nat-bus-driver-gvjw-mediumSquareAt3X.jpg",
+      "author": "Corina Knoll",
+      "excerpt": "Bruce Rodriguez, a bus driver in Los Angeles County, was the cornerstone of his family.",
       "source": "NYT"
     }
   ]
