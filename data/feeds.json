@@ -1,10 +1,19 @@
 {
   "spaceNews": [
     {
-      "title": "Live coverage: SpaceX to launch intelligence-gathering satellites for the NRO",
+      "title": "Guardian Week kicks off by welcoming top 40 elite Space Force teams to Guardian Arena IV",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669600/guardian-week-kicks-off-by-welcoming-top-40-elite-space-force-teams-to-guardian/",
+      "pubDate": "2026-12-05T23:20:00.000Z",
+      "image": "https://media.defense.gov/2026/Dec/05/2004040948/700/700/0/261205-F-CO632-1321.JPG",
+      "author": "Capt. Katie Cashin",
+      "excerpt": "The Space Force launched the highly competitive Guardian Arena IV at the Kennedy Space Center, bringing together 120 elite competitors to test their physical and mental readiness through challenges designed to forge the core Guardian ethos.",
+      "source": "Space Force"
+    },
+    {
+      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
       "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
       "pubDate": "2026-12-05T18:44:12.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL-132_liftoff.jpeg",
       "author": "Will Robinson-Smith",
       "excerpt": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
       "source": "Spaceflight Now"
@@ -755,15 +764,6 @@
       "author": "Pentagon News",
       "excerpt": "Effective Oct. 7, SPACEFOR-SOC was activated as a component field command of the U.S. Space Force.",
       "source": "Space Force"
-    },
-    {
-      "title": "Space Force launches Guardian Spark outreach program to inspire students nationwide",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4624333/space-force-launches-guardian-spark-outreach-program-to-inspire-students-nation/",
-      "pubDate": "2026-10-13T15:33:00.000Z",
-      "image": "https://media.defense.gov/2026/Oct/13/2004014355/700/700/0/261013-F-AF999-1011.JPG",
-      "author": "Pentagon News",
-      "excerpt": "The United States Space Force is launching Guardian Spark, a new annual outreach program that connects Guardians with students in grades 3 to 12 to share the mission, people and opportunities behind the nation’s newest military service.",
-      "source": "Space Force"
     }
   ],
   "industryNews": [
@@ -860,30 +860,66 @@
   ],
   "nytNews": [
     {
+      "title": "Man Dies A Week After Subway Attack, Family Says",
+      "link": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
+      "pubDate": "2026-12-06T02:39:28.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/04met-subway-attack/04met-subway-attack-mediumSquareAt3X-v2.jpg",
+      "author": "Miles G. Cohen",
+      "excerpt": "The man, Liang Jiecai, 42, was attacked last month by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.",
+      "source": "NYT"
+    },
+    {
+      "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
+      "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
+      "pubDate": "2026-12-06T02:32:44.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-fthood-scene-jvtq/05nat-fthood-scene-jvtq-mediumSquareAt3X.jpg",
+      "author": "Pooja Salhotra and Marisela Cruz",
+      "excerpt": "Survivors and victims’ family members watched former Maj. Nidal Malik Hasan be put to death by firing squad. Outside the military base, those who oppose the death penalty protested.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Firing Squad Execution of the Fort Hood Killer",
+      "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html",
+      "pubDate": "2026-12-06T01:00:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
+      "author": "Pooja Salhotra and Marisela Cruz",
+      "excerpt": "A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.",
+      "source": "NYT"
+    },
+    {
+      "title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
+      "pubDate": "2026-12-06T00:56:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05pol-wisconsin-gop-kzhc/05pol-wisconsin-gop-kzhc-mediumSquareAt3X.jpg",
+      "author": "Tim Balk",
+      "excerpt": "A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.",
+      "source": "NYT"
+    },
+    {
+      "title": "China Tested a Space-Based Weapon, U.S. Official Says",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
+      "pubDate": "2026-12-06T00:43:39.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg",
+      "author": "Julian E. Barnes, William J. Broad and Zeyi Yang",
+      "excerpt": "Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.",
+      "source": "NYT"
+    },
+    {
       "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
       "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-      "pubDate": "2026-12-05T21:25:14.000Z",
+      "pubDate": "2026-12-06T00:31:13.000Z",
       "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
       "author": "John Ismay, Marisela Cruz and Abbie VanSickle",
       "excerpt": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
       "source": "NYT"
     },
     {
-      "title": "Luigi Mangione Asks for 25-Year Sentence, Says He Is ‘Not a Hero’ for CEO Killing",
-      "link": "https://www.nytimes.com/2026/12/05/nyregion/luigi-mangione-sentence-unitedhealthcare-ceo-killing.html",
-      "pubDate": "2026-12-05T20:23:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05met-mangione-memo-topart-01-fjwb/05met-mangione-memo-topart-01-fjwb-mediumSquareAt3X.jpg",
-      "author": "Hurubie Meko",
-      "excerpt": "In a sentencing filing, Luigi Mangione’s lawyers said he was driven to kill a UnitedHealthcare chief executive after crippling pain and his struggles with navigating the health care system.",
-      "source": "NYT"
-    },
-    {
-      "title": "Grand Theft Chips",
-      "link": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html",
-      "pubDate": "2026-12-05T18:01:47.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dowd-hpjq/05dowd-hpjq-mediumSquareAt3X-v2.jpg",
-      "author": "Maureen Dowd",
-      "excerpt": "Congress awakens to critique the merger of Huang & Huang.",
+      "title": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
+      "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
+      "pubDate": "2026-12-05T23:47:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-pardons-topart-01-tzlf/05dc-pardons-topart-01-tzlf-mediumSquareAt3X.jpg",
+      "author": "Sharon LaFraniere and Kenneth P. Vogel",
+      "excerpt": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
       "source": "NYT"
     },
     {
@@ -896,12 +932,12 @@
       "source": "NYT"
     },
     {
-      "title": "The C.I.A. Didn’t Kill J.F.K. What It Actually Did Is Bad Enough.",
-      "link": "https://www.nytimes.com/2026/12/05/opinion/mcdonagh-cia-coup-trump-cuba.html",
-      "pubDate": "2026-12-05T12:00:25.000Z",
-      "image": null,
-      "author": "Tim Weiner",
-      "excerpt": "A White House that will sabotage a government abroad may well subvert democracy at home.",
+      "title": "What Life Isn’t Worth 8 Cents?",
+      "link": "https://www.nytimes.com/2026/12/05/opinion/malnutrition-starvation-usaid.html",
+      "pubDate": "2026-12-05T12:09:57.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/opinion/05kristof/05kristof-mediumSquareAt3X.jpg",
+      "author": "Nicholas Kristof",
+      "excerpt": "If you could save a life for basically no money, would you?",
       "source": "NYT"
     },
     {
@@ -941,21 +977,12 @@
       "source": "NYT"
     },
     {
-      "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-      "link": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-      "pubDate": "2026-12-05T09:55:43.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05int-china-nvidia-reax-bvjm/05int-china-nvidia-reax-bvjm-mediumSquareAt3X.jpg",
-      "author": "Lily Kuo",
-      "excerpt": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher controls on advanced chip exports.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S.-China A.I. Race Creates Leaves the Rest of the World Nervous",
-      "link": "https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html",
-      "pubDate": "2026-12-05T05:01:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-ai-global-0-qzbj/06int-ai-global-0-qzbj-mediumSquareAt3X.jpg",
-      "author": "Jeanna Smialek",
-      "excerpt": "Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+      "title": "She Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Her.",
+      "link": "https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html",
+      "pubDate": "2026-12-03T14:20:09.000Z",
+      "image": null,
+      "author": "Antonia Juelich, Tim Marple, Gary Ackerman, Francesca Trianni and Stephanie Shen",
+      "excerpt": "The A.I. emergency we aren’t paying enough attention to.",
       "source": "NYT"
     }
   ]
