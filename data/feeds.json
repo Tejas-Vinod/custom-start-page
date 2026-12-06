@@ -640,15 +640,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "The sweet spot for constellation size",
-      "link": "https://spacenews.com/the-sweet-spot-for-constellation-size/",
-      "pubDate": "2026-11-19T17:25:17.000Z",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/jan-smolders-2-scaled.jpg?fit=1024%2C768&amp;ssl=1",
-      "author": "SpaceNews Editor",
-      "excerpt": "In this episode of Space Minds, SpaceNews’ Mike Gruss speaks with Jan Smolders, the chief commercial officer at Space Inventor. During a conversation at Space Tech Expo Europe, they discuss […] The post The sweet spot for constellation size appeared first on SpaceNews.",
-      "source": "SpaceNews"
-    },
-    {
       "title": "Cannibal giant star caught devouring its companion in super-rare event",
       "link": "https://www.newscientist.com/article/2599408-cannibal-giant-star-caught-devouring-its-companion-in-super-rare-event/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
       "pubDate": "2026-11-18T16:00:00.000Z",
@@ -860,57 +851,102 @@
   ],
   "nytNews": [
     {
-      "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
-      "pubDate": "2026-12-06T11:02:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg",
-      "author": "Isabel Kershner",
-      "excerpt": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government.",
+      "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
+      "pubDate": "2026-12-06T19:58:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05politics-schumer-dem-criticism-03-pblk/05politics-schumer-dem-criticism-03-pblk-mediumSquareAt3X.jpg",
+      "author": "Tim Balk",
+      "excerpt": "Senator Chuck Schumer’s announcement of his retirement prompted praise on his leadership, but progressives had been critiquing his support for Israel and stance on health care policy.",
       "source": "NYT"
     },
     {
-      "title": "Court Packing Is a Terrible Idea",
+      "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
+      "pubDate": "2026-12-06T19:53:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-trump-assess-vltw/06dc-trump-assess-vltw-mediumSquareAt3X-v2.jpg",
+      "author": "Peter Baker",
+      "excerpt": "A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law",
+      "link": "https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html",
+      "pubDate": "2026-12-06T18:22:58.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/03met-cornell-rape-law-01-kwhp/03met-cornell-rape-law-01-kwhp-mediumSquareAt3X.jpg",
+      "author": "Jay Root, Maria Cramer and Jeffery C. Mays",
+      "excerpt": "Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.",
+      "source": "NYT"
+    },
+    {
+      "title": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
+      "pubDate": "2026-12-06T18:07:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-blanche-TB-jpkm/06dc-blanche-TB-jpkm-mediumSquareAt3X.jpg",
+      "author": "Devlin Barrett",
+      "excerpt": "“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Last Thing the Supreme Court Needs Is a Cold War",
       "link": "https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html",
-      "pubDate": "2026-12-06T11:00:24.000Z",
+      "pubDate": "2026-12-06T17:14:02.000Z",
       "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06French-mbgv/06French-mbgv-mediumSquareAt3X.jpg",
       "author": "David French",
       "excerpt": "It would cause more problems than it solves.",
       "source": "NYT"
     },
     {
+      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+      "link": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+      "pubDate": "2026-12-06T16:46:39.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
+      "author": "Raymond Zhong",
+      "excerpt": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+      "source": "NYT"
+    },
+    {
+      "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
+      "pubDate": "2026-12-06T16:41:43.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-lutnick-01-tbmc/06dc-lutnick-01-tbmc-mediumSquareAt3X.jpg",
+      "author": "Catie Edmondson",
+      "excerpt": "With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
+      "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "pubDate": "2026-12-06T14:39:40.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-eto-results-index/2026-eto-results-index-mediumSquareAt3X-v8.png",
+      "author": "Eric Lipton, Mira Rojanasakul and Meridith Kohut",
+      "excerpt": "The chemical industry has pushed the administration to exempt scores of polluters from new regulations.",
+      "source": "NYT"
+    },
+    {
+      "title": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
+      "link": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
+      "pubDate": "2026-12-06T12:24:59.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-embryos-1/20mag-embryos-1-mediumSquareAt3X-v2.jpg",
+      "author": "Shaila Dewan",
+      "excerpt": "Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.",
+      "source": "NYT"
+    },
+    {
       "title": "‘The Revolution Against Death’ by Joshua Oppenheimer",
       "link": "https://www.nytimes.com/2026/12/06/opinion/aging-death-living-forever-longevity.html",
-      "pubDate": "2026-12-06T11:00:04.000Z",
+      "pubDate": "2026-12-06T12:19:14.000Z",
       "image": null,
       "author": "Joshua Oppenheimer",
       "excerpt": "The dream of living forever draws eager attendees to a conference in San Diego.",
       "source": "NYT"
     },
     {
-      "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
-      "pubDate": "2026-12-06T10:18:55.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-schumer-print1-hvzm/06dc-schumer-print1-hvzm-mediumSquareAt3X-v3.jpg",
-      "author": "Carl Hulse",
-      "excerpt": "The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.",
-      "source": "NYT"
-    },
-    {
-      "title": "A Timeline of Chuck Schumer’s Long Political Career",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html",
-      "pubDate": "2026-12-06T10:10:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/chuck-schumer-career-highlights-16-hvjw/chuck-schumer-career-highlights-16-hvjw-mediumSquareAt3X.jpg",
-      "author": "Mark Walker",
-      "excerpt": "Senator Chuck Schumer of New York has spent nearly 50 years in Congress, rising to become the top Senate Democrat. Here are some of his career milestones.",
-      "source": "NYT"
-    },
-    {
-      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
-      "link": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-      "pubDate": "2026-12-06T10:02:14.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
-      "author": "Raymond Zhong",
-      "excerpt": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+      "title": "A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget",
+      "link": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
+      "pubDate": "2026-12-06T12:08:45.000Z",
+      "image": null,
+      "author": "Tania Ganguli and Jamie Kelter Davis",
+      "excerpt": "Soaring ticket costs. Alarming stadium concession prices. Being a sports fan comes at a high cost.",
       "source": "NYT"
     },
     {
@@ -923,48 +959,12 @@
       "source": "NYT"
     },
     {
-      "title": "A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget",
-      "link": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
-      "pubDate": "2026-12-06T10:00:49.000Z",
-      "image": null,
-      "author": "Tania Ganguli and Jamie Kelter Davis",
-      "excerpt": "Soaring ticket costs. Alarming stadium concession prices. Being a sports fan comes at a high cost.",
-      "source": "NYT"
-    },
-    {
-      "title": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
-      "link": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
-      "pubDate": "2026-12-06T10:00:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-embryos-1/20mag-embryos-1-mediumSquareAt3X-v2.jpg",
-      "author": "Shaila Dewan",
-      "excerpt": "Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
-      "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-      "pubDate": "2026-12-06T10:00:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-eto-results-index/2026-eto-results-index-mediumSquareAt3X-v8.png",
-      "author": "Eric Lipton, Mira Rojanasakul and Meridith Kohut",
-      "excerpt": "The chemical industry has pushed the administration to exempt scores of polluters from new regulations.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law",
-      "link": "https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html",
-      "pubDate": "2026-12-06T08:00:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/03met-cornell-rape-law-01-kwhp/03met-cornell-rape-law-01-kwhp-mediumSquareAt3X.jpg",
-      "author": "Jay Root, Maria Cramer and Jeffery C. Mays",
-      "excerpt": "Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.",
-      "source": "NYT"
-    },
-    {
-      "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
-      "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
-      "pubDate": "2026-12-06T03:49:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-fthood-scene-jvtq/05nat-fthood-scene-jvtq-mediumSquareAt3X.jpg",
-      "author": "Pooja Salhotra and Marisela Cruz",
-      "excerpt": "Survivors and victims’ family members watched former Maj. Nidal Malik Hasan be put to death by firing squad. Outside the military base, those who oppose the death penalty protested.",
+      "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
+      "link": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
+      "pubDate": "2026-12-06T08:05:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg",
+      "author": "Lily Kuo and Pei-Lin Wu",
+      "excerpt": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
       "source": "NYT"
     },
     {
@@ -974,24 +974,6 @@
       "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00met-uncle-mayor-02-mfht/00met-uncle-mayor-02-mfht-mediumSquareAt3X-v2.jpg",
       "author": "Christopher Maag",
       "excerpt": "A recreational sports injury. A mustache. A change in his physique. Zohran Mamdani, New York City’s youthful mayor, dabbles in the rites of early middle age.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Firing Squad Execution of the Fort Hood Killer",
-      "link": "https://www.nytimes.com/2026/12/05/us/nadil-hasan-execution-how-it-happened.html",
-      "pubDate": "2026-12-06T01:00:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
-      "author": "Pooja Salhotra and Marisela Cruz",
-      "excerpt": "A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.",
-      "source": "NYT"
-    },
-    {
-      "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
-      "link": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
-      "pubDate": "2026-12-05T19:43:38.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00cli-movement-01-ghwv/00cli-movement-01-ghwv-mediumSquareAt3X.jpg",
-      "author": "Evan Halper",
-      "excerpt": "Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence and strategy.",
       "source": "NYT"
     }
   ]
