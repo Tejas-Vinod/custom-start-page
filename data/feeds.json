@@ -1,6 +1,15 @@
 {
   "spaceNews": [
     {
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "pubDate": "2026-12-06T05:05:00.000Z",
+      "image": null,
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a profes",
+      "source": "NASA"
+    },
+    {
       "title": "Guardian Week kicks off by welcoming top 40 elite Space Force teams to Guardian Arena IV",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669600/guardian-week-kicks-off-by-welcoming-top-40-elite-space-force-teams-to-guardian/",
       "pubDate": "2026-12-05T23:20:00.000Z",
@@ -188,15 +197,6 @@
       "author": "AdaCore",
       "excerpt": "SPARK, the formally verifiable subset of the Ada language, has been adopted by Cimarron for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications product, AURORA, a […] The post Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware appeared first on SpaceNews",
       "source": "SpaceNews"
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "pubDate": "2026-12-03T18:00:00.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2025-c-06242.jpg?w=2048",
-      "author": "Ellen Bausback",
-      "excerpt": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines. Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to market as quickly as possible. When it launched roughly five yea",
-      "source": "NASA"
     },
     {
       "title": "Space Force releases framework for senior master sergeants, chief master sergeants",
@@ -860,21 +860,120 @@
   ],
   "nytNews": [
     {
-      "title": "Man Dies A Week After Subway Attack, Family Says",
-      "link": "https://www.nytimes.com/2026/12/04/nyregion/subway-attack-death.html",
-      "pubDate": "2026-12-06T02:39:28.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/04met-subway-attack/04met-subway-attack-mediumSquareAt3X-v2.jpg",
-      "author": "Miles G. Cohen",
-      "excerpt": "The man, Liang Jiecai, 42, was attacked last month by three youths, including a 12-year-old, prosecutors said. He had been in a coma ever since, his family said.",
+      "title": "Israel’s Eisenkot Makes Last Push to Form a Government as Deadline Looms",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+      "pubDate": "2026-12-06T11:02:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-Israel-Deadline-01-tqfp/06int-Israel-Deadline-01-tqfp-mediumSquareAt3X.jpg",
+      "author": "Isabel Kershner",
+      "excerpt": "Gadi Eisenkot, Benjamin Netanyahu’s chief rival, has until midnight to announce a new government.",
+      "source": "NYT"
+    },
+    {
+      "title": "Court Packing Is a Terrible Idea",
+      "link": "https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html",
+      "pubDate": "2026-12-06T11:00:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06French-mbgv/06French-mbgv-mediumSquareAt3X.jpg",
+      "author": "David French",
+      "excerpt": "It would cause more problems than it solves.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘The Revolution Against Death’ by Joshua Oppenheimer",
+      "link": "https://www.nytimes.com/2026/12/06/opinion/aging-death-living-forever-longevity.html",
+      "pubDate": "2026-12-06T11:00:04.000Z",
+      "image": null,
+      "author": "Joshua Oppenheimer",
+      "excerpt": "The dream of living forever draws eager attendees to a conference in San Diego.",
+      "source": "NYT"
+    },
+    {
+      "title": "Schumer Will Retire in 2028, Ending a Nearly Half-Century Run",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
+      "pubDate": "2026-12-06T10:18:55.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-schumer-print1-hvzm/06dc-schumer-print1-hvzm-mediumSquareAt3X-v3.jpg",
+      "author": "Carl Hulse",
+      "excerpt": "The New York Democrat refused to commit to leaving until he had secured the post of majority leader for the next Congress, saying he wanted to retire on his own terms.",
+      "source": "NYT"
+    },
+    {
+      "title": "A Timeline of Chuck Schumer’s Long Political Career",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-political-career-timeline.html",
+      "pubDate": "2026-12-06T10:10:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/chuck-schumer-career-highlights-16-hvjw/chuck-schumer-career-highlights-16-hvjw-mediumSquareAt3X.jpg",
+      "author": "Mark Walker",
+      "excerpt": "Senator Chuck Schumer of New York has spent nearly 50 years in Congress, rising to become the top Senate Democrat. Here are some of his career milestones.",
+      "source": "NYT"
+    },
+    {
+      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
+      "link": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+      "pubDate": "2026-12-06T10:02:14.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
+      "author": "Raymond Zhong",
+      "excerpt": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
+      "source": "NYT"
+    },
+    {
+      "title": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
+      "link": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
+      "pubDate": "2026-12-06T10:01:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-kohls-rebound-fchp/06biz-kohls-rebound-fchp-mediumSquareAt3X.jpg",
+      "author": "Kim Bhasin",
+      "excerpt": "Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics.",
+      "source": "NYT"
+    },
+    {
+      "title": "A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget",
+      "link": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
+      "pubDate": "2026-12-06T10:00:49.000Z",
+      "image": null,
+      "author": "Tania Ganguli and Jamie Kelter Davis",
+      "excerpt": "Soaring ticket costs. Alarming stadium concession prices. Being a sports fan comes at a high cost.",
+      "source": "NYT"
+    },
+    {
+      "title": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
+      "link": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
+      "pubDate": "2026-12-06T10:00:42.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-embryos-1/20mag-embryos-1-mediumSquareAt3X-v2.jpg",
+      "author": "Shaila Dewan",
+      "excerpt": "Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
+      "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
+      "pubDate": "2026-12-06T10:00:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-eto-results-index/2026-eto-results-index-mediumSquareAt3X-v8.png",
+      "author": "Eric Lipton, Mira Rojanasakul and Meridith Kohut",
+      "excerpt": "The chemical industry has pushed the administration to exempt scores of polluters from new regulations.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law",
+      "link": "https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html",
+      "pubDate": "2026-12-06T08:00:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/03met-cornell-rape-law-01-kwhp/03met-cornell-rape-law-01-kwhp-mediumSquareAt3X.jpg",
+      "author": "Jay Root, Maria Cramer and Jeffery C. Mays",
+      "excerpt": "Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.",
       "source": "NYT"
     },
     {
       "title": "Military Execution of Mass Shooter Brings Closure, Opposition in Fort Hood",
       "link": "https://www.nytimes.com/2026/12/05/us/fort-hood-execution-victims-families.html",
-      "pubDate": "2026-12-06T02:32:44.000Z",
+      "pubDate": "2026-12-06T03:49:52.000Z",
       "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05nat-fthood-scene-jvtq/05nat-fthood-scene-jvtq-mediumSquareAt3X.jpg",
       "author": "Pooja Salhotra and Marisela Cruz",
       "excerpt": "Survivors and victims’ family members watched former Maj. Nidal Malik Hasan be put to death by firing squad. Outside the military base, those who oppose the death penalty protested.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Political Weight of Being Mayor Mamdani: Some People Notice Everything",
+      "link": "https://www.nytimes.com/2026/12/05/nyregion/mayor-mamdani-appearance-injury-physique.html",
+      "pubDate": "2026-12-06T03:27:03.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00met-uncle-mayor-02-mfht/00met-uncle-mayor-02-mfht-mediumSquareAt3X-v2.jpg",
+      "author": "Christopher Maag",
+      "excerpt": "A recreational sports injury. A mustache. A change in his physique. Zohran Mamdani, New York City’s youthful mayor, dabbles in the rites of early middle age.",
       "source": "NYT"
     },
     {
@@ -887,102 +986,12 @@
       "source": "NYT"
     },
     {
-      "title": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
-      "link": "https://www.nytimes.com/2026/12/05/us/politics/wisconsin-republican-party-chairman-midterms.html",
-      "pubDate": "2026-12-06T00:56:38.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05pol-wisconsin-gop-kzhc/05pol-wisconsin-gop-kzhc-mediumSquareAt3X.jpg",
-      "author": "Tim Balk",
-      "excerpt": "A state lawmaker swept out of office in the midterms leveraged frustration from the drubbing to win the top job in the state party in a key battleground.",
-      "source": "NYT"
-    },
-    {
-      "title": "China Tested a Space-Based Weapon, U.S. Official Says",
-      "link": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html",
-      "pubDate": "2026-12-06T00:43:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-china-space-weapon-gftz/05dc-china-space-weapon-gftz-mediumSquareAt3X.jpg",
-      "author": "Julian E. Barnes, William J. Broad and Zeyi Yang",
-      "excerpt": "Military experts say the test is a warning that space may rapidly become weaponized and that the United States needs to invest to protect an advantage it has long held.",
-      "source": "NYT"
-    },
-    {
-      "title": "Nidal Hasan, Fort Hood Shooter, Is Executed by Firing Squad",
-      "link": "https://www.nytimes.com/2026/12/05/us/politics/nidal-hasan-fort-hood-execution-firing-squad.html",
-      "pubDate": "2026-12-06T00:31:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-hasan-HFO-topart-01-cjlz/05dc-hasan-HFO-topart-01-cjlz-mediumSquareAt3X.jpg",
-      "author": "John Ismay, Marisela Cruz and Abbie VanSickle",
-      "excerpt": "Nidal Malik Hasan, the former Army psychiatrist who killed 13 people in 2009, was shot to death at Fort Hood in Texas.",
-      "source": "NYT"
-    },
-    {
-      "title": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
-      "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-pardon-recipients-casino-executive-arms-seller.html",
-      "pubDate": "2026-12-05T23:47:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-pardons-topart-01-tzlf/05dc-pardons-topart-01-tzlf-mediumSquareAt3X.jpg",
-      "author": "Sharon LaFraniere and Kenneth P. Vogel",
-      "excerpt": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
-      "source": "NYT"
-    },
-    {
-      "title": "Jesse Eisenberg Is Riddled With Jewish Guilt. He Wishes He’d Earned It.",
-      "link": "https://www.nytimes.com/2026/12/05/magazine/jesse-eisenberg-interview.html",
-      "pubDate": "2026-12-05T14:07:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/13/magazine/13mag-interview-eisenberg-04/13mag-interview-eisenberg-04-mediumSquareAt3X.jpg",
-      "author": "David Marchese",
-      "excerpt": "The actor-writer-director on identity, anxiety and wrestling with the guilt of his easy life.",
-      "source": "NYT"
-    },
-    {
-      "title": "What Life Isn’t Worth 8 Cents?",
-      "link": "https://www.nytimes.com/2026/12/05/opinion/malnutrition-starvation-usaid.html",
-      "pubDate": "2026-12-05T12:09:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/opinion/05kristof/05kristof-mediumSquareAt3X.jpg",
-      "author": "Nicholas Kristof",
-      "excerpt": "If you could save a life for basically no money, would you?",
-      "source": "NYT"
-    },
-    {
-      "title": "Facing a Younger Challenger, Maxine Waters, 88, Pushes to Keep Her Post",
-      "link": "https://www.nytimes.com/2026/12/05/us/politics/maxine-waters-house-of-representatives.html",
-      "pubDate": "2026-12-05T10:02:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/dc-waters-1-pkmz/dc-waters-1-pkmz-mediumSquareAt3X.jpg",
-      "author": "Robert Draper",
-      "excerpt": "The congresswoman, defying calls for generational change, wants a final opportunity to chair a key House committee.",
-      "source": "NYT"
-    },
-    {
-      "title": "G.O.P. Leadership Fight Reveals the Party’s Trump Conundrum",
-      "link": "https://www.nytimes.com/2026/12/05/us/politics/trump-republican-party-chairman-fight.html",
-      "pubDate": "2026-12-05T10:01:59.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/us/05pol-gop-clash/05pol-gop-clash-mediumSquareAt3X.jpg",
-      "author": "Bayliss Wagner and Patricia Mazzei",
-      "excerpt": "The president’s handpicked chair of the Republican National Committee is facing a challenge that has exposed the party’s divide over how to move forward after brutal midterm defeats.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Americans Who Are Giving Up on Polarized Politics",
-      "link": "https://www.nytimes.com/2026/12/05/us/politics/grass-roots-politics.html",
-      "pubDate": "2026-12-05T10:00:56.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00nat-mutual-aid-politics-01-zpvh/00nat-mutual-aid-politics-01-zpvh-mediumSquareAt3X.jpg",
-      "author": "Sabrina Tavernise and Campbell Robertson",
-      "excerpt": "A decade into the Trump era, the grimly familiar patterns of American partisanship may be changing.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Golf Course Case Takes Toxic Turn in Judge Reyes’s Inbox",
-      "link": "https://www.nytimes.com/2026/12/05/us/politics/judge-reyes-threats-golf-course-trump.html",
-      "pubDate": "2026-12-05T10:00:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05dc-threats-PROMO-mpwq/05dc-threats-PROMO-mpwq-mediumSquareAt3X.jpg",
-      "author": "Zach Montague",
-      "excerpt": "What began as a dispute over a D.C. golf course has become a magnet for bitter and belligerent letters to the judge handling it.",
-      "source": "NYT"
-    },
-    {
-      "title": "She Asked 27 Former Boko Haram Members How the Group Uses A.I. Their Answers Scared Her.",
-      "link": "https://www.nytimes.com/2026/12/02/opinion/ai-terrorism-boko-haram.html",
-      "pubDate": "2026-12-03T14:20:09.000Z",
-      "image": null,
-      "author": "Antonia Juelich, Tim Marple, Gary Ackerman, Francesca Trianni and Stephanie Shen",
-      "excerpt": "The A.I. emergency we aren’t paying enough attention to.",
+      "title": "Defeat on Energy Bill Forces Green Groups to Rethink Their Playbook",
+      "link": "https://www.nytimes.com/2026/12/05/climate/energy-bill-environmental-movement.html",
+      "pubDate": "2026-12-05T19:43:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00cli-movement-01-ghwv/00cli-movement-01-ghwv-mediumSquareAt3X.jpg",
+      "author": "Evan Halper",
+      "excerpt": "Some of the country’s biggest environmental groups failed to kill a bipartisan law to fast-track energy projects, raising questions about their influence and strategy.",
       "source": "NYT"
     }
   ]
