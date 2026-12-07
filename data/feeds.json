@@ -1,6 +1,15 @@
 {
   "spaceNews": [
     {
+      "title": "U.S. Space Force unveils hero workout in Guardian Arena “Guardian Strike” event",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669686/us-space-force-unveils-hero-workout-in-guardian-arena-guardian-strike-event/",
+      "pubDate": "2026-12-07T01:46:00.000Z",
+      "image": "https://media.defense.gov/2026/Dec/06/2004040990/700/700/0/261206-F-CO632-1061.JPG",
+      "author": "Capt. Katie Cashin",
+      "excerpt": "Guardian Strike served as the opening event of Guardian Arena and offered participants a demanding test of physical fitness, teamwork and resilience.",
+      "source": "Space Force"
+    },
+    {
       "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
       "pubDate": "2026-12-06T05:05:00.000Z",
@@ -746,15 +755,6 @@
       "author": "Pentagon News",
       "excerpt": "The chief of space operations laid out the three Lines of Effort that will guide the Space Force under his watch, telling Guardians in a service-wide notice that the priorities will define his time as the military branch's top officer.",
       "source": "Space Force"
-    },
-    {
-      "title": "Space Force activates SPACEFOR-SOC as service component command to Special Operations Command",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4625108/space-force-activates-spacefor-soc-as-service-component-command-to-special-oper/",
-      "pubDate": "2026-10-14T12:40:23.000Z",
-      "image": null,
-      "author": "Pentagon News",
-      "excerpt": "Effective Oct. 7, SPACEFOR-SOC was activated as a component field command of the U.S. Space Force.",
-      "source": "Space Force"
     }
   ],
   "industryNews": [
@@ -851,12 +851,102 @@
   ],
   "nytNews": [
     {
+      "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+      "link": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
+      "pubDate": "2026-12-07T02:05:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg",
+      "author": "Julia Jacobs",
+      "excerpt": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.",
+      "source": "NYT"
+    },
+    {
+      "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
+      "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
+      "pubDate": "2026-12-07T01:44:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
+      "author": "Anatoly Kurmanaev and Tyler Pager",
+      "excerpt": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+      "pubDate": "2026-12-07T01:18:47.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg",
+      "author": "David A. Fahrenthold, Tyler Pager, David McCabe and Alan Feuer",
+      "excerpt": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
+      "source": "NYT"
+    },
+    {
+      "title": "Liang Jiecai’s Fatal Beating on Brooklyn Subway Platform Rekindles Passengers’ Fears",
+      "link": "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html",
+      "pubDate": "2026-12-07T01:03:36.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-subway-attack-htbk/06met-subway-attack-htbk-mediumSquareAt3X.jpg",
+      "author": "Miles G. Cohen and Chelsia Rose Marcius",
+      "excerpt": "Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was killed at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.",
+      "source": "NYT"
+    },
+    {
+      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+      "pubDate": "2026-12-06T23:34:57.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
+      "author": "Aaron Boxerman, David M. Halbfinger and Isabel Kershner",
+      "excerpt": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "source": "NYT"
+    },
+    {
+      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
+      "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+      "pubDate": "2026-12-06T23:09:18.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06INT-ukraine-commander-plgw/06INT-ukraine-commander-plgw-mediumSquareAt3X.jpg",
+      "author": "Carlotta Gall",
+      "excerpt": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+      "source": "NYT"
+    },
+    {
+      "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
+      "pubDate": "2026-12-06T22:42:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06xp-schumer-wtk-lfjw/06xp-schumer-wtk-lfjw-mediumSquareAt3X.jpg",
+      "author": "Alexandra E. Petri",
+      "excerpt": "Politicians offered praise, while the open Senate seat will be a big target for both parties, as will his Democratic leadership position.",
+      "source": "NYT"
+    },
+    {
+      "title": "U.S. to Buy Delaney Hall Detention Center in Newark, Records Show",
+      "link": "https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html",
+      "pubDate": "2026-12-06T21:34:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-delaney-kvlp/06met-delaney-kvlp-mediumSquareAt3X.jpg",
+      "author": "Luis Ferré-Sadurní",
+      "excerpt": "Some politicians fear the purchase of the privately run center from the Geo Group could further hamper scrutiny of the troubled facility.",
+      "source": "NYT"
+    },
+    {
+      "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
+      "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
+      "pubDate": "2026-12-06T20:31:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06pol-aoc-seat-top-02-fglh/06pol-aoc-seat-top-02-fglh-mediumSquareAt3X.jpg",
+      "author": "Lisa Lerer, Kellen Browning and Dana Rubinstein",
+      "excerpt": "Representative Alexandria Ocasio-Cortez could pursue an open Senate seat she would be an early favorite to win, or a more challenging and risky bid for the White House.",
+      "source": "NYT"
+    },
+    {
       "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
       "link": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
-      "pubDate": "2026-12-06T19:58:05.000Z",
+      "pubDate": "2026-12-06T19:58:06.000Z",
       "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05politics-schumer-dem-criticism-03-pblk/05politics-schumer-dem-criticism-03-pblk-mediumSquareAt3X.jpg",
       "author": "Tim Balk",
       "excerpt": "Senator Chuck Schumer’s announcement of his retirement prompted praise on his leadership, but progressives had been critiquing his support for Israel and stance on health care policy.",
+      "source": "NYT"
+    },
+    {
+      "title": "Here are 5 things to know about Gadi Eisenkot.",
+      "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
+      "pubDate": "2026-12-06T19:55:10.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-who-is-eisenkot-cpmv/00israel-blog-who-is-eisenkot-cpmv-mediumSquareAt3X.jpg",
+      "author": "David M. Halbfinger",
+      "excerpt": "",
       "source": "NYT"
     },
     {
@@ -869,19 +959,10 @@
       "source": "NYT"
     },
     {
-      "title": "How Democrats Have Blocked Efforts to Strengthen New York’s Rape Law",
-      "link": "https://www.nytimes.com/2026/12/06/nyregion/ny-rape-law-voluntary-intoxication.html",
-      "pubDate": "2026-12-06T18:22:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/03met-cornell-rape-law-01-kwhp/03met-cornell-rape-law-01-kwhp-mediumSquareAt3X.jpg",
-      "author": "Jay Root, Maria Cramer and Jeffery C. Mays",
-      "excerpt": "Supporters of changing the law say a bill that has been stymied for seven years might have aided prosecutors in bringing charges in the Cornell University rape inquiry.",
-      "source": "NYT"
-    },
-    {
       "title": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk",
       "link": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
       "pubDate": "2026-12-06T18:07:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-blanche-TB-jpkm/06dc-blanche-TB-jpkm-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-blanche-TB-jpkm/06dc-blanche-TB-jpkm-mediumSquareAt3X-v2.jpg",
       "author": "Devlin Barrett",
       "excerpt": "“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.",
       "source": "NYT"
@@ -896,15 +977,6 @@
       "source": "NYT"
     },
     {
-      "title": "El Niño Is Weakening a Key Natural Defense Against Warming",
-      "link": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
-      "pubDate": "2026-12-06T16:46:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cli-elnino-carbon-hvlc/06cli-elnino-carbon-hvlc-mediumSquareAt3X.jpg",
-      "author": "Raymond Zhong",
-      "excerpt": "Drought, heat and wildfires linked to the Pacific weather pattern have sharply reduced the absorption of carbon dioxide by forests and soil.",
-      "source": "NYT"
-    },
-    {
       "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
       "link": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
       "pubDate": "2026-12-06T16:41:43.000Z",
@@ -914,21 +986,21 @@
       "source": "NYT"
     },
     {
-      "title": "Trump Waived the Pollution Rules at a Texas Plant. It’s Spewing Carcinogens.",
-      "link": "https://www.nytimes.com/2026/12/06/climate/port-neches-chemical-trump-waiver-tests.html",
-      "pubDate": "2026-12-06T14:39:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/2026-eto-results-index/2026-eto-results-index-mediumSquareAt3X-v8.png",
-      "author": "Eric Lipton, Mira Rojanasakul and Meridith Kohut",
-      "excerpt": "The chemical industry has pushed the administration to exempt scores of polluters from new regulations.",
+      "title": "Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger",
+      "link": "https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html",
+      "pubDate": "2026-12-06T16:17:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06nat-nantucket-stroll-01-qzjf/06nat-nantucket-stroll-01-qzjf-mediumSquareAt3X.jpg",
+      "author": "Jenna Russell",
+      "excerpt": "Influencers, wealthy tourists and abundant alcohol are changing the character of the island and one of its most storied traditions, some locals say.",
       "source": "NYT"
     },
     {
-      "title": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
-      "link": "https://www.nytimes.com/2026/12/06/magazine/embryos-ivf-pregnancy-cryobanks.html",
-      "pubDate": "2026-12-06T12:24:59.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-embryos-1/20mag-embryos-1-mediumSquareAt3X-v2.jpg",
-      "author": "Shaila Dewan",
-      "excerpt": "Like many women, I faced a decision about what to do with my leftover embryos. It was much harder than I thought.",
+      "title": "Man Dies After Brooklyn Subway Attack: What We Know",
+      "link": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
+      "pubDate": "2026-12-06T14:55:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06xp-subway-wwk-01-fpct/06xp-subway-wwk-01-fpct-mediumSquareAt3X.jpg",
+      "author": "Jin Yu Young",
+      "excerpt": "Liang Jiecai, a 42-year-old Chinese immigrant, died after an assault by three youths, the youngest of whom is 12.",
       "source": "NYT"
     },
     {
@@ -938,42 +1010,6 @@
       "image": null,
       "author": "Joshua Oppenheimer",
       "excerpt": "The dream of living forever draws eager attendees to a conference in San Diego.",
-      "source": "NYT"
-    },
-    {
-      "title": "A $2,000 Trip to an NFL Game Can Blitz a Family’s Budget",
-      "link": "https://www.nytimes.com/2026/12/06/business/nfl-packers-games-cost.html",
-      "pubDate": "2026-12-06T12:08:45.000Z",
-      "image": null,
-      "author": "Tania Ganguli and Jamie Kelter Davis",
-      "excerpt": "Soaring ticket costs. Alarming stadium concession prices. Being a sports fan comes at a high cost.",
-      "source": "NYT"
-    },
-    {
-      "title": "After Four Messy Years, Kohl’s Finally Picks Up the Clutter",
-      "link": "https://www.nytimes.com/2026/12/06/business/kohls-holiday-shopping-chief-executive.html",
-      "pubDate": "2026-12-06T10:01:00.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-kohls-rebound-fchp/06biz-kohls-rebound-fchp-mediumSquareAt3X.jpg",
-      "author": "Kim Bhasin",
-      "excerpt": "Michael Bender, the chief executive, has returned the department store to growth by tidying stores and getting back to basics.",
-      "source": "NYT"
-    },
-    {
-      "title": "Do Chinese Citizens Have to Tell All to the Communist Party?",
-      "link": "https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html",
-      "pubDate": "2026-12-06T08:05:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05int-china-informants-jhfc/05int-china-informants-jhfc-mediumSquareAt3X.jpg",
-      "author": "Lily Kuo and Pei-Lin Wu",
-      "excerpt": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Political Weight of Being Mayor Mamdani: Some People Notice Everything",
-      "link": "https://www.nytimes.com/2026/12/05/nyregion/mayor-mamdani-appearance-injury-physique.html",
-      "pubDate": "2026-12-06T03:27:03.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00met-uncle-mayor-02-mfht/00met-uncle-mayor-02-mfht-mediumSquareAt3X-v2.jpg",
-      "author": "Christopher Maag",
-      "excerpt": "A recreational sports injury. A mustache. A change in his physique. Zohran Mamdani, New York City’s youthful mayor, dabbles in the rites of early middle age.",
       "source": "NYT"
     }
   ]
