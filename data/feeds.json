@@ -1,7 +1,34 @@
 {
   "spaceNews": [
     {
-      "title": "U.S. Space Force unveils hero workout in Guardian Arena “Guardian Strike” event",
+      "title": "US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test",
+      "link": "https://payloadspace.com/us-admiral-cites-brazenness-of-chinese-space-weapon-test/",
+      "pubDate": "2026-12-07T13:00:08.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/HYtte2qaYAAV90v-200x200.jpeg",
+      "author": "Jacqueline Feldscher",
+      "excerpt": "US military officials have publicly confirmed that China recently tested a new kind of space weapon, designed to intercept a ground-launched missile from orbit. The post US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "pubDate": "2026-12-07T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/M31Deep_Kayali_1824.jpg?w=1824&#038;h=1227&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional as",
+      "source": "NASA"
+    },
+    {
+      "title": "A Greener Anatahan",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "pubDate": "2026-12-07T05:00:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940.jpg?w=2048&#038;h=1439&#038;fit=clip",
+      "author": "",
+      "excerpt": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "source": "NASA"
+    },
+    {
+      "title": "US Space Force unveils hero workout in Guardian Arena 'Guardian Strike' event",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669686/us-space-force-unveils-hero-workout-in-guardian-arena-guardian-strike-event/",
       "pubDate": "2026-12-07T01:46:00.000Z",
       "image": "https://media.defense.gov/2026/Dec/06/2004040990/700/700/0/261206-F-CO632-1061.JPG",
@@ -179,24 +206,6 @@
       "author": "Jacqueline Feldscher",
       "excerpt": "\"To build on the Moon, you have to test on Earth with material that behaves like it would on the Moon.\" The post ICON is Producing and Selling Simulated Moon Dust appeared first on Payload.",
       "source": "Payload"
-    },
-    {
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "pubDate": "2026-12-03T21:14:28.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/06/nhq202609160002-alt.png?w=1122",
-      "author": "Jennifer M. Dooren",
-      "excerpt": "Dr. Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec. 31. She has served the agency for more than 19 years. Glaze has led NASA’s human spaceflight endeavors during a pivotal time for the nation, as NASA retu",
-      "source": "NASA"
-    },
-    {
-      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-      "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-      "pubDate": "2026-12-03T19:27:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/major-storm-soaks-southern-california/cawatervapor_gmao_20261202_th.jpg?w=300&#038;h=300&#038;fit=clip",
-      "author": "",
-      "excerpt": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-      "source": "NASA"
     },
     {
       "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
@@ -413,15 +422,6 @@
       "author": "Proteus Space",
       "excerpt": "LOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […] The post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering appe",
       "source": "SpaceNews"
-    },
-    {
-      "title": "Verra Space Raises $3M Pre-Seed for Physics AI",
-      "link": "https://payloadspace.com/verra-space-raises-3m-pre-seed-for-physics-ai/",
-      "pubDate": "2026-12-01T09:58:25.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/Verra-Space-Still-5-Adversary-view-glare-200x200.png",
-      "author": "Victoria Woodburn",
-      "excerpt": "London-based Verra Space on Monday announced a $3M pre-seed led by Caffeinated Capital, with participation from Seedcamp. The post Verra Space Raises $3M Pre-Seed for Physics AI appeared first on Payload.",
-      "source": "Payload"
     },
     {
       "title": "December 2026: What’s in the sky this month?",
@@ -851,165 +851,174 @@
   ],
   "nytNews": [
     {
-      "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
-      "link": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
-      "pubDate": "2026-12-07T02:05:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg",
-      "author": "Julia Jacobs",
-      "excerpt": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.",
+      "title": "Golden Globes 2027 Nominations List: Live Updates",
+      "link": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html",
+      "pubDate": "2026-12-07T13:09:35.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/10/multimedia/07cul-globes-list/07cul-globes-list-mediumSquareAt3X.jpg",
+      "author": "Shivani Gonzalez",
+      "excerpt": "The movies and TV series competing for the 84th Golden Globes. The ceremony will air on Jan. 10.",
       "source": "NYT"
     },
     {
-      "title": "Venezuela’s Delcy Rodríguez Aims to Avoid Confrontation With U.S.",
-      "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-      "pubDate": "2026-12-07T01:44:22.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06int-venezuela-delcy-fvtj/06int-venezuela-delcy-fvtj-mediumSquareAt3X.jpg",
-      "author": "Anatoly Kurmanaev and Tyler Pager",
-      "excerpt": "Delcy Rodríguez, the interim president, made clear in an interview with The Times that she wanted to avoid open confrontation with the Trump administration.",
+      "title": "New York Times Co. to Buy Letterboxd for $330 Million",
+      "link": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+      "pubDate": "2026-12-07T13:02:55.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/LETTERBOXD-nyt-kpgv/LETTERBOXD-nyt-kpgv-mediumSquareAt3X.jpg",
+      "author": "Benjamin Mullin and Lauren Hirsch",
+      "excerpt": "The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.",
+      "source": "NYT"
+    },
+    {
+      "title": "Tesla and SpaceX Abandon Merger Talks",
+      "link": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
+      "pubDate": "2026-12-07T13:01:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/biz-tesla-spacex-fmhc/biz-tesla-spacex-fmhc-mediumSquareAt3X.jpg",
+      "author": "Grace Kay and Michael J. de la Merced",
+      "excerpt": "The deal would have consolidated Elon Musk’s business empire, but the companies could not agree on terms, according to filings.",
+      "source": "NYT"
+    },
+    {
+      "title": "Liang Jiecai’s Fatal Beating on Brooklyn Subway Platform Rekindles Passengers’ Fears",
+      "link": "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html",
+      "pubDate": "2026-12-07T12:55:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-subway-attack-htbk/06met-subway-attack-htbk-mediumSquareAt3X.jpg",
+      "author": "Miles G. Cohen and Chelsia Rose Marcius",
+      "excerpt": "Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was beaten at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.",
+      "source": "NYT"
+    },
+    {
+      "title": "Eisenkot Faces Battle to Get Israel’s New Government Over the Line",
+      "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
+      "pubDate": "2026-12-07T12:31:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/Israel-Eisenkot-ljkf/Israel-Eisenkot-ljkf-mediumSquareAt3X.jpg",
+      "author": "Aaron Boxerman",
+      "excerpt": "Gadi Eisenkot must survive a critical vote of confidence in Parliament this week while facing potential unrest from within his own coalition.",
+      "source": "NYT"
+    },
+    {
+      "title": "When Will Israel’s New Government Take Office? It’s Complicated.",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+      "pubDate": "2026-12-07T11:57:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/00israel-blog-process-vwbm/00israel-blog-process-vwbm-mediumSquareAt3X.jpg",
+      "author": "Aaron Boxerman",
+      "excerpt": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Cost of Living",
+      "link": "https://www.nytimes.com/2026/12/07/briefing/the-cost-of-living.html",
+      "pubDate": "2026-12-07T11:46:52.000Z",
+      "image": null,
+      "author": "Sam Sifton",
+      "excerpt": "We asked readers to tell us about their current expenses.",
+      "source": "NYT"
+    },
+    {
+      "title": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
+      "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
+      "pubDate": "2026-12-07T11:34:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/00israel-blog-1990-vwpg/00israel-blog-1990-vwpg-mediumSquareAt3X.jpg",
+      "author": "David M. Halbfinger",
+      "excerpt": "As Gadi Eisenkot faces a crucial vote in Parliament, the so-called “dirty trick” by a pair of ultra-Orthodox lawmakers in 1990 may offer a warning.",
+      "source": "NYT"
+    },
+    {
+      "title": "Ilhan Omar’s Case Is Sealed. Republicans Won’t Stop Talking About It.",
+      "link": "https://www.nytimes.com/2026/12/07/us/ilhan-omar-investigation-republicans-comments.html",
+      "pubDate": "2026-12-07T11:22:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07nat-omar-looselips-topart-01-fhtj/07nat-omar-looselips-topart-01-fhtj-mediumSquareAt3X.jpg",
+      "author": "Ernesto Londoño",
+      "excerpt": "A string of unusually public comments about the investigation of the Minnesota Democrat could imperil a potential prosecution, legal experts say.",
+      "source": "NYT"
+    },
+    {
+      "title": "Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.",
+      "link": "https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html",
+      "pubDate": "2026-12-07T10:04:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07pol-schumer-seat-bckw/07pol-schumer-seat-bckw-mediumSquareAt3X.jpg",
+      "author": "Tim Balk",
+      "excerpt": "If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.",
+      "source": "NYT"
+    },
+    {
+      "title": "Chuck Schumer Knew How to Win — and When to Stop",
+      "link": "https://www.nytimes.com/2026/12/07/opinion/chuck-schumer-democrats-senate.html",
+      "pubDate": "2026-12-07T10:03:57.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dionne-bfqt/07dionne-bfqt-mediumSquareAt3X.jpg",
+      "author": "E.J. Dionne Jr.",
+      "excerpt": "The incoming Senate majority leader always knew how to read the room.",
+      "source": "NYT"
+    },
+    {
+      "title": "There May Be a Better Way to Fight Campus Sexual Assault",
+      "link": "https://www.nytimes.com/2026/12/07/magazine/college-campus-sexual-assault.html",
+      "pubDate": "2026-12-07T10:02:33.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07ideas-metro-consent-culture-top-pjtb/07ideas-metro-consent-culture-top-pjtb-mediumSquareAt3X.jpg",
+      "author": "Emma Goldberg",
+      "excerpt": "A generation of activists tried reforming the laws. Now a new generation is asking: What if the problem is our culture?",
+      "source": "NYT"
+    },
+    {
+      "title": "Beshear and Pritzker Ignite a Feud, as 2028 Presidential Fights Begin",
+      "link": "https://www.nytimes.com/2026/12/07/us/politics/beshear-pritzker-clash-2028-presidential-race-democrats.html",
+      "pubDate": "2026-12-07T10:02:18.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/reader-center/07pol-dems-2028-promo/07pol-dems-2028-promo-mediumSquareAt3X.png",
+      "author": "Reid J. Epstein and Jess Bidgood",
+      "excerpt": "Two potential candidates clashed at a meeting of Democratic governors, underscoring their intensifying rivalry and contrasting political views.",
+      "source": "NYT"
+    },
+    {
+      "title": "Nvidia Chips and Wall Street Money: How Southeast Asia Became an A.I. Hub for China",
+      "link": "https://www.nytimes.com/2026/12/07/technology/nvidia-chips-wall-street-china-southeast-asia.html",
+      "pubDate": "2026-12-07T10:01:55.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/2026-11-17-se-asia-data-center-index/2026-11-17-se-asia-data-center-index-mediumSquareAt3X-v9.png",
+      "author": "Aaron Krolik, Daniel Wood, Adam Satariano, Ana Swanson and Paul Mozur",
+      "excerpt": "Dozens of data center projects in Southeast Asia have deep ties to China, including many backed by billions in American investment, a Times analysis found.",
       "source": "NYT"
     },
     {
       "title": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
       "link": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
-      "pubDate": "2026-12-07T01:18:47.000Z",
+      "pubDate": "2026-12-07T08:24:52.000Z",
       "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-tiktok-mgjz/07dc-tiktok-mgjz-mediumSquareAt3X.jpg",
       "author": "David A. Fahrenthold, Tyler Pager, David McCabe and Alan Feuer",
       "excerpt": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
       "source": "NYT"
     },
     {
-      "title": "Liang Jiecai’s Fatal Beating on Brooklyn Subway Platform Rekindles Passengers’ Fears",
-      "link": "https://www.nytimes.com/2026/12/06/nyregion/jacky-liang-jiecai-subway-attack-protest.html",
-      "pubDate": "2026-12-07T01:03:36.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-subway-attack-htbk/06met-subway-attack-htbk-mediumSquareAt3X.jpg",
-      "author": "Miles G. Cohen and Chelsia Rose Marcius",
-      "excerpt": "Thousands crossed the Brooklyn Bridge on Saturday chanting the name of Liang Jiecai, 42, who was killed at a Brooklyn subway station. Asian Americans said they felt especially vulnerable.",
+      "title": "The Americans Who Believe They’ll Find a Better Life in Russia",
+      "link": "https://www.nytimes.com/2026/12/07/world/europe/american-immigrants-russia.html",
+      "pubDate": "2026-12-07T05:01:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07russia-americans-01-vtzl/07russia-americans-01-vtzl-mediumSquareAt3X.jpg",
+      "author": "Sarah Chatta",
+      "excerpt": "Hundreds of disaffected Americans from across the political spectrum have moved to President Vladimir V. Putin’s Russia, boosting Kremlin propaganda.",
       "source": "NYT"
     },
     {
-      "title": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
-      "pubDate": "2026-12-06T23:34:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/06int-eisenkot-ledeall/06int-eisenkot-ledeall-mediumSquareAt3X-v2.jpg",
-      "author": "Aaron Boxerman, David M. Halbfinger and Isabel Kershner",
-      "excerpt": "The opposition leader could replace Prime Minister Benjamin Netanyahu within days if he can keep a fragile coalition together for a parliamentary vote.",
+      "title": "The 65 Most Stylish People of 2026",
+      "link": "https://www.nytimes.com/2026/12/07/style/most-stylish-people-2026.html",
+      "pubDate": "2026-12-07T05:01:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/fashion/07MOSTSTYLISH-combo/07MOSTSTYLISH-combo-mediumSquareAt3X.jpg",
+      "author": "the Styles Desk",
+      "excerpt": "These actors, musicians, athletes and, yes, even astronauts told a story about how people got dressed this year.",
       "source": "NYT"
     },
     {
-      "title": "Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia",
-      "link": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-      "pubDate": "2026-12-06T23:09:18.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06INT-ukraine-commander-plgw/06INT-ukraine-commander-plgw-mediumSquareAt3X.jpg",
-      "author": "Carlotta Gall",
-      "excerpt": "In his first news briefing since taking command, Lt. Gen. Mykhailo Drapatyi said that the front had stabilized and that there was “absolutely no reason” for talks.",
+      "title": "For American Jews, Chuck Schumer Leaves a Proud and Complex Legacy",
+      "link": "https://www.nytimes.com/2026/12/06/us/chuck-schumer-american-jewish-legacy.html",
+      "pubDate": "2026-12-07T04:03:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07nat-schumer-reax-top-gjvp/07nat-schumer-reax-top-gjvp-mediumSquareAt3X-v2.jpg",
+      "author": "Yair Rosenberg",
+      "excerpt": "Senator Chuck Schumer, who said he will not seek re-election in 2028, was the first Jewish leader of the Senate. Other Jews, some of whom disagree with him on Israel, are now influential in the Senate and beyond.",
       "source": "NYT"
     },
     {
-      "title": "Senator Chuck Schumer Announces Retirement Plan: What to Know",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retire-senate.html",
-      "pubDate": "2026-12-06T22:42:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06xp-schumer-wtk-lfjw/06xp-schumer-wtk-lfjw-mediumSquareAt3X.jpg",
-      "author": "Alexandra E. Petri",
-      "excerpt": "Politicians offered praise, while the open Senate seat will be a big target for both parties, as will his Democratic leadership position.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. to Buy Delaney Hall Detention Center in Newark, Records Show",
-      "link": "https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html",
-      "pubDate": "2026-12-06T21:34:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-delaney-kvlp/06met-delaney-kvlp-mediumSquareAt3X.jpg",
-      "author": "Luis Ferré-Sadurní",
-      "excerpt": "Some politicians fear the purchase of the privately run center from the Geo Group could further hamper scrutiny of the troubled facility.",
-      "source": "NYT"
-    },
-    {
-      "title": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/schumer-retirement-ocasio-cortez-senate-president-2028.html",
-      "pubDate": "2026-12-06T20:31:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06pol-aoc-seat-top-02-fglh/06pol-aoc-seat-top-02-fglh-mediumSquareAt3X.jpg",
-      "author": "Lisa Lerer, Kellen Browning and Dana Rubinstein",
-      "excerpt": "Representative Alexandria Ocasio-Cortez could pursue an open Senate seat she would be an early favorite to win, or a more challenging and risky bid for the White House.",
-      "source": "NYT"
-    },
-    {
-      "title": "Chuck Schumer Announces Retirement After Recent Criticisms From Democrats",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/schumers-decision-democrats-criticism.html",
-      "pubDate": "2026-12-06T19:58:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/05/multimedia/05politics-schumer-dem-criticism-03-pblk/05politics-schumer-dem-criticism-03-pblk-mediumSquareAt3X.jpg",
-      "author": "Tim Balk",
-      "excerpt": "Senator Chuck Schumer’s announcement of his retirement prompted praise on his leadership, but progressives had been critiquing his support for Israel and stance on health care policy.",
-      "source": "NYT"
-    },
-    {
-      "title": "Here are 5 things to know about Gadi Eisenkot.",
-      "link": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/here-are-5-things-to-know-about-gadi-eisenkot",
-      "pubDate": "2026-12-06T19:55:10.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-who-is-eisenkot-cpmv/00israel-blog-who-is-eisenkot-cpmv-mediumSquareAt3X.jpg",
-      "author": "David M. Halbfinger",
-      "excerpt": "",
-      "source": "NYT"
-    },
-    {
-      "title": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/for-trump-bipartisan-eruption-over-huang-underscores-painful-new-reality.html",
-      "pubDate": "2026-12-06T19:53:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-trump-assess-vltw/06dc-trump-assess-vltw-mediumSquareAt3X-v2.jpg",
-      "author": "Peter Baker",
-      "excerpt": "A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.",
-      "source": "NYT"
-    },
-    {
-      "title": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
-      "pubDate": "2026-12-06T18:07:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-blanche-TB-jpkm/06dc-blanche-TB-jpkm-mediumSquareAt3X-v2.jpg",
-      "author": "Devlin Barrett",
-      "excerpt": "“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Last Thing the Supreme Court Needs Is a Cold War",
-      "link": "https://www.nytimes.com/2026/12/06/opinion/supreme-court-packing-blumenthal-gorsuch.html",
-      "pubDate": "2026-12-06T17:14:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06French-mbgv/06French-mbgv-mediumSquareAt3X.jpg",
-      "author": "David French",
-      "excerpt": "It would cause more problems than it solves.",
-      "source": "NYT"
-    },
-    {
-      "title": "GOP Lawmakers Turn Up Pressure on Lutnick to Answer on Nvidia Chip Exports to China",
-      "link": "https://www.nytimes.com/2026/12/06/us/politics/howard-lutnick-republicans.html",
-      "pubDate": "2026-12-06T16:41:43.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06dc-lutnick-01-tbmc/06dc-lutnick-01-tbmc-mediumSquareAt3X.jpg",
-      "author": "Catie Edmondson",
-      "excerpt": "With criticism rising, Senator Thom Tillis of North Carolina said on Sunday that Howard Lutnick, the commerce secretary, “needs to go.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger",
-      "link": "https://www.nytimes.com/2026/12/06/us/nantucket-christmas-stroll-weekend.html",
-      "pubDate": "2026-12-06T16:17:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06nat-nantucket-stroll-01-qzjf/06nat-nantucket-stroll-01-qzjf-mediumSquareAt3X.jpg",
-      "author": "Jenna Russell",
-      "excerpt": "Influencers, wealthy tourists and abundant alcohol are changing the character of the island and one of its most storied traditions, some locals say.",
-      "source": "NYT"
-    },
-    {
-      "title": "Man Dies After Brooklyn Subway Attack: What We Know",
-      "link": "https://www.nytimes.com/2026/12/06/nyregion/brooklyn-subway-attack-what-we-know.html",
-      "pubDate": "2026-12-06T14:55:22.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06xp-subway-wwk-01-fpct/06xp-subway-wwk-01-fpct-mediumSquareAt3X.jpg",
-      "author": "Jin Yu Young",
-      "excerpt": "Liang Jiecai, a 42-year-old Chinese immigrant, died after an assault by three youths, the youngest of whom is 12.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘The Revolution Against Death’ by Joshua Oppenheimer",
-      "link": "https://www.nytimes.com/2026/12/06/opinion/aging-death-living-forever-longevity.html",
-      "pubDate": "2026-12-06T12:19:14.000Z",
-      "image": null,
-      "author": "Joshua Oppenheimer",
-      "excerpt": "The dream of living forever draws eager attendees to a conference in San Diego.",
+      "title": "Trump Posts Renderings of a Transformed Kennedy Center to Truth Social",
+      "link": "https://www.nytimes.com/2026/12/06/arts/design/trump-kennedy-center-renovation-truth-social.html",
+      "pubDate": "2026-12-07T02:05:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06cul-kencen-images-gbfz/06cul-kencen-images-gbfz-mediumSquareAt3X.jpg",
+      "author": "Julia Jacobs",
+      "excerpt": "A day after a judge allowed the president to close the Kennedy Center for a two-year renovation, Mr. Trump posted to social media renderings of the venue wreathed in neo-Classical columns.",
       "source": "NYT"
     }
   ]
