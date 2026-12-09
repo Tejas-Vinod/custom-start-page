@@ -1,10 +1,46 @@
 {
   "spaceNews": [
     {
+      "title": "European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows",
+      "link": "https://payloadspace.com/european-human-spaceflight-proposal-has-popular-support-espi-data-shows/",
+      "pubDate": "2026-12-09T06:00:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/ESA_astronaut_Sophie_Adenot_during_EVA-97-200x200.jpg",
+      "author": "Douglas Gorman",
+      "excerpt": "New figures from an ESPI survey suggest that Europeans and Canadians are fully on board with backing Europe's human spaceflight program. The post European Human Spaceflight Proposal Has Popular Support, ESPI Data Shows appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/",
+      "pubDate": "2026-12-09T05:05:00.000Z",
+      "image": null,
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 9 – Gaia… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professi",
+      "source": "NASA"
+    },
+    {
+      "title": "Hunting for Hidden Fires in the Amazon ",
+      "link": "https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/",
+      "pubDate": "2026-12-09T05:01:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/hunting-for-hidden-fires-in-the-amazon-/amazoncandfires_oli2_20261007.jpg",
+      "author": "",
+      "excerpt": "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.",
+      "source": "NASA"
+    },
+    {
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "pubDate": "2026-12-09T02:03:37.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_sample_Montrose-Pass_Sol-1804_natural-colors.jpg?w=1920&#038;h=1947&#038;fit=clip",
+      "author": "",
+      "excerpt": "Written by Hayley O’Vell, Ph.D. student at Purdue University Date: Dec. 7, 2026 In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its ",
+      "source": "NASA"
+    },
+    {
       "title": "Mission Delta 3 tops record field of 40 teams to win Guardian Arena IV",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4671791/mission-delta-3-tops-record-field-of-40-teams-to-win-guardian-arena-iv/",
       "pubDate": "2026-12-08T22:58:00.000Z",
-      "image": null,
+      "image": "https://media.defense.gov/2026/Dec/08/2004042235/700/700/0/261208-F-CO632-4008.JPG",
       "author": "Jason Kelly",
       "excerpt": "USSF named Mission Delta 3’s Team B the Guardian Arena IV champion at the Space Force Association’s Spacepower Conference. The competition tested how well three-person teams solved problems and worked together through physical and academic challenges.",
       "source": "Space Force"
@@ -97,33 +133,6 @@
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26832/PIA26832.jpg?w=1536&#038;h=1221&#038;fit=clip",
       "author": "",
       "excerpt": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the r",
-      "source": "NASA"
-    },
-    {
-      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
-      "link": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
-      "pubDate": "2026-12-08T17:49:08.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26831/PIA26831.png?w=1536&#038;h=1221&#038;fit=clip",
-      "author": "",
-      "excerpt": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of",
-      "source": "NASA"
-    },
-    {
-      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
-      "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
-      "pubDate": "2026-12-08T17:48:26.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26820/PIA26820.jpg?w=1536&#038;h=1536&#038;fit=clip",
-      "author": "",
-      "excerpt": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored u",
-      "source": "NASA"
-    },
-    {
-      "title": "Perseverance Captures a Record-Breaking Drive",
-      "link": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
-      "pubDate": "2026-12-08T17:47:41.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26810/PIA26810.png?w=1536&#038;h=901&#038;fit=clip",
-      "author": "",
-      "excerpt": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportuni",
       "source": "NASA"
     },
     {
@@ -476,15 +485,6 @@
       "author": "Leah Crane",
       "excerpt": "Renegade engineers are building incredibly long cannons with the aim of firing payloads into orbit. Will it work?",
       "source": "New Scientist"
-    },
-    {
-      "title": "WarpWare Raises $3.5M+ Seed",
-      "link": "https://payloadspace.com/warpware-raises-3-5m-seed/",
-      "pubDate": "2026-12-02T13:15:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/10/videoframe_18759-200x200.png",
-      "author": "Victoria Woodburn",
-      "excerpt": "WarpWare has closed a $3.5M+ seed round—just weeks after closing its initial $1.2M pre-seed. The post WarpWare Raises $3.5M+ Seed appeared first on Payload.",
-      "source": "Payload"
     },
     {
       "title": "DAF publishes updated sexual assault prevention and response program instruction, enhancing victim support and independent oversight",
@@ -860,183 +860,210 @@
   ],
   "nytNews": [
     {
-      "title": "After Subway Attack, Fear of Violence Renews Among Asian Americans",
-      "link": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-fear-asian-americans.html",
-      "pubDate": "2026-12-09T00:25:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08met-asian-fear-pzmv/08met-asian-fear-pzmv-mediumSquareAt3X.jpg",
-      "author": "Emma G. Fitzsimmons",
-      "excerpt": "The killing of Liang Jiecai has reignited safety concerns among Asians after a rise in hate crimes in New York City during and after the Covid pandemic.",
+      "title": "Trump Insists Putin Wants Peace. Europe Isn’t Buying It.",
+      "link": "https://www.nytimes.com/2026/12/09/world/europe/europe-ukraine-trump-kushner.html",
+      "pubDate": "2026-12-09T12:17:18.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-europe-ukraine-1-qkhv/09int-europe-ukraine-1-qkhv-mediumSquareAt3X.jpg",
+      "author": "Michael D. Shear, Jim Tankersley and Jeanna Smialek",
+      "excerpt": "European leaders are eager to end Russia’s war against Ukraine, but not on Moscow’s terms, so despite President Trump’s assurances, they are making plans for continued fighting.",
       "source": "NYT"
     },
     {
-      "title": "Tina Brown’s Son, and Her Secret Society of Helping Autistic Adults",
-      "link": "https://www.nytimes.com/2026/12/08/style/tina-brown-son-autism.html",
-      "pubDate": "2026-12-09T00:16:16.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08TINA-BROWN-01-zpjm/08TINA-BROWN-01-zpjm-mediumSquareAt3X.jpg",
-      "author": "Amanda Hess",
-      "excerpt": "For decades, the famously connected editor has also privately networked to find community in New York for neurodivergent adults like her son.",
+      "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+      "pubDate": "2026-12-09T12:11:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
+      "author": "Yeganeh Torbati and Sanam Mahoozi",
+      "excerpt": "The impromptu announcement of a national holiday underscored the challenges the country faces heading into winter.",
       "source": "NYT"
     },
     {
-      "title": "Break Glass Now. The A.I. Emergency Is Here.",
-      "link": "https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html",
-      "pubDate": "2026-12-09T00:12:56.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08friedman-jkvq/08friedman-jkvq-mediumSquareAt3X.jpg",
-      "author": "Thomas L. Friedman",
-      "excerpt": "Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.",
+      "title": "Shakedowns and Threats: A Revived Hamas Tries to Show Who’s Boss",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
+      "pubDate": "2026-12-09T11:47:25.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/03int-hamas-resurgence-top-tlgq/03int-hamas-resurgence-top-tlgq-mediumSquareAt3X-v2.jpg",
+      "author": "Adam Rasgon, Natan Odenheimer, Abu Bakr Bashir, Iyad Abuheweila and Aaron Boxerman",
+      "excerpt": "Though badly weakened by the war with Israel, Hamas is reasserting its rule in Gaza and using heavy-handed tactics to get funds, residents and officials say.",
       "source": "NYT"
     },
     {
-      "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
-      "pubDate": "2026-12-09T00:06:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-aoc-ambivalence-whkg/08pol-aoc-ambivalence-whkg-mediumSquareAt3X.jpg",
-      "author": "Emily Davies",
-      "excerpt": "The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.",
+      "title": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+      "link": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+      "pubDate": "2026-12-09T11:46:56.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/08/multimedia/08int-saudi-tower-lqjk/08int-saudi-tower-lqjk-mediumSquareAt3X.jpg",
+      "author": "Zane Irwin and Vivian Nereim",
+      "excerpt": "The attack on Kingdom Tower was the latest in a string of Houthi strikes on the Saudi capital of Riyadh. The militia says they are retaliation for Saudi attacks in Yemen.",
+      "source": "NYT"
+    },
+    {
+      "title": "Protests in Lebanon Block Roads as Hezbollah Supporters Intensify Standoff With Government",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/hezbollah-lebanon-protests-beirut.html",
+      "pubDate": "2026-12-09T11:45:43.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Lebanon-Strike-01-ljzk/09Lebanon-Strike-01-ljzk-mediumSquareAt3X.jpg",
+      "author": "Abdi Latif Dahir",
+      "excerpt": "The showdown has entered a second week, heightening concerns that the tensions could fuel broader instability across the country.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
+      "link": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
+      "pubDate": "2026-12-09T11:28:47.000Z",
+      "image": null,
+      "author": "The New York Times",
+      "excerpt": "Here is what we know about the sexual predator whose secrets spurred an international reckoning over money, power and complicity. Check back for updates.",
+      "source": "NYT"
+    },
+    {
+      "title": "Eisenkot Moves to Set Vote on New Government in Israel That Would Remove Netanyahu",
+      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/eisenkot-vote-israel-government.html",
+      "pubDate": "2026-12-09T11:22:54.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Israel-vote-chbv/09int-Israel-vote-chbv-mediumSquareAt3X.jpg",
+      "author": "David M. Halbfinger",
+      "excerpt": "Gadi Eisenkot is pushing for a fast decision on a coalition that would drive Prime Minister Benjamin Netanyahu from power, even as a key deal with an ultra-Orthodox party remains in the works.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+      "link": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+      "pubDate": "2026-12-09T11:21:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-India-RussianOil-PROMO-01/09Biz-India-RussianOil-01-pfzj-mediumSquareAt3X.jpg",
+      "author": "Alex Travelli and Hari Kumar",
+      "excerpt": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Six Recent Memes That Help Explain Trump’s Psyche",
+      "link": "https://www.nytimes.com/2026/12/09/opinion/trump-ai-memes-social-media.html",
+      "pubDate": "2026-12-09T10:24:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/opinion/09Garelick-illo/09Garelick-illo-mediumSquareAt3X-v2.jpg",
+      "author": "Rhonda Garelick",
+      "excerpt": "Trump and his aides post a steady stream of images that depict Trump as superheroes, royalty, movie characters, even Jesus Christ. It’s worth looking closely.",
+      "source": "NYT"
+    },
+    {
+      "title": "Ocasio-Cortez Isn’t Running for President. Good.",
+      "link": "https://www.nytimes.com/2026/12/09/opinion/ocasio-cortez-president-senate.html",
+      "pubDate": "2026-12-09T10:15:31.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/opinion/09polgreen-el/09polgreen-el-mediumSquareAt3X.jpg",
+      "author": "Lydia Polgreen",
+      "excerpt": "The future of progressivism in America was never about one person.",
+      "source": "NYT"
+    },
+    {
+      "title": "Ocasio-Cortez’s Senate Bid Caps Her Arc From Insurgent to Insider",
+      "link": "https://www.nytimes.com/2026/12/09/us/politics/ocasio-cortez-senate-congressional-career.html",
+      "pubDate": "2026-12-09T10:05:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-memo-aoc-tzjg/09dc-memo-aoc-tzjg-mediumSquareAt3X.jpg",
+      "author": "Annie Karni",
+      "excerpt": "The former waitress who took down an establishment incumbent and prized her outsider status has found her place in Congress and appears to want to stay there.",
+      "source": "NYT"
+    },
+    {
+      "title": "Ocasio-Cortez Won’t Run for President in 2028. Which Women Will?",
+      "link": "https://www.nytimes.com/2026/12/09/us/politics/alexandria-ocasio-cortez-women-2028-president.html",
+      "pubDate": "2026-12-09T10:04:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09pol-women-01-kbjp-copy/09pol-women-01-kbjp-mediumSquareAt3X.jpg",
+      "author": "Jess Bidgood and Lisa Lerer",
+      "excerpt": "Some of the Democratic Party’s most prominent female leaders have voiced skepticism about women’s electability.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘No Clear Choice’: With Ocasio-Cortez Out, the Left Ponders Its 2028 Options",
+      "link": "https://www.nytimes.com/2026/12/09/us/politics/left-wing-candidates-2028-election-aoc-senate.html",
+      "pubDate": "2026-12-09T10:04:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-2028-progressives-01-wkmz/08pol-2028-progressives-01-wkmz-mediumSquareAt3X.jpg",
+      "author": "Kellen Browning and Shane Goldmacher",
+      "excerpt": "The progressive movement has momentum but no obvious front-runner for the next presidential contest after the congresswoman’s decision to run for the Senate.",
+      "source": "NYT"
+    },
+    {
+      "title": "What to Watch at the Federal Reserve’s December Meeting",
+      "link": "https://www.nytimes.com/2026/12/09/business/fed-meeting-interest-rates.html",
+      "pubDate": "2026-12-09T10:03:53.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-preview-cpvm/09dc-fed-preview-cpvm-mediumSquareAt3X.jpg",
+      "author": "Colby Smith",
+      "excerpt": "The central bank is widely expected to raise interest rates again at its final gathering of the year.",
+      "source": "NYT"
+    },
+    {
+      "title": "These Documents Are Missing From the Epstein Files",
+      "link": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+      "pubDate": "2026-12-09T10:03:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09inv-epstein-illo/09inv-epstein-illo-mediumSquareAt3X.jpg",
+      "author": "Steve Eder, David Enrich, Andrew Chavez and Matthew Goldstein",
+      "excerpt": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
+      "source": "NYT"
+    },
+    {
+      "title": "How an NYT Reporter Sought the Trust of Trans Teens and Their Parents",
+      "link": "https://www.nytimes.com/2026/12/09/insider/trans-teens-health-news-reporting.html",
+      "pubDate": "2026-12-09T10:03:47.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00trans-coverage-insider-2-hzfk/00trans-coverage-insider-2-hzfk-mediumSquareAt3X.jpg",
+      "author": "Patrick Healy and Amy Harmon",
+      "excerpt": "A look inside efforts by The Times to explore the experiences of parents and teens who felt abandoned and confused over shifting views of gender medicine.",
+      "source": "NYT"
+    },
+    {
+      "title": "Supreme Court to Hear Challenge to Rapid Third-Country Deportations",
+      "link": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html",
+      "pubDate": "2026-12-09T10:03:31.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-scotus-deport-vcqj/09dc-scotus-deport-vcqj-mediumSquareAt3X.jpg",
+      "author": "Abbie VanSickle",
+      "excerpt": "The justices will consider whether the Trump administration must give people a meaningful chance to raise fears of torture or persecution before being sent to countries where they have no ties.",
+      "source": "NYT"
+    },
+    {
+      "title": "What to Know About Trump’s Third-Country Deportations",
+      "link": "https://www.nytimes.com/2026/12/09/us/politics/trump-third-country-deportations-what-to-know.html",
+      "pubDate": "2026-12-09T10:01:14.000Z",
+      "image": "https://static01.nyt.com/images/2026/08/24/multimedia/09scotus-deport-WTK/24int-liberia-2-jkgb-mediumSquareAt3X.jpg",
+      "author": "Madeleine Ngo",
+      "excerpt": "The Supreme Court will weigh the legality of a tactic that is central to the Trump administration’s mass deportation campaign.",
+      "source": "NYT"
+    },
+    {
+      "title": "Best Theater of 2026",
+      "link": "https://www.nytimes.com/2026/12/09/theater/best-theater-of-2026.html",
+      "pubDate": "2026-12-09T10:00:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/13/arts/13cul-best-theater-promo/13cul-best-theater-promo-mediumSquareAt3X.jpg",
+      "author": "Helen Shaw",
+      "excerpt": "Our chief theater critic on this year’s 10 best plays and musicals, on and Off Broadway.",
+      "source": "NYT"
+    },
+    {
+      "title": "He Invited Neighbors Over to Pray. Now It’s a Supreme Court Case.",
+      "link": "https://www.nytimes.com/2026/12/09/us/ohio-prayer-gathering-supreme-court.html",
+      "pubDate": "2026-12-09T10:00:43.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09nat-ohio-minyan-jwgz/09nat-ohio-minyan-jwgz-mediumSquareAt3X.jpg",
+      "author": "Yair Rosenberg",
+      "excerpt": "Plans for an Orthodox Jewish prayer service, or minyan, at a suburban Ohio home led to a local dispute that has landed at the Supreme Court.",
+      "source": "NYT"
+    },
+    {
+      "title": "Families of Trans Children and Teens Adrift Amid Shifting Landscape",
+      "link": "https://www.nytimes.com/2026/12/09/us/transgender-children-teens-medical-treatment.html",
+      "pubDate": "2026-12-09T10:00:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/02nat-trans-medicine-1-glbc/02nat-trans-medicine-1-glbc-mediumSquareAt3X.jpg",
+      "author": "Amy Harmon",
+      "excerpt": "Major pediatric hospitals have halted gender treatments, citing pressure from the Trump administration. Some parents say the clear guidance they once got from doctors feels murkier now.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Wrote Directly to Fed Officials to Push for Lower Rates",
+      "link": "https://www.nytimes.com/2026/12/08/business/trump-wrote-directly-to-fed-officials-to-push-for-lower-rates.html",
+      "pubDate": "2026-12-09T03:57:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08DC-TRUMP-FED-cbhf/08DC-TRUMP-FED-cbhf-mediumSquareAt3X.jpg",
+      "author": "Colby Smith and Maggie Haberman",
+      "excerpt": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
       "source": "NYT"
     },
     {
       "title": "How AOC Decided to Run for Senate Instead of for President",
       "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
-      "pubDate": "2026-12-08T23:37:52.000Z",
+      "pubDate": "2026-12-09T02:04:06.000Z",
       "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-AOC-decision-01-hklb/08pol-AOC-decision-01-hklb-mediumSquareAt3X.jpg",
       "author": "Shane Goldmacher and Kellen Browning",
       "excerpt": "The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.",
-      "source": "NYT"
-    },
-    {
-      "title": "Samuel Braslow, Who Investigated the World and Then His Own Cancer, Dies at 33",
-      "link": "https://www.nytimes.com/2026/12/08/us/samuel-braslow-dead.html",
-      "pubDate": "2026-12-08T23:11:10.000Z",
-      "image": null,
-      "author": "Sadiba Hasan",
-      "excerpt": "An award-winning reporter and photojournalist, he pursued answers about his cancer while planning a wedding with the woman he loved.",
-      "source": "NYT"
-    },
-    {
-      "title": "Incoming Democrats Flex Their Muscle in Congress, Demanding Changes",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html",
-      "pubDate": "2026-12-08T22:44:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-freshmen-bqzm/08dc-freshmen-bqzm-mediumSquareAt3X.jpg",
-      "author": "Michael Gold and Robert Draper",
-      "excerpt": "Even before they have been sworn in, newly elected House and Senate Democrats are working to put their stamp on an institution that has long been dominated by seniority.",
-      "source": "NYT"
-    },
-    {
-      "title": "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
-      "link": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
-      "pubDate": "2026-12-08T22:25:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/08obit-miller-frank-thkf-print1/08obit-miller-frank-thkf-mediumSquareAt3X.jpg",
-      "author": "George Gene Gustines",
-      "excerpt": "His influence spanned comics, films and streaming series. He was 69.",
-      "source": "NYT"
-    },
-    {
-      "title": "JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
-      "pubDate": "2026-12-08T21:51:00.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-gop-nvidia-bhjv/08dc-gop-nvidia-bhjv-mediumSquareAt3X.jpg",
-      "author": "Catie Edmondson",
-      "excerpt": "The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.",
-      "source": "NYT"
-    },
-    {
-      "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
-      "pubDate": "2026-12-08T21:44:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-cheung-twvg/08dc-cheung-twvg-mediumSquareAt3X.jpg",
-      "author": "Maggie Haberman",
-      "excerpt": "Mr. Cheung’s departure will leave the press office with even fewer people who have long tenures with President Trump.",
-      "source": "NYT"
-    },
-    {
-      "title": "In 1986, Frank Miller, Alan Moore and Art Spiegelman Changed Comics Forever",
-      "link": "https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art-spiegelman.html",
-      "pubDate": "2026-12-08T21:39:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/books/08comics-1986-promo/08comics-1986-promo-mediumSquareAt3X.jpg",
-      "author": "Brian Raftery",
-      "excerpt": "Works by Frank Miller, Alan Moore, Art Spiegelman and more made the year a breakthrough for American comic books, both artistically and commercially.",
-      "source": "NYT"
-    },
-    {
-      "title": "NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef",
-      "link": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html",
-      "pubDate": "2026-12-08T21:29:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08met-nypd-subway-bphv/08met-nypd-subway-bphv-mediumSquareAt3X.jpg",
-      "author": "Ashley Southall",
-      "excerpt": "The Police Department announced that it had assigned an additional 100 officers to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.",
-      "source": "NYT"
-    },
-    {
-      "title": "We Solved a $300 Million Mystery",
-      "link": "https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html",
-      "pubDate": "2026-12-08T21:08:22.000Z",
-      "image": null,
-      "author": "David A. Fahrenthold, Laura Bult, Nikolay Nikolov, Rafaela Balster, Stephanie Swart and Jeff Ricker",
-      "excerpt": "The New York Times investigative reporter David A. Fahrenthold explains how he and his colleagues figured out that a $300 million donation to a National Park Service account used to fund President Trump’s favored Washington projects was actually a settlement payment from TikTok.",
-      "source": "NYT"
-    },
-    {
-      "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
-      "pubDate": "2026-12-08T20:01:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/12/multimedia/07dc-megaspeed/07dc-megaspeed-mediumSquareAt3X.jpg",
-      "author": "Jonathan Swan, Julian E. Barnes and Maggie Haberman",
-      "excerpt": "U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.",
-      "source": "NYT"
-    },
-    {
-      "title": "Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
-      "pubDate": "2026-12-08T19:52:32.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/OakArticle-6b16c222-hcpj/OakArticle-6b16c222-hcpj-mediumSquareAt3X.jpg",
-      "author": "Abbie VanSickle",
-      "excerpt": "The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election.",
-      "source": "NYT"
-    },
-    {
-      "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
-      "link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
-      "pubDate": "2026-12-08T19:36:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-china-attack-react-01-vhpt/08int-china-attack-react-01-vhpt-mediumSquareAt3X-v2.jpg",
-      "author": "David Pierson and Berry Wang",
-      "excerpt": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
-      "source": "NYT"
-    },
-    {
-      "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
-      "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-      "pubDate": "2026-12-08T17:18:32.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
-      "author": "Jim Tankersley and Christopher F. Schuetze",
-      "excerpt": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Latest Kennedy Center Vision? So Many Columns.",
-      "link": "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html",
-      "pubDate": "2026-12-08T13:52:31.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07cul-kimmelman-kennedy-04-lqfp/07cul-kimmelman-kennedy-04-lqfp-mediumSquareAt3X.jpg",
-      "author": "Michael Kimmelman",
-      "excerpt": "The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.",
-      "source": "NYT"
-    },
-    {
-      "title": "Why Even College-Educated Workers Are Falling Behind",
-      "link": "https://www.nytimes.com/2026/12/07/upshot/college-educated-workers-falling-behind.html",
-      "pubDate": "2026-12-08T01:52:45.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/2026-10-19-college-workers-index/2026-10-19-college-workers-index-mediumSquareAt3X-v3.png",
-      "author": "Robert Gebeloff, Emily Badger and C.J. Robinson",
-      "excerpt": "An analysis of census data shows how the promise of a good life has waned for more college graduates, turning them into a new political force.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘The Tuners’: The Hidden Contest at the International Chopin Piano Competition",
-      "link": "https://www.nytimes.com/2026/11/19/opinion/the-tuners-international-chopin-piano-competition.html",
-      "pubDate": "2026-11-19T14:37:40.000Z",
-      "image": null,
-      "author": "Paweł Chorzępa",
-      "excerpt": "In the shadows of one of the world’s most prestigious piano contests, the piano tuners are battling through their own competition.",
       "source": "NYT"
     }
   ]
