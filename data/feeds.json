@@ -1,6 +1,141 @@
 {
   "spaceNews": [
     {
+      "title": "Mission Delta 3 tops record field of 40 teams to win Guardian Arena IV",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4671791/mission-delta-3-tops-record-field-of-40-teams-to-win-guardian-arena-iv/",
+      "pubDate": "2026-12-08T22:58:00.000Z",
+      "image": null,
+      "author": "Jason Kelly",
+      "excerpt": "USSF named Mission Delta 3’s Team B the Guardian Arena IV champion at the Space Force Association’s Spacepower Conference. The competition tested how well three-person teams solved problems and worked together through physical and academic challenges.",
+      "source": "Space Force"
+    },
+    {
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "pubDate": "2026-12-08T22:09:10.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-italy-moon-base-signing-dec-8.jpg?w=2048",
+      "author": "Gerelle Q. Dodson",
+      "excerpt": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared Isaacman and ASI Special Commissioner and Ambassador Mario Cospito",
+      "source": "NASA"
+    },
+    {
+      "title": "December 2026 Satellite Puzzler",
+      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "pubDate": "2026-12-08T22:08:54.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/satellite-puzzler/2026_decemberpuzzler.jpg?w=1439&#038;h=1500&#038;fit=clip",
+      "author": "",
+      "excerpt": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "pubDate": "2026-12-08T21:00:31.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+      "author": "Jennifer M. Dooren",
+      "excerpt": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it manifests in very low Earth orbit, helping scientists and mission op",
+      "source": "NASA"
+    },
+    {
+      "title": "MDA Space Canadarm3 Tech Repurposed For Moon Base",
+      "link": "https://payloadspace.com/mda-space-canadarm3-tech-repurposed-for-moon-base/",
+      "pubDate": "2026-12-08T20:49:28.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/08/c7391696-de76-437e-9a98-e210785e7df0_C2-200x200.avif",
+      "author": "Jacqueline Feldscher",
+      "excerpt": "The robotic arm originally designed by Canada to support Gateway is moving from lunar orbit to the Moon’s surface. The post MDA Space Canadarm3 Tech Repurposed For Moon Base appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "FAA examining 11 rules to streamline commercial space activity",
+      "link": "https://www.astronomy.com/space-exploration/faa-examining-11-rules-to-streamline-commercial-space-activity/",
+      "pubDate": "2026-12-08T19:18:19.000Z",
+      "image": null,
+      "author": "Brooks Mendenhall",
+      "excerpt": "The FAA is now considering 11 proposed changes to its Part 450 space launch and reentry license regulations as it seeks to enable 10,000 commercial space operations annually by 2035. The modifications are intended to streamline the licensing process for companies such as SpaceX and Blue Origin. They come after the agen",
+      "source": "Astronomy Magazine"
+    },
+    {
+      "title": "Golden Dome Caucus Will Lose ⅓ of Members Next Month",
+      "link": "https://payloadspace.com/golden-dome-caucus-will-lose-%e2%85%93-of-members-next-month/",
+      "pubDate": "2026-12-08T18:30:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2025/12/54536146884_3c22072f2b_c-1-200x200.jpg",
+      "author": "Jacqueline Feldscher",
+      "excerpt": "The brain drain comes at a time when the missile-defense program’s support on Capitol Hill is being thrown into question as Democrats take over both chambers of Congress. The post Golden Dome Caucus Will Lose ⅓ of Members Next Month appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "pubDate": "2026-12-08T18:04:11.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26835/PIA26835.png?w=1536&#038;h=1536&#038;fit=clip",
+      "author": "",
+      "excerpt": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon.” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled lower slope, where a curving pair of Perseverance’s wheel tracks ",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "pubDate": "2026-12-08T18:00:51.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=1920&#038;h=1080&#038;fit=clip",
+      "author": "",
+      "excerpt": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from DNA-damaging radiation and particles that fills t",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA’s Perseverance Views Boulder-Strewn ‘Idubi’ Region",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-boulder-strewn-idubi-region/",
+      "pubDate": "2026-12-08T17:50:34.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26834/PIA26834.png?w=1280&#038;h=238&#038;fit=clip",
+      "author": "",
+      "excerpt": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward a rocky area nicknamed “Idubi.” The composite was generated using 88 images taken by the rover’s Mastcam-Z instrument on Feb. 5, 2026, the 1,764th Martian day, or sol, of the mission. This is an enhanced-color version, which had its color ba",
+      "source": "NASA"
+    },
+    {
+      "title": "Perseverance Captures Close-Up of ‘Mafotini’ Impact Breccia",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-close-up-of-mafotini-impact-breccia/",
+      "pubDate": "2026-12-08T17:49:50.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26832/PIA26832.jpg?w=1536&#038;h=1221&#038;fit=clip",
+      "author": "",
+      "excerpt": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock target nicknamed “Mafotini” on Oct. 4, 2026, the 1,999th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the r",
+      "source": "NASA"
+    },
+    {
+      "title": "Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch",
+      "link": "https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/",
+      "pubDate": "2026-12-08T17:49:08.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26831/PIA26831.png?w=1536&#038;h=1221&#038;fit=clip",
+      "author": "",
+      "excerpt": "Description NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of",
+      "source": "NASA"
+    },
+    {
+      "title": "Technicians Prepare Electra-Lite Radio for NASA’s Perseverance",
+      "link": "https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/",
+      "pubDate": "2026-12-08T17:48:26.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26820/PIA26820.jpg?w=1536&#038;h=1536&#038;fit=clip",
+      "author": "",
+      "excerpt": "Description Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored u",
+      "source": "NASA"
+    },
+    {
+      "title": "Perseverance Captures a Record-Breaking Drive",
+      "link": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/",
+      "pubDate": "2026-12-08T17:47:41.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26810/PIA26810.png?w=1536&#038;h=901&#038;fit=clip",
+      "author": "",
+      "excerpt": "Description NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportuni",
+      "source": "NASA"
+    },
+    {
+      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
+      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+      "pubDate": "2026-12-08T16:09:19.000Z",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/White-CPL-Logo-2000-x-2000-px.png?fit=1024%2C1024&amp;ssl=1",
+      "author": "Craft Prospect",
+      "excerpt": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, Space appeared first ",
+      "source": "SpaceNews"
+    },
+    {
       "title": "How to build a travel astroimaging rig",
       "link": "https://www.astronomy.com/observing/how-to-build-a-travel-astroimaging-rig/",
       "pubDate": "2026-12-08T14:00:00.000Z",
@@ -28,15 +163,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-      "pubDate": "2026-12-08T08:16:43.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Carina_Roman_2000.jpg?w=1280&#038;h=796&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 8 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional ",
-      "source": "NASA"
-    },
-    {
       "title": "Blue’s $10B+ Series A—And New Glenn’s Waitlist",
       "link": "https://payloadspace.com/blues-10b-series-a-and-new-glenns-waitlist/",
       "pubDate": "2026-12-08T02:57:54.000Z",
@@ -44,15 +170,6 @@
       "author": "Jacqueline Feldscher",
       "excerpt": "Blue Origin has raised an unprecedented $10B+ Series A, with the goal of upping New Glenn’s flight cadence. The post Blue’s $10B+ Series A—And New Glenn’s Waitlist appeared first on Payload.",
       "source": "Payload"
-    },
-    {
-      "title": "NASA’s Roman Space Telescope First Images Revealed",
-      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-      "pubDate": "2026-12-07T23:12:16.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/acd26-0161-022.jpg?w=2048",
-      "author": "HQ Web Team",
-      "excerpt": "NASA administrator Jared Isaacman presents one of the first images from NASA’s Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec. 7, 2026, photo. The billion-pixel image of the Carina Nebula shows how Roman can obtain some of the largest and most detailed views yet of celest",
-      "source": "NASA"
     },
     {
       "title": "First images from NASA’s Roman Telescope capture unprecedented detail of the cosmos",
@@ -69,7 +186,7 @@
       "pubDate": "2026-12-07T21:12:11.000Z",
       "image": null,
       "author": "Brooks Mendenhall",
-      "excerpt": "NASA has released the first images from its Nancy Grace Roman Space Telescope, which launched Aug. 30. The seven images debuted this morning, Dec. 7, at a press conference during AGU26, the American Geophysical Union’s annual meeting in San Francisco. NASA Administrator Jared Isaacman; Nicky Fox, associate administrato",
+      "excerpt": "Carina Nebula Large Magellanic Cloud Beta Carinae Fornax A Abell 3128 Milky Way’s center Orion Nebula Science · Roman Space Telescope NASA releases first images from Nancy Grace Roman Space Telescope In seven stunning images, from a 10-billion-pixel portrait of the Milky Way’s center to a coronagraph test that makes a ",
       "source": "Astronomy Magazine"
     },
     {
@@ -80,78 +197,6 @@
       "author": "Leah Crane",
       "excerpt": "The first science images from the Nancy Grace Roman Space Telescope reveal both the nearby and distant universe in unprecedented and stunning detail",
       "source": "New Scientist"
-    },
-    {
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "pubDate": "2026-12-07T20:37:09.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/roman-first-7.jpg?w=2048",
-      "author": "Jessica Taveau",
-      "excerpt": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system. These first images were unveiled Monday at the American Geophysical Union Annu",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-      "pubDate": "2026-12-07T20:36:30.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M912197P56F57W76FA1F75HH.jpg?w=1224&#038;h=1280&#038;fit=clip",
-      "author": "",
-      "excerpt": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-      "pubDate": "2026-12-07T20:36:13.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=1536&#038;h=1536&#038;fit=clip",
-      "author": "",
-      "excerpt": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a dizzying array of planets.",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-      "pubDate": "2026-12-07T20:34:40.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8YEM6DKGDVYNZAXYC0F3DBX.jpg?w=1280&#038;h=867&#038;fit=clip",
-      "author": "",
-      "excerpt": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-      "source": "NASA"
-    },
-    {
-      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-      "pubDate": "2026-12-07T20:32:40.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8W9PMW9TZHR30WK044XPPQ3.jpg?w=1536&#038;h=1080&#038;fit=clip",
-      "author": "",
-      "excerpt": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae ",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/",
-      "pubDate": "2026-12-07T20:31:28.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/science/first-images/beta-carinae/Roman-Coronagraph-YT-Thumb-1080.jpg?w=150&#038;h=150&#038;fit=clip",
-      "author": "",
-      "excerpt": "See a display of the starlight suppressing prowess from NASA’s Nancy Grace Roman Space Telescope. Using the Coronagraph Instrument, astronomers cancelled out nearly all of the light from nearby star Beta Carinae.",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Roman Captures Oddball Stars Blinking in Large Magellanic Cloud",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-captures-oddball-stars-blinking-in-large-magellanic-cloud/",
-      "pubDate": "2026-12-07T20:31:11.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M9156ZBWMDGWC0AP3K21FE14.jpg?w=1536&#038;h=1080&#038;fit=clip",
-      "author": "",
-      "excerpt": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way. The Roman team targeted it for calibration purposes, and then spent a little extra observation time to reveal its dense “bar” of stars in all its glory.",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Roman Sees Stellar Melting Pot in Carina Nebula Complex",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-sees-stellar-melting-pot-in-carina-nebula-complex/",
-      "pubDate": "2026-12-07T20:30:27.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/rst/releases/2026/12/STScI-01M8QASRQ19V6D7AZ4B0ME18WQ.jpg?w=1536&#038;h=1080&#038;fit=clip",
-      "author": "",
-      "excerpt": "Explore this billion-pixel image taken by NASA’s Nancy Grace Roman Space Telescope, capturing a star-studded section of the Carina Nebula Complex. Roman assembled this high-resolution mini mosaic in just 9 hours.",
-      "source": "NASA"
     },
     {
       "title": "DAF Civilian Annual Employee Survey now open",
@@ -442,15 +487,6 @@
       "source": "Payload"
     },
     {
-      "title": "KMI Space Wins $34M STRATFI to Relocate Sats",
-      "link": "https://payloadspace.com/kmi-space-wins-34m-stratfi-to-relocate-sats/",
-      "pubDate": "2026-12-02T13:10:46.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/Untitled-Design-1-200x200.jpg",
-      "author": "Douglas Gorman",
-      "excerpt": "While everyone’s focused on getting more satellites into orbit, the DoD is funding capabilities to help spacecraft do a lane change. The post KMI Space Wins $34M STRATFI to Relocate Sats appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "DAF publishes updated sexual assault prevention and response program instruction, enhancing victim support and independent oversight",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4661438/daf-publishes-updated-sexual-assault-prevention-and-response-program-instructio/",
       "pubDate": "2026-12-02T13:00:00.000Z",
@@ -467,15 +503,6 @@
       "author": "Leah Crane",
       "excerpt": "The European Space Agency’s Gaia space telescope has released the first half of its 11-year trove of data, shining a light on billions of stars, black holes and exoplanets in the Milky Way and beyond",
       "source": "New Scientist"
-    },
-    {
-      "title": "Meridian Space UK Wins its First ESA Contract",
-      "link": "https://payloadspace.com/meridian-space-uk-wins-its-first-esa-contract/",
-      "pubDate": "2026-12-02T06:00:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/FCL-Satellite-200x200.jpg",
-      "author": "Douglas Gorman",
-      "excerpt": "Europe is doing everything it can to build satcom networks without relying on the US—even if it means betting on a recently patriated startup. The post Meridian Space UK Wins its First ESA Contract appeared first on Payload.",
-      "source": "Payload"
     },
     {
       "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
@@ -622,15 +649,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "Phaethon’s fiery folly",
-      "link": "https://www.astronomy.com/observing/phaethons-fiery-folly/",
-      "pubDate": "2026-11-24T16:17:39.000Z",
-      "image": null,
-      "author": "Mark Zastrow",
-      "excerpt": "Even the best-laid plans can require a bit of luck to execute. During the solar eclipse of Aug. 12, 2026, in which parts of Iceland, Portugal, and Spain experienced totality, much of western Europe enjoyed a substantial partial eclipse. Astrophotographer Alexandre Tournay set up near Brussels to capture the Moon crossi",
-      "source": "Astronomy Magazine"
-    },
-    {
       "title": "The mystery of sub-Neptunes – the planets we thought shouldn’t exist",
       "link": "https://www.newscientist.com/article/2598445-the-mystery-of-sub-neptunes-the-planets-we-thought-shouldnt-exist/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
       "pubDate": "2026-11-24T16:00:00.000Z",
@@ -746,18 +764,27 @@
       "author": "Pentagon News",
       "excerpt": "The Department of the Air Force's Spark Tank program has concluded its final year, narrowing 350 total submissions down to the Top 5 ideas.",
       "source": "Space Force"
-    },
-    {
-      "title": "HQs DAF Services Industry Day strengthens partnerships, industry engagement",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4645426/hqs-daf-services-industry-day-strengthens-partnerships-industry-engagement/",
-      "pubDate": "2026-10-16T20:24:00.000Z",
-      "image": null,
-      "author": "Pentagon News",
-      "excerpt": "Defense-industry partners participated in the DAF’s quarterly Industry Day to discuss modernizing service acquisitions and expanding opportunities for small businesses. The initiative aims to strengthen the defense industrial base, improve acquisition efficiencies and enhance support for Airmen and Guardians.",
-      "source": "Space Force"
     }
   ],
   "industryNews": [
+    {
+      "title": "Lockheed Martin Marks Significant Progress with Nation’s Global Positioning System, Preps for Critical Testing   ",
+      "link": "https://news.lockheedmartin.com/2026-12-08-Lockheed-Martin-Marks-Significant-Progress-With-Nations-Global-Positioning-System-Preps-For-Critical-Testing",
+      "pubDate": "2026-12-08T17:55:00.000Z",
+      "image": "https://news.lockheedmartin.com/file.php/184314/Satellite120826-medium.jpg?thumbnail=144",
+      "author": "",
+      "excerpt": "Next-generation GPS satellites progress through production following completion of GPS III series",
+      "source": "Lockheed Martin"
+    },
+    {
+      "title": "Peru Advances F-16 Block 70 Program with 24-Aircraft Fleet",
+      "link": "https://news.lockheedmartin.com/2026-12-08-Peru-Advances-F-16-Block-70-Program-with-24-Aircraft-Fleet",
+      "pubDate": "2026-12-08T15:47:00.000Z",
+      "image": "https://news.lockheedmartin.com/file.php/184281/PERU-F-16-Block-70-1920.jpg?thumbnail=144",
+      "author": "",
+      "excerpt": "",
+      "source": "Lockheed Martin"
+    },
     {
       "title": "Lockheed Martin Receives Follow-on Contract for U.S. Navy eCASS Test Equipment",
       "link": "https://news.lockheedmartin.com/2026-12-03-Lockheed-Martin-Receives-Follow-on-Contract-for-U-S-Navy-eCASS-Test-Equipment",
@@ -813,24 +840,6 @@
       "source": "Boeing"
     },
     {
-      "title": "Department of Homeland Security Secures MH-60R/CG Helicopters for Integrated Maritime Security",
-      "link": "https://news.lockheedmartin.com/2026-11-30-Department-of-Homeland-Security-Secures-MH-60R-CG-Helicopters-for-Integrated-Maritime-Security",
-      "pubDate": "2026-11-30T23:20:00.000Z",
-      "image": "https://news.lockheedmartin.com/file.php/184264/MH-60R-CG_Cvr.jpg?thumbnail=144",
-      "author": "",
-      "excerpt": "Greater reach, safer operations and more time on scene for Coast Guard crews",
-      "source": "Lockheed Martin"
-    },
-    {
-      "title": "Lockheed Martin-developed JOINS to Test Robotic In-Space Welding",
-      "link": "https://news.lockheedmartin.com/2026-11-29-Lockheed-Martin-developed-JOINS-to-Test-Robotic-In-Space-Welding",
-      "pubDate": "2026-11-29T20:34:00.000Z",
-      "image": "https://mmx.prnewswire.com/media/MS2044144/CRS-25-launch-photo_11-29-26_02.jpg?id=OA3104263&p=thumbnail",
-      "author": "",
-      "excerpt": "",
-      "source": "Lockheed Martin"
-    },
-    {
       "title": "Malaysia Aviation Group Commits to Order up to 16 Boeing 787 Dreamliner Jets",
       "link": "https://boeing.mediaroom.com/2026-11-25-Malaysia-Aviation-Group-Commits-to-Order-up-to-16-Boeing-787-Dreamliner-Jets",
       "pubDate": "2026-11-25T05:48:00.000Z",
@@ -851,192 +860,165 @@
   ],
   "nytNews": [
     {
-      "title": "San Antonio ICE Shooting Tests Texas Democrats on Immigration",
-      "link": "https://www.nytimes.com/2026/12/08/us/san-antonio-ice-shooting-texas-democrats.html",
-      "pubDate": "2026-12-08T14:13:25.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07nat-TX-ICE-1-tfzj/07nat-TX-ICE-1-tfzj-mediumSquareAt3X.jpg",
-      "author": "J. David Goodman and Edgar Sandoval",
-      "excerpt": "The shooting in San Antonio last week prompted outcry from Democrats and renewed attention to the limits of their ability to make immediate change.",
+      "title": "After Subway Attack, Fear of Violence Renews Among Asian Americans",
+      "link": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-fear-asian-americans.html",
+      "pubDate": "2026-12-09T00:25:40.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08met-asian-fear-pzmv/08met-asian-fear-pzmv-mediumSquareAt3X.jpg",
+      "author": "Emma G. Fitzsimmons",
+      "excerpt": "The killing of Liang Jiecai has reignited safety concerns among Asians after a rise in hate crimes in New York City during and after the Covid pandemic.",
       "source": "NYT"
     },
     {
-      "title": "Why Eisenkot’s Future as an Israeli Leader Could Depend on Military Conscription Issue",
-      "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-israel-ultra-orthodox-utj-military-draft.html",
-      "pubDate": "2026-12-08T14:12:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-israel-haredim-1-lhvt/08int-israel-haredim-1-lhvt-mediumSquareAt3X.jpg",
-      "author": "Isabel Kershner",
-      "excerpt": "As Gadi Eisenkot works to become Israel’s next leader, he has sought the support of an ultra-Orthodox party demanding that religious students be exempted from mandatory service.",
+      "title": "Tina Brown’s Son, and Her Secret Society of Helping Autistic Adults",
+      "link": "https://www.nytimes.com/2026/12/08/style/tina-brown-son-autism.html",
+      "pubDate": "2026-12-09T00:16:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08TINA-BROWN-01-zpjm/08TINA-BROWN-01-zpjm-mediumSquareAt3X.jpg",
+      "author": "Amanda Hess",
+      "excerpt": "For decades, the famously connected editor has also privately networked to find community in New York for neurodivergent adults like her son.",
       "source": "NYT"
     },
     {
-      "title": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
-      "link": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
-      "pubDate": "2026-12-08T14:09:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-ISRAEL-POLITICS-ltgm/08int-ISRAEL-POLITICS-ltgm-mediumSquareAt3X.jpg",
-      "author": "David M. Halbfinger and Isabel Kershner",
-      "excerpt": "Gadi Eisenkot has prioritized replacing Prime Minister Benjamin Netanyahu over getting ultra-Orthodox men to submit to the military draft. A vote to form a new government could come Thursday.",
+      "title": "Break Glass Now. The A.I. Emergency Is Here.",
+      "link": "https://www.nytimes.com/2026/12/08/opinion/china-us-artificial-intelligence-cyberwarfare-encryption.html",
+      "pubDate": "2026-12-09T00:12:56.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08friedman-jkvq/08friedman-jkvq-mediumSquareAt3X.jpg",
+      "author": "Thomas L. Friedman",
+      "excerpt": "Our critical infrastructure faces a double threat from A.I.: rogue agents causing harm and forcing the digital locks that protect it.",
       "source": "NYT"
     },
     {
-      "title": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
-      "link": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
-      "pubDate": "2026-12-08T14:00:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-platform-VERSION-01-gcbv/08int-germany-afd-platform-VERSION-01-gcbv-mediumSquareAt3X.jpg",
+      "title": "AOC Made Her High-Stakes Senate Decision After Sharing Her Musings on Social Media",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/alexandria-ocasio-cortez-senate-decision.html",
+      "pubDate": "2026-12-09T00:06:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-aoc-ambivalence-whkg/08pol-aoc-ambivalence-whkg-mediumSquareAt3X.jpg",
+      "author": "Emily Davies",
+      "excerpt": "The representative’s public musings on how and whether she could balance work, family and financial considerations have become a trademark feature of her political success.",
+      "source": "NYT"
+    },
+    {
+      "title": "How AOC Decided to Run for Senate Instead of for President",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
+      "pubDate": "2026-12-08T23:37:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-AOC-decision-01-hklb/08pol-AOC-decision-01-hklb-mediumSquareAt3X.jpg",
+      "author": "Shane Goldmacher and Kellen Browning",
+      "excerpt": "The New York congresswoman declared her intent to run for the Senate less than two days after Senator Chuck Schumer announced his retirement, as potential rivals melted away.",
+      "source": "NYT"
+    },
+    {
+      "title": "Samuel Braslow, Who Investigated the World and Then His Own Cancer, Dies at 33",
+      "link": "https://www.nytimes.com/2026/12/08/us/samuel-braslow-dead.html",
+      "pubDate": "2026-12-08T23:11:10.000Z",
+      "image": null,
+      "author": "Sadiba Hasan",
+      "excerpt": "An award-winning reporter and photojournalist, he pursued answers about his cancer while planning a wedding with the woman he loved.",
+      "source": "NYT"
+    },
+    {
+      "title": "Incoming Democrats Flex Their Muscle in Congress, Demanding Changes",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/congress-democrats-freshmen.html",
+      "pubDate": "2026-12-08T22:44:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-freshmen-bqzm/08dc-freshmen-bqzm-mediumSquareAt3X.jpg",
+      "author": "Michael Gold and Robert Draper",
+      "excerpt": "Even before they have been sworn in, newly elected House and Senate Democrats are working to put their stamp on an institution that has long been dominated by seniority.",
+      "source": "NYT"
+    },
+    {
+      "title": "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
+      "link": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
+      "pubDate": "2026-12-08T22:25:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/08obit-miller-frank-thkf-print1/08obit-miller-frank-thkf-mediumSquareAt3X.jpg",
+      "author": "George Gene Gustines",
+      "excerpt": "His influence spanned comics, films and streaming series. He was 69.",
+      "source": "NYT"
+    },
+    {
+      "title": "JD Vance and Other 2028 Republican Hopefuls Splinter Over Nvidia Scandal",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/republican-senators-2028-nvidia.html",
+      "pubDate": "2026-12-08T21:51:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-gop-nvidia-bhjv/08dc-gop-nvidia-bhjv-mediumSquareAt3X.jpg",
+      "author": "Catie Edmondson",
+      "excerpt": "The divergent reactions preview a broader battle over what principles the party will embrace after the exit of President Trump, who has upended many of its policy orthodoxies.",
+      "source": "NYT"
+    },
+    {
+      "title": "Steven Cheung, Trump’s Communications Director, Will Leave the White House",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
+      "pubDate": "2026-12-08T21:44:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08dc-cheung-twvg/08dc-cheung-twvg-mediumSquareAt3X.jpg",
+      "author": "Maggie Haberman",
+      "excerpt": "Mr. Cheung’s departure will leave the press office with even fewer people who have long tenures with President Trump.",
+      "source": "NYT"
+    },
+    {
+      "title": "In 1986, Frank Miller, Alan Moore and Art Spiegelman Changed Comics Forever",
+      "link": "https://www.nytimes.com/2026/12/08/books/comics-1986-frank-miller-alan-moore-art-spiegelman.html",
+      "pubDate": "2026-12-08T21:39:39.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/books/08comics-1986-promo/08comics-1986-promo-mediumSquareAt3X.jpg",
+      "author": "Brian Raftery",
+      "excerpt": "Works by Frank Miller, Alan Moore, Art Spiegelman and more made the year a breakthrough for American comic books, both artistically and commercially.",
+      "source": "NYT"
+    },
+    {
+      "title": "NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef",
+      "link": "https://www.nytimes.com/2026/12/08/nyregion/subway-attack-nypd-deploy-patrol.html",
+      "pubDate": "2026-12-08T21:29:54.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08met-nypd-subway-bphv/08met-nypd-subway-bphv-mediumSquareAt3X.jpg",
+      "author": "Ashley Southall",
+      "excerpt": "The Police Department announced that it had assigned an additional 100 officers to the transit system. Gov. Kathy Hochul also promised to send more National Guard troops to the subway.",
+      "source": "NYT"
+    },
+    {
+      "title": "We Solved a $300 Million Mystery",
+      "link": "https://www.nytimes.com/video/us/100000011324366/we-solved-a-300-million-mystery.html",
+      "pubDate": "2026-12-08T21:08:22.000Z",
+      "image": null,
+      "author": "David A. Fahrenthold, Laura Bult, Nikolay Nikolov, Rafaela Balster, Stephanie Swart and Jeff Ricker",
+      "excerpt": "The New York Times investigative reporter David A. Fahrenthold explains how he and his colleagues figured out that a $300 million donation to a National Park Service account used to fund President Trump’s favored Washington projects was actually a settlement payment from TikTok.",
+      "source": "NYT"
+    },
+    {
+      "title": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+      "pubDate": "2026-12-08T20:01:34.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/12/multimedia/07dc-megaspeed/07dc-megaspeed-mediumSquareAt3X.jpg",
+      "author": "Jonathan Swan, Julian E. Barnes and Maggie Haberman",
+      "excerpt": "U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.",
+      "source": "NYT"
+    },
+    {
+      "title": "Supreme Court Tangles Over Challenge to Arizona Voter Registration Laws",
+      "link": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
+      "pubDate": "2026-12-08T19:52:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/OakArticle-6b16c222-hcpj/OakArticle-6b16c222-hcpj-mediumSquareAt3X.jpg",
+      "author": "Abbie VanSickle",
+      "excerpt": "The justices considered whether federal law prohibits state voter ID rules and efforts to purge its voter rolls in the weeks before an election.",
+      "source": "NYT"
+    },
+    {
+      "title": "Two Deadly Train Attacks, Two Different Responses From Beijing",
+      "link": "https://www.nytimes.com/2026/12/08/world/asia/china-subway-train-attacks.html",
+      "pubDate": "2026-12-08T19:36:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-china-attack-react-01-vhpt/08int-china-attack-react-01-vhpt-mediumSquareAt3X-v2.jpg",
+      "author": "David Pierson and Berry Wang",
+      "excerpt": "Fatal train assaults involving Chinese citizens in New York and Tokyo have cast Beijing in opposite roles.",
+      "source": "NYT"
+    },
+    {
+      "title": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+      "link": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+      "pubDate": "2026-12-08T17:18:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
       "author": "Jim Tankersley and Christopher F. Schuetze",
-      "excerpt": "The state could become a magnet for large German-born, socially conservative families and a hostile environment for many immigrants.",
+      "excerpt": "The Alternative for Germany, or AfD, won the premiership of the small state of Saxony-Anhalt, breaking eight decades of centrist party dominance of state and federal politics.",
       "source": "NYT"
     },
     {
-      "title": "In Germany, Ulrich Siegmund Is Bringing the AfD to the Cusp of Power",
-      "link": "https://www.nytimes.com/2026/09/06/world/europe/afd-germany-election-ulrich-siegmund.html",
-      "pubDate": "2026-12-08T13:50:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/09/06/multimedia/06int-germany-siegmund-1-vcpk/06int-germany-siegmund-1-vcpk-mediumSquareAt3X-v3.jpg",
-      "author": "Christopher F. Schuetze",
-      "excerpt": "Ulrich Siegmund, 35, once sold air fresheners. Now his far-right party is the favorite to win a state election in eastern Germany on Sunday.",
-      "source": "NYT"
-    },
-    {
-      "title": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
-      "pubDate": "2026-12-08T13:42:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08pol-left-2028-01-zkvh/08pol-left-2028-01-zkvh-mediumSquareAt3X.jpg",
-      "author": "Kellen Browning",
-      "excerpt": "The New York representative announced plans to run for Senator Chuck Schumer’s seat in 2028. That leaves a void in the left wing of the presidential field.",
-      "source": "NYT"
-    },
-    {
-      "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
-      "link": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
-      "pubDate": "2026-12-08T13:06:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/07/us/DC-NSA/DC-NSA-mediumSquareAt3X.jpg",
-      "author": "Dustin Volz and Charlie Savage",
-      "excerpt": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.",
-      "source": "NYT"
-    },
-    {
-      "title": "Cough Into This iPad and A.I. Will Tell You if You Have TB",
-      "link": "https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html",
-      "pubDate": "2026-12-08T12:38:46.000Z",
-      "image": null,
-      "author": "Stephanie Nolen and Taiwo Aina",
-      "excerpt": "On a crowded Nigerian street corner, a pop-up lab tests passers-by for tuberculosis, an experiment that could make it cheaper and easier to help people who have the disease.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Best Performances",
-      "link": "https://www.nytimes.com/2026/12/08/briefing/the-best-performances.html",
-      "pubDate": "2026-12-08T11:57:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08themorning-morris-performance/08themorning-morris-performance-mediumSquareAt3X.png",
-      "author": "Sam Sifton",
-      "excerpt": "Who made our critic’s list?",
-      "source": "NYT"
-    },
-    {
-      "title": "Blame Howard Lutnick",
-      "link": "https://www.nytimes.com/2026/12/08/opinion/howard-lutnick-ai-race.html",
-      "pubDate": "2026-12-08T11:34:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08raimondo-zfbk/08raimondo-zfbk-mediumSquareAt3X.jpg",
-      "author": "Gina Raimondo",
-      "excerpt": "Export controls don’t work unless you enforce them.",
-      "source": "NYT"
-    },
-    {
-      "title": "How The New York Times Covers Supreme Court Arguments",
-      "link": "https://www.nytimes.com/2026/12/02/insider/how-reporters-cover-supreme-court-arguments.html",
-      "pubDate": "2026-12-08T10:47:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00backstory-scotus-vqlb/00backstory-scotues-vqlb-mediumSquareAt3X.jpg",
-      "author": "Patrick Healy, Ann E. Marimow and Abbie VanSickle",
-      "excerpt": "A limited number of journalists are allowed in the courtroom, where cameras and cellphones are banned. Here’s how they capture the arguments, the justices and the key moments for readers.",
-      "source": "NYT"
-    },
-    {
-      "title": "Amanda Seyfried Is Still Processing ‘You Can See Everything’",
-      "link": "https://www.nytimes.com/2026/12/07/magazine/amanda-seyfried-elizabeth-holmes-interview.html",
-      "pubDate": "2026-12-08T10:34:04.000Z",
-      "image": null,
-      "author": "",
-      "excerpt": "The actor spoke with us about the scene that she kept watching, her approach to playing Elizabeth Holmes and the first time she met Nathan Fielder.",
-      "source": "NYT"
-    },
-    {
-      "title": "Advice for Israel’s Next Prime Minister",
-      "link": "https://www.nytimes.com/2026/12/08/opinion/israel-next-prime-minister-eisenkot.html",
-      "pubDate": "2026-12-08T10:03:45.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08stephens-wjhl/08stephens-wjhl-mediumSquareAt3X-v2.jpg",
-      "author": "Bret Stephens",
-      "excerpt": "Gadi Eisenkot needs to create a culture of shared national purpose.",
-      "source": "NYT"
-    },
-    {
-      "title": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue",
-      "link": "https://www.nytimes.com/2026/12/08/science/openai-artificial-intelligence-rogue-misalignment.html",
-      "pubDate": "2026-12-08T10:01:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08SCI-AI-MONITORING-pzhl/08SCI-AI-MONITORING-pzhl-mediumSquareAt3X.jpg",
-      "author": "Cade Metz",
-      "excerpt": "The company is trying to better understand what happens inside an A.I. model and create new ways of policing systems during training.",
-      "source": "NYT"
-    },
-    {
-      "title": "Democrats Promised to Expand Medicaid. Trump’s Cuts Complicate That.",
-      "link": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
-      "pubDate": "2026-12-08T10:01:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00nat-ga-medicaid-bcfw/00nat-ga-medicaid-bcfw-mediumSquareAt3X.jpg",
-      "author": "Rick Rojas and David W. Chen",
-      "excerpt": "Promises by incoming Democratic leaders in Georgia and other states to expand Medicaid could be hampered by reduced federal funding and new work requirements.",
-      "source": "NYT"
-    },
-    {
-      "title": "Kimmel Teases Trump for Leaning Hard on the John Wayne Name",
-      "link": "https://www.nytimes.com/2026/12/08/arts/television/latenight-jimmy-kimmel-trump-john-wayne.html",
-      "pubDate": "2026-12-08T08:14:13.000Z",
-      "image": null,
-      "author": "Trish Bendix",
-      "excerpt": "“I guess the bright side is he finally named something after someone other than him,” Kimmel quipped about the president renaming landmarks for the actor.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Women Who Built Japan’s Economy Now Struggle to Get By",
-      "link": "https://www.nytimes.com/2026/12/08/business/japan-women-pension-poverty.html",
-      "pubDate": "2026-12-08T05:00:16.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/Biz-Japan-Pension-Poverty-01-ckmf/Biz-Japan-Pension-Poverty-01-ckmf-mediumSquareAt3X.jpg",
-      "author": "River Akira Davis and Hisako Ueno",
-      "excerpt": "Decades of low pay have left a generation of Japanese women with meager pensions. Rising prices are making their retirement even more precarious.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Hospital Discharged a Woman in Labor. She Gave Birth in an Uber.",
-      "link": "https://www.nytimes.com/2026/12/07/nyregion/hospital-turmoil-doctor-fired-citations.html",
-      "pubDate": "2026-12-08T03:53:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00met-obstetrician-hvlj/00met-obstetrician-hvlj-mediumSquareAt3X.jpg",
-      "author": "Dana Rubinstein, Joseph Goldstein and Luis Ferré-Sadurní",
-      "excerpt": "St. John’s Episcopal Hospital in Queens was facing allegations of mismanagement and dysfunction before an obstetrician was fired for a series of errors.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Says He’s Paying for His D.C. Projects. He’s Actually Using Public Money.",
-      "link": "https://www.nytimes.com/2026/12/07/us/politics/trump-dc-projects-public-money.html",
-      "pubDate": "2026-12-08T03:45:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07dc-trump-qkjc/07dc-trump-qkjc-mediumSquareAt3X.jpg",
-      "author": "Luke Broadwater and Tyler Pager",
-      "excerpt": "President Trump has quietly tapped into public money from increasingly hard-to-track revenue streams as he remakes much of Washington.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-      "link": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-      "pubDate": "2026-12-08T02:57:18.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07int-canada-us-military-jqzc/07int-canada-us-military-jqzc-mediumSquareAt3X.jpg",
-      "author": "Matina Stevis-Gridneff and Jane Bradley",
-      "excerpt": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
-      "source": "NYT"
-    },
-    {
-      "title": "Nvidia’s Top Lawyer Says He Wonders if Affair Colored Jensen Huang’s Decisions",
-      "link": "https://www.nytimes.com/2026/12/07/technology/tim-teter-nvidia-lawyer-testimony.html",
-      "pubDate": "2026-12-08T01:53:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck/live-blog-20261207-nvidia-teter-jensen-huang-header-02-hzck-mediumSquareAt3X.jpg",
-      "author": "David McCabe, Tripp Mickle, Emmy Martin and Kalley Huang",
-      "excerpt": "Tim Teter, Nvidia’s general counsel, told lawmakers he was no longer sure of Mr. Huang’s motivations after the C.E.O. admitted to an affair with a woman linked to Chinese intelligence.",
+      "title": "Trump’s Latest Kennedy Center Vision? So Many Columns.",
+      "link": "https://www.nytimes.com/2026/12/08/arts/design/trump-kennedy-center-renovation-truth-social.html",
+      "pubDate": "2026-12-08T13:52:31.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07cul-kimmelman-kennedy-04-lqfp/07cul-kimmelman-kennedy-04-lqfp-mediumSquareAt3X.jpg",
+      "author": "Michael Kimmelman",
+      "excerpt": "The president’s Truth Social post imagines the building wrapped in tiered colonnades of Corinthian columns, making a mockery of classical architecture.",
       "source": "NYT"
     },
     {
@@ -1046,6 +1028,15 @@
       "image": "https://static01.nyt.com/images/2026/12/07/multimedia/2026-10-19-college-workers-index/2026-10-19-college-workers-index-mediumSquareAt3X-v3.png",
       "author": "Robert Gebeloff, Emily Badger and C.J. Robinson",
       "excerpt": "An analysis of census data shows how the promise of a good life has waned for more college graduates, turning them into a new political force.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘The Tuners’: The Hidden Contest at the International Chopin Piano Competition",
+      "link": "https://www.nytimes.com/2026/11/19/opinion/the-tuners-international-chopin-piano-competition.html",
+      "pubDate": "2026-11-19T14:37:40.000Z",
+      "image": null,
+      "author": "Paweł Chorzępa",
+      "excerpt": "In the shadows of one of the world’s most prestigious piano contests, the piano tuners are battling through their own competition.",
       "source": "NYT"
     }
   ]
