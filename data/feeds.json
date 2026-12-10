@@ -1,6 +1,123 @@
 {
   "spaceNews": [
     {
+      "title": "The Milky Way might not collide with the Andromeda galaxy, after all",
+      "link": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2026-12-10T18:00:00.000Z",
+      "image": null,
+      "author": "Jonathan O’Callaghan",
+      "excerpt": "Our galaxy was expected to collide with Andromeda in 10 billion years' time, but that is now less certain",
+      "source": "New Scientist"
+    },
+    {
+      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+      "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+      "pubDate": "2026-12-10T16:30:00.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-demo-tesserae-tiles-trimmed-1.mp4",
+      "author": "Destiny Doran",
+      "excerpt": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping",
+      "source": "NASA"
+    },
+    {
+      "title": "Guardian Development Day advances Guardian ethos, warfighter development",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672919/guardian-development-day-advances-guardian-ethos-warfighter-development/",
+      "pubDate": "2026-12-10T16:29:59.000Z",
+      "image": "https://media.defense.gov/2026/Dec/08/2004042042/700/700/0/261208-F-AT849-6908.JPG",
+      "author": "Senior Airman Malia Heemsoth",
+      "excerpt": "Through senior leader discussions, panels and a career fair, the event focused on CSO Schiess’ lines of effort, emphasizing institutional development, warfighter readiness and forging the Guardian ethos.",
+      "source": "Space Force"
+    },
+    {
+      "title": "Replica Spacesuit at Embassy of Italy",
+      "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
+      "pubDate": "2026-12-10T16:12:40.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg?w=2048",
+      "author": "HQ Web Team",
+      "excerpt": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s",
+      "source": "NASA"
+    },
+    {
+      "title": "‘Connected by Purpose’ brings Guardian spouses together for inaugural conference ",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672880/connected-by-purpose-brings-guardian-spouses-together-for-inaugural-conference/",
+      "pubDate": "2026-12-10T15:53:00.000Z",
+      "image": "https://media.defense.gov/2026/Dec/10/2004043096/700/700/0/261208-F-AT849-3960.JPG",
+      "author": "Pentagon News",
+      "excerpt": "USSF spouses gathered Dec. 8 during the inaugural Guardian Week for SFA's Spacepower Conference to share their views on the service’s future and ways to strengthen Guardian family readiness during the “Connected by Purpose” forum.",
+      "source": "Space Force"
+    },
+    {
+      "title": "Space Force targets budget and procurement rules in next phase of reforms",
+      "link": "https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/",
+      "pubDate": "2026-12-10T15:36:06.000Z",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/261208-F-AT849-5349-scaled.jpg?fit=1024%2C681&amp;ssl=1",
+      "author": "Sandra Erwin",
+      "excerpt": "Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from Congress. The post Space Force targets budget and procurement rules in next phase of reforms appeared first on SpaceNews.",
+      "source": "SpaceNews"
+    },
+    {
+      "title": "A new test for Space Force acquisition",
+      "link": "https://spacenews.com/a-new-test-for-space-force-acquisition/",
+      "pubDate": "2026-12-10T15:03:03.000Z",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-hernandez-baquero-scaled.jpg?fit=1024%2C768&amp;ssl=1",
+      "author": "SpaceNews Editor",
+      "excerpt": "In this episode, SpaceNews’ Mike Gruss talks with Space Force acquisition chief Erich Hernandez-Baquero at the Spacepower conference. He describes the bottlenecks to moving faster, what needs to be done […] The post A new test for Space Force acquisition appeared first on SpaceNews.",
+      "source": "SpaceNews"
+    },
+    {
+      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
+      "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
+      "pubDate": "2026-12-10T14:40:16.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg?w=1800",
+      "author": "Joe Atkinson",
+      "excerpt": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and",
+      "source": "NASA"
+    },
+    {
+      "title": "Astronomers have found something weird at the edge of our solar system",
+      "link": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2026-12-10T13:00:00.000Z",
+      "image": null,
+      "author": "Leah Crane",
+      "excerpt": "NASA’s IMAP satellite has been mapping the edge of our solar system for only six months, and it’s already found odd, wispy structures there that we’ve never spotted before",
+      "source": "New Scientist"
+    },
+    {
+      "title": "What Dueling NDAA Bills Mean for Space",
+      "link": "https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/",
+      "pubDate": "2026-12-10T13:00:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2025/06/IMG_5121-200x200.jpg",
+      "author": "Victoria Woodburn",
+      "excerpt": "The House and Senate each released text of the FY27 NDAA—providing an outlook on the future of the Space Force's big programs. The post What Dueling NDAA Bills Mean for Space appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "The most amazing space photos of 2026",
+      "link": "https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2026-12-10T12:00:00.000Z",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322655690.jpg",
+      "author": "Sophie Berdugo",
+      "excerpt": "A view of Earth setting behind the moon, a dazzling solar eclipse and a stunning close-up of the sun are some of the year's photographic highlights from astronomy",
+      "source": "New Scientist"
+    },
+    {
+      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
+      "pubDate": "2026-12-10T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
+      "source": "NASA"
+    },
+    {
+      "title": "A Wet Turnaround for the Four Corners",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+      "pubDate": "2026-12-10T05:01:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcornersgws_grc_20260907.jpg",
+      "author": "",
+      "excerpt": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
+      "source": "NASA"
+    },
+    {
       "title": "NASA Picks Rocket Lab, Impulse Space for Space Weather Mission",
       "link": "https://payloadspace.com/nasa-picks-rocket-lab-impulse-space-for-space-weather-mission/",
       "pubDate": "2026-12-10T03:02:41.000Z",
@@ -64,24 +181,6 @@
       "source": "NASA"
     },
     {
-      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
-      "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
-      "pubDate": "2026-12-09T19:26:45.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/jsc2026e427289.jpg?w=1536",
-      "author": "Sumer Loggins",
-      "excerpt": "The future of space exploration is taking shape in Houston. The Texas A&M University Space Institute opened on Nov. 20 at Exploration Park near NASA’s Johnson Space Center, bringing together academia, government, and industry partners to advance human spaceflight. The institute is the first building at Exploration Park",
-      "source": "NASA"
-    },
-    {
-      "title": "A Colorful View from the International Space Station",
-      "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
-      "pubDate": "2026-12-09T18:50:48.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0292191orig.jpg?w=2048",
-      "author": "HQ Web Team",
-      "excerpt": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov. 28, 2026, long exposure photograph from the International Space Station as it orbited above Earth. Earth observations from the space station let us see how our planet changes over time. In combination with NASA-developed technolo",
-      "source": "NASA"
-    },
-    {
       "title": "Department of the Air Force declares Initial Capability for Space PAEs ",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672367/department-of-the-air-force-declares-initial-capability-for-space-paes/",
       "pubDate": "2026-12-09T18:40:00.000Z",
@@ -91,15 +190,6 @@
       "source": "Space Force"
     },
     {
-      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
-      "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
-      "pubDate": "2026-12-09T18:14:54.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nasa-fy25-eir-brochure-cb3-cover-12-9-26.jpg?w=2048",
-      "author": "Jessica Taveau",
-      "excerpt": "NASA’s activities generated more than $73.7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday. The agency’s fourth economic impact report also shows that, with an investment of less than one-half",
-      "source": "NASA"
-    },
-    {
       "title": "Finding the gaps in space situational awareness",
       "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
       "pubDate": "2026-12-09T18:01:26.000Z",
@@ -107,24 +197,6 @@
       "author": "SpaceNews Editor",
       "excerpt": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews.",
       "source": "SpaceNews"
-    },
-    {
-      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
-      "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
-      "pubDate": "2026-12-09T17:33:54.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26821-clipper-ethemis-16x9-1.jpg?w=1600",
-      "author": "Jet Propulsion Laboratory",
-      "excerpt": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec. 3, using our home planet’s gravity for a boost on its way to the Jupiter system. The spacecraft will conduct dozens of flybys of Jupiter’s moon Europa after entering orbit around the giant planet in April 2030, using its suite of […]",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Europa Clipper Spotted by Palomar Observatory Hale Telescope",
-      "link": "https://science.nasa.gov/missions/europa-clipper/nasas-europa-clipper-spotted-by-palomar-observatory-hale-telescope/",
-      "pubDate": "2026-12-09T17:30:08.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26825/PIA26825.png?w=1536&#038;h=1536&#038;fit=clip",
-      "author": "",
-      "excerpt": "Description NASA’s Europa Clipper was spotted after its Dec. 3, 2026, Earth flyby, when the spacecraft used our home planet’s gravity to alter its trajectory and increase velocity on its way to the Jupiter system. This sequence of observations of the spacecraft was taken about 36 hours after its gravity assist by the W",
-      "source": "NASA"
     },
     {
       "title": "Dark matter could be heating up stars at the centre of our galaxy",
@@ -139,7 +211,7 @@
       "title": "Dr. Hernandez-Baquero highlights acquisition speed, budget urgency at Spacepower Conference",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672197/dr-hernandez-baquero-highlights-acquisition-speed-budget-urgency-at-spacepower/",
       "pubDate": "2026-12-09T16:49:00.000Z",
-      "image": "https://media.defense.gov/2026/Dec/09/2004042426/700/700/0/261209-F-CO632-1030.JPG",
+      "image": "https://media.defense.gov/2026/Dec/09/2004042425/700/700/0/261209-F-CO632-1011.JPG",
       "author": "Pentagon News",
       "excerpt": "The speech highlighted the transition of five Portfolio Acquisition Executives toward full operating capability, rapid satellite contract awards and the urgency of passing the Space Force’s $71.07 billion fiscal year 2027 budget request.",
       "source": "Space Force"
@@ -442,15 +514,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots",
-      "link": "https://payloadspace.com/exclusive-esa-taps-orbit-fab-deltavision-to-study-orbital-refueling-depots/",
-      "pubDate": "2026-12-04T08:00:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/image1-e1796329727256-200x200.jpg",
-      "author": "Douglas Gorman",
-      "excerpt": "The first petrol stations started popping up a decade or two after the invention of petrol-powered cars. For satellites, this milestone is taking a lot longer. But fear not—ESA working to fix that. The post Exclusive: ESA Taps Orbit Fab, DeltaVision to Study Orbital Refueling Depots appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "The Sky This Week from December 4 to 11: Catch Mercury and the Moon",
       "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-4-to-11-2026/",
       "pubDate": "2026-12-04T06:00:00.000Z",
@@ -559,15 +622,6 @@
       "source": "Space Force"
     },
     {
-      "title": "The Gaia space telescope has made an extraordinary map of our galaxy",
-      "link": "https://www.newscientist.com/article/2601819-the-gaia-space-telescope-has-made-an-extraordinary-map-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-12-02T09:00:00.000Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322677052.jpg",
-      "author": "Leah Crane",
-      "excerpt": "The European Space Agency’s Gaia space telescope has released the first half of its 11-year trove of data, shining a light on billions of stars, black holes and exoplanets in the Milky Way and beyond",
-      "source": "New Scientist"
-    },
-    {
       "title": "Tyvak International Completes LIDE Mission Following Successful 5G Demonstrations in Orbit",
       "link": "https://spacenews.com/tyvak-international-completes-lide-mission-following-successful-5g-demonstrations-in-orbit/",
       "pubDate": "2026-12-02T04:08:48.000Z",
@@ -667,15 +721,6 @@
       "source": "Astronomy Magazine"
     },
     {
-      "title": "The ‘bare-knuckled’ future of life in space with Tim Marshall",
-      "link": "https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/",
-      "pubDate": "2026-11-26T17:53:00.000Z",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/space-minds-podcast-space-comm-marhsall-2000-1500.jpg?fit=1024%2C768&amp;ssl=1",
-      "author": "SpaceNews Editor",
-      "excerpt": "In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. They discuss how the war in Ukraine represented a wakeup call for how Europe and the United […] The post The ‘bare-knuckled’ future of life in space with Tim Marshall appeared first on SpaceNews.",
-      "source": "SpaceNews"
-    },
-    {
       "title": "The closest exoplanets may host magnetic fields",
       "link": "https://www.astronomy.com/science/the-closest-exoplanets-may-host-magnetic-fields/",
       "pubDate": "2026-11-26T16:00:00.000Z",
@@ -683,24 +728,6 @@
       "author": "Alison Klesman",
       "excerpt": "Signs of the first magnetic fields around rocky worlds could be crucial for habitability. The post The closest exoplanets may host magnetic fields appeared first on Astronomy Magazine.",
       "source": "Astronomy Magazine"
-    },
-    {
-      "title": "An atom-sized black hole could force an entire star to explode",
-      "link": "https://www.newscientist.com/article/2600427-an-atom-sized-black-hole-could-force-an-entire-star-to-explode/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-11-25T10:00:00.000Z",
-      "image": null,
-      "author": "Leah Crane",
-      "excerpt": "The early universe may have produced minuscule black holes, and if they are still around today they could devour stars from the inside or blow them up entirely",
-      "source": "New Scientist"
-    },
-    {
-      "title": "The mystery of sub-Neptunes – the planets we thought shouldn’t exist",
-      "link": "https://www.newscientist.com/article/2598445-the-mystery-of-sub-neptunes-the-planets-we-thought-shouldnt-exist/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-11-24T16:00:00.000Z",
-      "image": null,
-      "author": "Elise Cutts",
-      "excerpt": "Sub-Neptunes are the most abundant exoplanets, but are unlike anything in our solar system. We are finally gaining tantalising clues about what they are and how they came to be",
-      "source": "New Scientist"
     },
     {
       "title": "OTS graduates first all-Guardian squadron",
@@ -755,27 +782,36 @@
       "author": "Pentagon News",
       "excerpt": "Headquartered at MacDill AFB, SPACEFOR-SOC organizes and presents specialized forces – known as SOF Guardians – to Theater Special Operations Commands and Joint Task Forces worldwide.",
       "source": "Space Force"
-    },
-    {
-      "title": "Space Force leaders advance shared commitments for allied space power at Global MILSATCOM ",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4644592/space-force-leaders-advance-shared-commitments-for-allied-space-power-at-global/",
-      "pubDate": "2026-11-09T15:25:00.000Z",
-      "image": "https://media.defense.gov/2026/Nov/09/2004025108/700/700/0/261104-X-F3250-1100.JPG",
-      "author": "Pentagon News",
-      "excerpt": "Conference discussions centered on expanding partnerships, co-investing in resilient satellite communications architectures and establishing pre-crisis agreements to strengthen deterrence and spectrum dominance.",
-      "source": "Space Force"
-    },
-    {
-      "title": "AFAS offers financial assistance for counseling, therapy ",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4643542/afas-offers-financial-assistance-for-counseling-therapy/",
-      "pubDate": "2026-11-06T16:31:00.000Z",
-      "image": "https://media.defense.gov/2026/Nov/06/2004024279/700/700/0/260429-F-NX073-1211.JPG",
-      "author": "Pentagon News",
-      "excerpt": "Eligible Airmen and Guardians can receive up to $600 for counseling or therapy, with the same amount available to each eligible family member, up to $2,400 per family per calendar year.",
-      "source": "Space Force"
     }
   ],
   "industryNews": [
+    {
+      "title": "Lockheed Martin and OpenAI Expand Collaboration to Accelerate Productivity and Support National Security ",
+      "link": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-and-OpenAI-Expand-Collaboration-to-Accelerate-Productivity-and-Support-National-Security",
+      "pubDate": "2026-12-10T14:00:00.000Z",
+      "image": "https://news.lockheedmartin.com/file.php/184332/OpenAI-partnership-900.jpg?thumbnail=144",
+      "author": "",
+      "excerpt": "This collaboration brings advanced AI into everyday work, alongside broader advancement on cybersecurity, software development and mission applications.",
+      "source": "Lockheed Martin"
+    },
+    {
+      "title": "Lockheed Martin Completes First Guided Flight Test for QuadStar® Missile",
+      "link": "https://news.lockheedmartin.com/Lockheed-Martin-Completes-First-Guided-Flight-Test-for-QuadStar-Missile",
+      "pubDate": "2026-12-10T14:00:00.000Z",
+      "image": "https://news.lockheedmartin.com/file.php/184325/QuadStar-900.jpg?thumbnail=144",
+      "author": "",
+      "excerpt": "Missile successfully hits target when launched from a Command Launch Assembly, completing a guided flight test.",
+      "source": "Lockheed Martin"
+    },
+    {
+      "title": "Lockheed Martin Demonstrates AI-Enabled Drone Swarms for Future Battlefields",
+      "link": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Demonstrates-AI-Enabled-Drone-Swarms-for-Future-Battlefields",
+      "pubDate": "2026-12-10T13:46:00.000Z",
+      "image": "https://news.lockheedmartin.com/file.php/184333/lion-autonomy-RSDS-1920.jpg?thumbnail=144",
+      "author": "",
+      "excerpt": "Team Transitioned from Human Controlled to Fully Autonomous Swarm Mission",
+      "source": "Lockheed Martin"
+    },
     {
       "title": "Lockheed Martin Celebrates Record-Breaking 25-Year Mars Odyssey Mission",
       "link": "https://news.lockheedmartin.com/2026-12-09-Lockheed-Martin-Celebrates-Record-Breaking-25-Year-Mars-Odyssey-Mission",
@@ -792,33 +828,6 @@
       "image": "https://news.lockheedmartin.com/file.php/184320/IFPC-2nd-Interceptor-900+%281%29.jpg?thumbnail=144",
       "author": "",
       "excerpt": "Successful program progress and lower-cost approach answers the Army’s need to fill the IFPC 2nd Interceptor capability",
-      "source": "Lockheed Martin"
-    },
-    {
-      "title": "Lockheed Martin Marks Significant Progress with Nation’s Global Positioning System, Preps for Critical Testing   ",
-      "link": "https://news.lockheedmartin.com/2026-12-08-Lockheed-Martin-Marks-Significant-Progress-With-Nations-Global-Positioning-System-Preps-For-Critical-Testing",
-      "pubDate": "2026-12-08T17:55:00.000Z",
-      "image": "https://news.lockheedmartin.com/file.php/184314/Satellite120826-medium.jpg?thumbnail=144",
-      "author": "",
-      "excerpt": "Next-generation GPS satellites progress through production following completion of GPS III series",
-      "source": "Lockheed Martin"
-    },
-    {
-      "title": "Peru Advances F-16 Block 70 Program with 24-Aircraft Fleet",
-      "link": "https://news.lockheedmartin.com/2026-12-08-Peru-Advances-F-16-Block-70-Program-with-24-Aircraft-Fleet",
-      "pubDate": "2026-12-08T15:47:00.000Z",
-      "image": "https://news.lockheedmartin.com/file.php/184281/PERU-F-16-Block-70-1920.jpg?thumbnail=144",
-      "author": "",
-      "excerpt": "",
-      "source": "Lockheed Martin"
-    },
-    {
-      "title": "Lockheed Martin Receives Follow-on Contract for U.S. Navy eCASS Test Equipment",
-      "link": "https://news.lockheedmartin.com/2026-12-03-Lockheed-Martin-Receives-Follow-on-Contract-for-U-S-Navy-eCASS-Test-Equipment",
-      "pubDate": "2026-12-03T20:00:00.000Z",
-      "image": "https://news.lockheedmartin.com/file.php/184278/Test-Berth.jpg?thumbnail=144",
-      "author": "",
-      "excerpt": "",
       "source": "Lockheed Martin"
     },
     {
@@ -869,210 +878,201 @@
   ],
   "nytNews": [
     {
-      "title": "Trump’s Attorney General Pushes New York to Accept Federal Agents to Combat Subway Crime",
-      "link": "https://www.nytimes.com/2026/12/09/us/politics/new-york-subway-attack-blanche-mamdani.html",
-      "pubDate": "2026-12-10T03:35:32.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-blanche-mamdani-jtzv/dc-blanche-mamdani-jtzv-mediumSquareAt3X-v3.jpg",
-      "author": "Glenn Thrush",
-      "excerpt": "“The only path forward” was a surge of federal law enforcement, the U.S. attorney general said in a letter to Mayor Zohran Mamdani, echoing an offer President Trump made to the mayor.",
+      "title": "Luigi Mangione to Face State Murder Trial After Judge Rejects Double Jeopardy Defense",
+      "link": "https://www.nytimes.com/2026/12/10/nyregion/luigi-mangione-state-trial.html",
+      "pubDate": "2026-12-10T19:20:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10met-mangione-bgzq/10met-mangione-bgzq-mediumSquareAt3X.jpg",
+      "author": "Hurubie Meko, Kate Christobek and Anusha Bayya",
+      "excerpt": "A judge ruled that Luigi Mangione’s earlier guilty plea on federal stalking charges did not bar him from being tried for murder in state court.",
       "source": "NYT"
     },
     {
-      "title": "Global Warming Surpassed a Grim Marker in November",
-      "link": "https://www.nytimes.com/2026/12/09/climate/hottest-november-global-warming.html",
-      "pubDate": "2026-12-10T03:00:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-09-cli-monthly-air-anom-index/2026-12-09-cli-monthly-air-anom-index-mediumSquareAt3X-v4.png",
-      "author": "Raymond Zhong",
-      "excerpt": "For the first time, Earth’s temperature for the month exceeded 2 degrees Celsius above the preindustrial average for this time of year.",
-      "source": "NYT"
-    },
-    {
-      "title": "Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack",
-      "link": "https://www.nytimes.com/2026/12/09/nyregion/mamdani-jacky-liang-asian-leaders-subway-attack.html",
-      "pubDate": "2026-12-10T02:54:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09met-outreach-thqc/09met-outreach-thqc-mediumSquareAt3X.jpg",
-      "author": "Jeffery C. Mays and Emma G. Fitzsimmons",
-      "excerpt": "Mayor Zohran Mamdani met with Asian American leaders after a Chinese immigrant was killed in an assault on the subway. He told them that his first response to the attack was inadequate.",
-      "source": "NYT"
-    },
-    {
-      "title": "Cesar Chavez Is Newly Accused of Sexual Misconduct Involving Young Girls",
-      "link": "https://www.nytimes.com/2026/12/09/us/cesar-chavez-sexual-misconduct-children.html",
-      "pubDate": "2026-12-10T02:05:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/10/29/multimedia/00nat-chavez-children-suit-tjgp/00nat-chavez-children-suit-tjgp-mediumSquareAt3X.jpg",
-      "author": "Sarah Hurtes and Manny Fernandez",
-      "excerpt": "Two lawsuits accuse the United Farm Workers leader of sexually abusing two girls under the age of 10 in the 1980s.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Nominee Won’t Say if Women Can Be Fired for Getting Pregnant",
-      "link": "https://www.nytimes.com/2026/12/09/us/politics/trump-women-pregnant.html",
-      "pubDate": "2026-12-10T01:46:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-pregnant-workers-btlv/09dc-pregnant-workers-btlv-mediumSquareAt3X.jpg",
-      "author": "Coral Davenport and Rebecca Davis O’Brien",
-      "excerpt": "Matthew Zandi, who would enforce workplace discrimination laws, declined to say it is illegal to fire workers for becoming pregnant — even though that is explicitly stated in a 1978 law.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools",
-      "link": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
-      "pubDate": "2026-12-10T01:44:51.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-law-schools-hwpg/09dc-law-schools-hwpg-mediumSquareAt3X.jpg",
-      "author": "Michael C. Bender",
-      "excerpt": "The move is a blow to the nation’s largest legal organization and another example of the Trump administration’s efforts to reshape higher education.",
-      "source": "NYT"
-    },
-    {
-      "title": "Fed Raises Rates as Officials Signal More Increases Ahead",
-      "link": "https://www.nytimes.com/2026/12/09/business/economy/heres-the-latest.html",
-      "pubDate": "2026-12-10T00:44:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/2026-12-08-fed-rate-change-index/2026-12-08-fed-rate-change-index-mediumSquareAt3X-v4.png",
-      "author": "Colby Smith",
-      "excerpt": "The Federal Reserve on Wednesday made clear that it had more work to do to tame elevated inflation, despite President Trump’s calls for rate cuts.",
-      "source": "NYT"
-    },
-    {
-      "title": "House Passes Bill to Avert Government Shutdown, but a Deal Is Elusive",
-      "link": "https://www.nytimes.com/2026/12/09/us/politics/house-spending-bill.html",
-      "pubDate": "2026-12-10T00:23:22.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-cong-2-mzhw/09dc-cong-2-mzhw-mediumSquareAt3X-v2.jpg",
-      "author": "Catie Edmondson",
-      "excerpt": "The House approved a measure to fund the government through March, but the Senate was still hoping to move a different one including a big year-end policy package.",
-      "source": "NYT"
-    },
-    {
-      "title": "Promise Keepers, an Evangelical Men’s Group, Fires Its Leader for Adultery",
-      "link": "https://www.nytimes.com/2026/12/09/us/promise-keepers-leader-fired-adultery.html",
-      "pubDate": "2026-12-10T00:18:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09nat-promise-keepers-kmgt/09nat-promise-keepers-kmgt-mediumSquareAt3X.jpg",
-      "author": "Ruth Graham",
-      "excerpt": "Shane Winnings wrote on social media that he was “saddened and ashamed” to confess he had been unfaithful to his wife and had used pornography.",
-      "source": "NYT"
-    },
-    {
-      "title": "Nvidia Outlines New Risks to Its Business in Filing",
-      "link": "https://www.nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
-      "pubDate": "2026-12-09T23:46:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09biz-nvidia-10q-qczm/09biz-nvidia-10q-qczm-mediumSquareAt3X.jpg",
-      "author": "Kalley Huang and Tripp Mickle",
-      "excerpt": "The A.I. chip maker, which has been under scrutiny over U.S. national security and chip smuggling to China, said “additional matters may come to light” as it reviews its business.",
-      "source": "NYT"
-    },
-    {
-      "title": "FBI Director Kash Patel Stops in Russia for a Mystery Visit",
-      "link": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
-      "pubDate": "2026-12-09T23:21:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-fbi-qmwg/dc-fbi-qmwg-mediumSquareAt3X.jpg",
-      "author": "Glenn Thrush, Julian E. Barnes, Alan Feuer and Adam Goldman",
-      "excerpt": "The trip’s purpose remains unclear, but it was the first such trip by the director of the F.B.I. since Robert S. Mueller III visited in 2013.",
-      "source": "NYT"
-    },
-    {
-      "title": "Columns Begin to Go Up at President Trump’s White House Ballroom",
-      "link": "https://www.nytimes.com/2026/12/09/us/politics/columns-trump-white-house-ballroom.html",
-      "pubDate": "2026-12-09T23:20:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/BALLROOM-01-lbpq/BALLROOM-01-lbpq-mediumSquareAt3X.jpg",
-      "author": "Adam Sella",
-      "excerpt": "The site has largely been a pit of mud and rebar. But in recent months, a soaring concrete skeleton has emerged, with columns as one of the latest additions.",
-      "source": "NYT"
-    },
-    {
-      "title": "Waymos Clog a Miami Street, Blocking Driveways and Annoying Neighbors",
-      "link": "https://www.nytimes.com/2026/12/09/us/waymo-cars-miami-invasion.html",
-      "pubDate": "2026-12-09T23:12:10.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09xp-waymo-ckqv/09xp-waymo-ckqv-mediumSquareAt3X.jpg",
-      "author": "Johnny Diaz and David Ovalle",
-      "excerpt": "Residents awoke early Monday to find about two dozen driverless taxis lined up in front of their homes as confused riders milled about. The company apologized for the “late-night disruption.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Orders Review of Pardon Industry He Helped Create",
-      "link": "https://www.nytimes.com/2026/12/09/us/politics/trump-pardons-clemency.html",
-      "pubDate": "2026-12-09T23:08:16.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-pardons-bvpq/dc-pardons-bvpq-mediumSquareAt3X.jpg",
-      "author": "Kenneth P. Vogel and Tyler Pager",
-      "excerpt": "The president tasked his White House lawyers with determining whether clemency seekers paid for assistance.",
-      "source": "NYT"
-    },
-    {
-      "title": "Before Iran War, Top Commander Pushed for More Planning in Secret Message",
-      "link": "https://www.nytimes.com/2026/12/09/us/politics/iran-war-memo.html",
-      "pubDate": "2026-12-09T23:04:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-iran-planning-top-mtjb/09dc-iran-planning-top-mtjb-mediumSquareAt3X.jpg",
-      "author": "Adam Entous, Jonathan Swan, Eric Schmitt, Maggie Haberman and Helene Cooper",
-      "excerpt": "The leader of U.S. forces in the Middle East laid out the risks of attacking Iran without clearer goals for what would come afterward. “Otherwise, we risk being left in a position that could be ugly,” he wrote.",
-      "source": "NYT"
-    },
-    {
-      "title": "A Gray Christmas in Japan? Inflation Is Hitting Holiday Joy.",
-      "link": "https://www.nytimes.com/2026/12/09/world/asia/japan-inflation-christmas-holidays.html",
-      "pubDate": "2026-12-09T22:00:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-japan-christmas-ltfm/10int-japan-christmas-ltfm-mediumSquareAt3X.jpg",
-      "author": "Javier C. Hernández and Hisako Ueno",
-      "excerpt": "It’s beginning to look like a low-budget Christmas, as inflation hits cakes, travel and even Santa’s red suit.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Six Recent Memes That Help Explain Trump’s Psyche",
-      "link": "https://www.nytimes.com/2026/12/09/opinion/trump-ai-memes-social-media.html",
-      "pubDate": "2026-12-09T21:01:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/opinion/09Garelick-illo/09Garelick-illo-mediumSquareAt3X-v2.jpg",
-      "author": "Rhonda Garelick",
-      "excerpt": "Trump and his aides post a steady stream of images that depict Trump as superheroes, royalty, movie characters, even Jesus Christ. It’s worth looking closely.",
-      "source": "NYT"
-    },
-    {
-      "title": "November Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
-      "link": "https://www.nytimes.com/2026/12/09/business/economy/home-sales-interest-rates.html",
-      "pubDate": "2026-12-09T20:37:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09dc-fed-housing-twpj/09dc-fed-housing-twpj-mediumSquareAt3X.jpg",
-      "author": "Gregory Schmidt",
-      "excerpt": "Buyers sat on the sidelines as elevated inflation and high mortgage rates ate away at their purchasing power.",
-      "source": "NYT"
-    },
-    {
-      "title": "A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide",
-      "link": "https://www.nytimes.com/2026/12/09/us/jacky-liang-subway-death-asian-american-reaction.html",
-      "pubDate": "2026-12-09T20:16:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00nat-asianreaction-pchb/00nat-asianreaction-pchb-mediumSquareAt3X.jpg",
-      "author": "Amy Qin",
-      "excerpt": "The death of Liang Jiecai has raised questions about what justice looks like.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Anthropic’s AI Discovery Ignited a Race to Protect the Internet",
-      "link": "https://www.nytimes.com/2026/12/09/us/anthropic-ai-encryption-internet-security.html",
-      "pubDate": "2026-12-09T20:08:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/dc-encryption-wmgp/dc-encryption-wmgp-mediumSquareAt3X.jpg",
-      "author": "Dustin Volz and Kate Conger",
-      "excerpt": "Anthropic hosted a small group of technologists at its headquarters last week to share an alarming discovery that has upended digital security.",
-      "source": "NYT"
-    },
-    {
-      "title": "The 1876 Brooklyn Theater Fire Is One of NYC’s Deadliest. Hardly Anyone Knows of It.",
-      "link": "https://www.nytimes.com/2026/12/09/nyregion/brooklyn-theater-fire-1876.html",
-      "pubDate": "2026-12-09T17:50:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/13/nyregion/13met-brooklyn-theater-tragedy-lwph/02met-brooklyn-theater-tragedy-lwph-mediumSquareAt3X.jpg",
-      "author": "David Waldstein",
-      "excerpt": "A fire at a packed theater killed nearly 300 people, 103 of them never identified. An amateur historian asks, Why does nobody know about this?",
-      "source": "NYT"
-    },
-    {
-      "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
-      "link": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
-      "pubDate": "2026-12-09T16:46:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09int-Iran-Shutdown-vhkc/09int-Iran-Shutdown-vhkc-mediumSquareAt3X.jpg",
-      "author": "Yeganeh Torbati and Sanam Mahoozi",
-      "excerpt": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘SON’: A Mother Searches for Her Son, One Graffiti Tag at a Time",
-      "link": "https://www.nytimes.com/2026/10/21/opinion/graffiti-mother-son-relationship-sweden.html",
-      "pubDate": "2026-10-21T16:43:36.000Z",
+      "title": "Two Emerging Timelines in the Nvidia Scandal",
+      "link": "https://www.nytimes.com/video/us/100000011330408/two-emerging-timelines-in-the-nvidia-scandal.html",
+      "pubDate": "2026-12-10T19:07:35.000Z",
       "image": null,
-      "author": "Leona Cauklija",
-      "excerpt": "On cement walls and through dusty windows, a mother reaches out to her child.",
+      "author": "Maggie Haberman, John Pappas, Nour Idriss, James Surdam, Jeff Ricker, Joy Sung, Shawn Paik and Nikolay Nikolov",
+      "excerpt": "Testimony before Congress by Nvidia’s leaders shows two intersecting timelines: Jensen Huang’s affair with an executive at a company on Nvidia’s no-sell list, and the Trump administration’s dealings with Nvidia. Maggie Haberman, a White House correspondent for The New York Times, walks through the most significant reve",
+      "source": "NYT"
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang to Testify Before House Intelligence Panel in Closed-Door Hearing",
+      "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+      "pubDate": "2026-12-10T19:03:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-lmtf/10biz-huang-hearing-lmtf-mediumSquareAt3X.jpg",
+      "author": "David McCabe and Tripp Mickle",
+      "excerpt": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
+      "source": "NYT"
+    },
+    {
+      "title": "Rosalía Performs ‘Lux’ on ‘Popcast: Encore’ at The New York Times",
+      "link": "https://www.nytimes.com/2026/12/10/arts/music/popcast-rosalia-performance.html",
+      "pubDate": "2026-12-10T18:08:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10cul-rosalia-popcast-performance-01-vzbw/10cul-rosalia-popcast-performance-01-vzbw-mediumSquareAt3X.jpg",
+      "author": "",
+      "excerpt": "Popcast welcomed the Spanish superstar to reimagine her Grammy-nominated album “Lux” — in the heart of our office.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Supreme Court Has a Question About AR-15s. It Was Answered in 1962.",
+      "link": "https://www.nytimes.com/2026/12/10/opinion/supreme-court-ar-15.html",
+      "pubDate": "2026-12-10T17:51:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08koskoff-cqgw/08koskoff-cqgw-mediumSquareAt3X.jpg",
+      "author": "Josh Koskoff",
+      "excerpt": "A Pentagon report illustrates why this weapon is, in a deadly sense, greater than the sum of its parts.",
+      "source": "NYT"
+    },
+    {
+      "title": "Divided Fed Finalizes Looser Capital Rules for Banks",
+      "link": "https://www.nytimes.com/2026/12/10/business/banking-capital-rules-federal-reserve.html",
+      "pubDate": "2026-12-10T17:44:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-banks-deregulation-hgwq/10biz-banks-deregulation-hgwq-mediumSquareAt3X.jpg",
+      "author": "Stacy Cowley",
+      "excerpt": "Banks say the changes will spur more lending by banks, while critics fear reduced buffers will heighten systemic risks.",
+      "source": "NYT"
+    },
+    {
+      "title": "Inflation Eased in November, but Price Increases Remain Widespread",
+      "link": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+      "pubDate": "2026-12-10T17:36:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-inflation-gjzp/10biz-inflation-gjzp-mediumSquareAt3X.jpg",
+      "author": "Lydia DePillis",
+      "excerpt": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
+      "source": "NYT"
+    },
+    {
+      "title": "Sarah Chihaya Has Died at 44. She Wrote ‘Bibliophobia,’ a Memoir of Depression.",
+      "link": "https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html",
+      "pubDate": "2026-12-10T17:31:05.000Z",
+      "image": null,
+      "author": "Penelope Green",
+      "excerpt": "The book was a Pulitzer finalist and changed her life. Then she developed a rare neurological disease.",
+      "source": "NYT"
+    },
+    {
+      "title": "Despite Trump’s Best Efforts, the Fed Pushes Ahead With Higher Rates",
+      "link": "https://www.nytimes.com/2026/12/10/business/fed-higher-rates-warsh-trump.html",
+      "pubDate": "2026-12-10T17:27:47.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-fed-flph/10dc-fed-flph-mediumSquareAt3X.jpg",
+      "author": "Colby Smith",
+      "excerpt": "Officials sent a decisive message on Wednesday that they are serious about taming inflation even as they maintained they could do so without harming the labor market.",
+      "source": "NYT"
+    },
+    {
+      "title": "Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
+      "pubDate": "2026-12-10T17:19:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-france-kolinka-obit-02-zfwh/10int-france-kolinka-obit-02-zfwh-mediumSquareAt3X.jpg",
+      "author": "Ségolène Le Stradic",
+      "excerpt": "For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.",
+      "source": "NYT"
+    },
+    {
+      "title": "Democrats Won Big in Texas. Now Mayors Want Their Power Back.",
+      "link": "https://www.nytimes.com/2026/12/10/us/texas-mayors-power-democratic-control.html",
+      "pubDate": "2026-12-10T17:04:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10nat-tx-cities-cwbz/10nat-tx-cities-cwbz-mediumSquareAt3X.jpg",
+      "author": "J. David Goodman",
+      "excerpt": "As Democrats take the reins of state government, city leaders mostly agree on the need for more local control, but not on how — or whether — they should push for social change.",
+      "source": "NYT"
+    },
+    {
+      "title": "Houston Schools Consider Resignation of Superintendent Mike Miles",
+      "link": "https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html",
+      "pubDate": "2026-12-10T16:55:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10nat-Houston-superintendent-1-vlhf/10nat-Houston-superintendent-1-vlhf-mediumSquareAt3X.jpg",
+      "author": "Dana Goldstein",
+      "excerpt": "Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.",
+      "source": "NYT"
+    },
+    {
+      "title": "Nvidia Saga Is a ‘Game Changer’ for Europe’s Ties to the U.S. and China",
+      "link": "https://www.nytimes.com/2026/12/10/business/nvidia-europe-asml-us.html",
+      "pubDate": "2026-12-10T16:44:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/09Biz-Nvidia-Europe-04-fmtp/09Biz-Nvidia-Europe-04-fmtp-mediumSquareAt3X.jpg",
+      "author": "Patricia Cohen",
+      "excerpt": "Europe has long been in the middle of superpower jockeying for tech supremacy. Now it’s balancing its interests amid suspicions heightened by evidence of a lax U.S.",
+      "source": "NYT"
+    },
+    {
+      "title": "Democrats Propose Bill Putting Congress on Record Against an A.I. Bailout",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/democrats-artificial-intelligence-bailout.html",
+      "pubDate": "2026-12-10T16:09:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cong-ai-jthf/10dc-cong-ai-jthf-mediumSquareAt3X.jpg",
+      "author": "Michael Gold",
+      "excerpt": "Senator Adam B. Schiff and Representative Alexandria Ocasio-Cortez are putting forth a nonbinding resolution that would focus any federal response to an A.I.-related downturn on workers and communities.",
+      "source": "NYT"
+    },
+    {
+      "title": "Can State Democrats Really Make American Life More Affordable?",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/democrats-state-governments-agenda.html",
+      "pubDate": "2026-12-10T15:40:43.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10nat-state-democrats-02-fkwj/10nat-state-democrats-02-fkwj-mediumSquareAt3X.jpg",
+      "author": "David W. Chen, Reid J. Epstein and Jess Bidgood",
+      "excerpt": "Newly Democratic statehouses could be forced to take up issues that a divided federal government has been unable to tackle, like regulating A.I. and subsidizing health care.",
+      "source": "NYT"
+    },
+    {
+      "title": "Can Parkinson’s Be Stopped When It First Starts?",
+      "link": "https://www.nytimes.com/2026/12/10/science/parkinsons-disease-nightmares-clinical-trial.html",
+      "pubDate": "2026-12-10T15:27:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00SCI-EARLY-PARKINSONS-04-qgbz/00SCI-EARLY-PARKINSONS-04-qgbz-mediumSquareAt3X.jpg",
+      "author": "Gina Kolata",
+      "excerpt": "The earliest signs aren’t the ones that define the disease, but odd clues like vivid nightmares. Doctors are now testing whether treating patients at that stage could make a difference.",
+      "source": "NYT"
+    },
+    {
+      "title": "I Wrapped My Mom in a Real-Life Hallmark Christmas",
+      "link": "https://www.nytimes.com/2026/12/10/business/media/hallmark-christmas-experience.html",
+      "pubDate": "2026-12-10T14:34:51.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/BIZ-HALLMARK-19-tvkq/BIZ-HALLMARK-19-tvkq-mediumSquareAt3X.jpg",
+      "author": "Brooks Barnes and David Robert Elliott",
+      "excerpt": "A trip to Kansas City for the company’s holiday bash gave the author’s mother a chance to see a stage show, pick up limited-edition merchandise and even kiss her TV movie crush.",
+      "source": "NYT"
+    },
+    {
+      "title": "We Asked Why Your Family Stopped Speaking. 1,400 of You Wrote In.",
+      "link": "https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html",
+      "pubDate": "2026-12-10T13:35:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/opinion/10opinions-estrangement-image/10opinions-estrangement-image-mediumSquareAt3X-v3.png",
+      "author": "Esther Perel, Nadja Spiegelman, Tressie McMillan Cottom and Vishakha Darbha",
+      "excerpt": "Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.",
+      "source": "NYT"
+    },
+    {
+      "title": "My Life as an NYT Critic: A Tour Through the Culture Archives",
+      "link": "https://www.nytimes.com/2026/12/10/arts/nyt-critic-culture-archives.html",
+      "pubDate": "2026-12-10T12:44:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/books/10critics-175-scott-illo/10critics-175-scott-illo-mediumSquareAt3X.png",
+      "author": "A.O. Scott",
+      "excerpt": "A tour through the culture archives of The New York Times reveals dogged attempts to explain the experience of experiencing art.",
+      "source": "NYT"
+    },
+    {
+      "title": "In Limbo",
+      "link": "https://www.nytimes.com/2026/12/10/briefing/transgender-teens.html",
+      "pubDate": "2026-12-10T11:37:59.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/02/multimedia/10themorning-trans/10themorning-trans-mediumSquareAt3X.jpg",
+      "author": "Sam Sifton",
+      "excerpt": "We look at the status of health care for transgender teens.",
+      "source": "NYT"
+    },
+    {
+      "title": "After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement",
+      "link": "https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html",
+      "pubDate": "2026-12-09T19:45:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/03/obituaries/00sp-Scrolly-Exit-Surgeon-4-promo/00sp-Scrolly-Exit-Surgeon-4-promo-mediumSquareAt3X.png",
+      "author": "Sarah Kramer and Shuran Huang",
+      "excerpt": "Dr. Peter McCann has known that he wanted to be a doctor since childhood. But once he leaves the operating room for the final time, what comes next?",
+      "source": "NYT"
+    },
+    {
+      "title": "Are You Thinking About Retiring? We Want to Hear From You.",
+      "link": "https://www.nytimes.com/2026/12/09/business/retirement-submission.html",
+      "pubDate": "2026-12-09T10:02:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/07-exit-strategy-call-out-topart-01-mqvf/07-exit-strategy-call-out-topart-01-mqvf-mediumSquareAt3X.jpg",
+      "author": "Sarah Kramer",
+      "excerpt": "The New York Times is looking to interview people who are considering retirement about how they are weighing the decision.",
       "source": "NYT"
     }
   ]
