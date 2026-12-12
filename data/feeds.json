@@ -1,6 +1,159 @@
 {
   "spaceNews": [
     {
+      "title": "What comes next for the Space Development Agency",
+      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
+      "pubDate": "2026-12-12T01:10:18.000Z",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&amp;ssl=1",
+      "author": "SpaceNews Editor",
+      "excerpt": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews.",
+      "source": "SpaceNews"
+    },
+    {
+      "title": "Space Force teams put super intelligence to work ",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674312/space-force-teams-put-super-intelligence-to-work/",
+      "pubDate": "2026-12-11T22:53:00.000Z",
+      "image": "https://media.defense.gov/2026/Dec/11/2004044149/700/700/0/261210-F-CO632-2088.JPG",
+      "author": "Jason Kelly",
+      "excerpt": "Winners of the 2026 Super Intelligence Challenge were announced today. The challenge brought together 50 teams from across the U.S. Space Force, competing over five weeks to deliver functional prototypes.",
+      "source": "Space Force"
+    },
+    {
+      "title": "CSO calls for Space Force to arm, grow Guardian force",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674278/cso-calls-for-space-force-to-arm-grow-guardian-force/",
+      "pubDate": "2026-12-11T21:39:00.000Z",
+      "image": "https://media.defense.gov/2026/Dec/11/2004044107/700/700/0/261208-F-CO632-2094.JPG",
+      "author": "Tech. Sgt. William A. O’Brien",
+      "excerpt": "CSO Schiess emphasized that Guardians are the primary weapon system of the Space Force and highlighted initiatives in capability maturation, sustained space maneuver, and moving target indication systems to ensure combat power at scale.",
+      "source": "Space Force"
+    },
+    {
+      "title": "Historical Wind Tunnel Gallery",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "pubDate": "2026-12-11T19:22:28.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440",
+      "author": "Nancy Hall",
+      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gall",
+      "source": "NASA"
+    },
+    {
+      "title": "Basic Object Motion",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "pubDate": "2026-12-11T17:05:34.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701",
+      "author": "Nancy Hall",
+      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general",
+      "source": "NASA"
+    },
+    {
+      "title": "Motion of Free Falling Object",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "pubDate": "2026-12-11T17:04:57.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg?w=600",
+      "author": "Nancy Hall",
+      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its moti",
+      "source": "NASA"
+    },
+    {
+      "title": "Free Fall without Air Resistance",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "pubDate": "2026-12-11T17:04:40.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600",
+      "author": "Nancy Hall",
+      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravi",
+      "source": "NASA"
+    },
+    {
+      "title": "Falling Object with Air Resistance",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "pubDate": "2026-12-11T17:04:24.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-falling-object-with-air-resistance.jpg?w=600",
+      "author": "Nancy Hall",
+      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equatio",
+      "source": "NASA"
+    },
+    {
+      "title": "Aircraft Motion – Newton’s first law",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "pubDate": "2026-12-11T17:03:30.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-motion-newton1st-law.jpg?w=600",
+      "author": "Nancy Hall",
+      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton’s First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless comp",
+      "source": "NASA"
+    },
+    {
+      "title": "Aircraft Translations",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/",
+      "pubDate": "2026-12-11T17:03:11.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2025/07/bga-aircraft-translations.jpg?w=600",
+      "author": "Nancy Hall",
+      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Translations Object We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object can translate, or change location, from one point to another. And an object can rotate, or change its attitude. In ",
+      "source": "NASA"
+    },
+    {
+      "title": "Airplane Parts and Function",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/",
+      "pubDate": "2026-12-11T17:02:03.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/airplane-parts-call-ou-16x9-1.jpg?w=2048",
+      "author": "Nancy Hall",
+      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Airplane Parts and Function This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft",
+      "source": "NASA"
+    },
+    {
+      "title": "Fuselage",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/",
+      "pubDate": "2026-12-11T17:01:46.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/02/airplane-parts-fuselage.jpg?w=2048",
+      "author": "Nancy Hall",
+      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Fuselage Airplane Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which h",
+      "source": "NASA"
+    },
+    {
+      "title": "Winglets",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/winglets/",
+      "pubDate": "2026-12-11T17:01:11.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/05/airplane-parts-winglets.jpg?w=2048",
+      "author": "Nancy Hall",
+      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Winglets Factors of Aerodynamic Drag There are many factors which influence the amount of aerodynamic drag which a body generates. Drag depends on the shape, size, and inclination, of the object, and on flow conditions of the air passing the object. For a three dimensional wing, there is",
+      "source": "NASA"
+    },
+    {
+      "title": "Meink says funding coupled with excellence, vigilance needed to ensure US space superiority  ",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4673833/meink-says-funding-coupled-with-excellence-vigilance-needed-to-ensure-us-space/",
+      "pubDate": "2026-12-11T16:04:00.000Z",
+      "image": "https://media.defense.gov/2026/Dec/11/2004043868/700/700/0/261209-F-AT849-9730.JPG",
+      "author": "Pentagon News",
+      "excerpt": "In a keynote address at the Space Force Association’s Spacepower Conference, SECAF Meink highlighted rapid advancements in adversary space capabilities while detailing U.S. Space Force modernization milestones.",
+      "source": "Space Force"
+    },
+    {
+      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
+      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
+      "pubDate": "2026-12-11T13:27:41.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/261209-F-CO632-1030-200x200.jpeg",
+      "author": "Victoria Woodburn",
+      "excerpt": "Space Force officials gathered in Orlando, FL this week for the annual Spacepower Conference among budget fights on the Hill. The post Space Force Lays Out War Plans as Budget Fight Drags On appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "Amazon Leo Signs Launch Deal with Relativity Space",
+      "link": "https://payloadspace.com/amazon-leo-signs-launch-deal-with-relativity-space/",
+      "pubDate": "2026-12-11T12:58:56.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/HZL67twaoAEQuOX-200x200.jpeg",
+      "author": "Douglas Gorman",
+      "excerpt": "Launch is big business—even, apparently, for companies who’ve yet to reach orbit. The post Amazon Leo Signs Launch Deal with Relativity Space appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "Negligence or cover-up? Solving the mystery of Europe’s missing supernova",
+      "link": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2026-12-11T10:30:00.000Z",
+      "image": null,
+      "author": "Zainab Hussain",
+      "excerpt": "In the year 1054, half the world's astronomers told of a star exploding in the sky. Nearly a millennium later, researchers think they may know why the other half kept quiet",
+      "source": "New Scientist"
+    },
+    {
       "title": "The Sky This Week from December 11 to 18: The Geminid meteor shower peaks",
       "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-11-to-18-2026/",
       "pubDate": "2026-12-11T09:00:00.000Z",
@@ -28,24 +181,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
-      "pubDate": "2026-12-11T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2000x1321NGRST_Fornax.jpg?w=2000&#038;h=1320&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
-      "source": "NASA"
-    },
-    {
-      "title": "Twin Cyclones, Opposite Spin",
-      "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-      "pubDate": "2026-12-11T05:00:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210.jpg?w=2048&#038;h=1600&#038;fit=clip",
-      "author": "",
-      "excerpt": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
-      "source": "NASA"
-    },
-    {
       "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
       "link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
       "pubDate": "2026-12-11T02:11:23.000Z",
@@ -53,15 +188,6 @@
       "author": "Houston Harwood",
       "excerpt": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-      "pubDate": "2026-12-10T22:55:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/citizen-science/highlights/2026/NASA_citizen_scientists_collage.jpg?w=2048&#038;h=1152&#038;fit=clip",
-      "author": "",
-      "excerpt": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors! These volunteers made incredible contributions like: And",
-      "source": "NASA"
     },
     {
       "title": "Tardigrades make the grade on Mars, study says",
@@ -91,15 +217,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-      "pubDate": "2026-12-10T16:30:00.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss-demo-tesserae-tiles-trimmed-1.mp4",
-      "author": "Destiny Doran",
-      "excerpt": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping",
-      "source": "NASA"
-    },
-    {
       "title": "Guardian Development Day advances Guardian ethos, warfighter development",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672919/guardian-development-day-advances-guardian-ethos-warfighter-development/",
       "pubDate": "2026-12-10T16:29:59.000Z",
@@ -107,15 +224,6 @@
       "author": "Senior Airman Malia Heemsoth",
       "excerpt": "Through senior leader discussions, panels and a career fair, the event focused on CSO Schiess’ lines of effort, emphasizing institutional development, warfighter readiness and forging the Guardian ethos.",
       "source": "Space Force"
-    },
-    {
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-      "pubDate": "2026-12-10T16:12:40.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg?w=2048",
-      "author": "HQ Web Team",
-      "excerpt": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agency signed an agreement for the Multi-Purpose Habitation module at the event, formalizing Italy’s",
-      "source": "NASA"
     },
     {
       "title": "‘Connected by Purpose’ brings Guardian spouses together for inaugural conference ",
@@ -145,15 +253,6 @@
       "source": "SpaceNews"
     },
     {
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-      "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-      "pubDate": "2026-12-10T14:40:16.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/november-2026-group-photo.jpg?w=1800",
-      "author": "Joe Atkinson",
-      "excerpt": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029. The progress was highlighted during a technical review and",
-      "source": "NASA"
-    },
-    {
       "title": "Astronomers have found something weird at the edge of our solar system",
       "link": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
       "pubDate": "2026-12-10T13:00:00.000Z",
@@ -181,24 +280,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-      "pubDate": "2026-12-10T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/STScI-01M91239P2E7R443PXVB8R7Y3H.jpg?w=2048&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
-      "source": "NASA"
-    },
-    {
-      "title": "A Wet Turnaround for the Four Corners",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-      "pubDate": "2026-12-10T05:01:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/drought-and-then-deluge-for-the-four-corners/fourcornersgws_grc_20260907.jpg",
-      "author": "",
-      "excerpt": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.",
-      "source": "NASA"
-    },
-    {
       "title": "NASA Picks Rocket Lab, Impulse Space for Space Weather Mission",
       "link": "https://payloadspace.com/nasa-picks-rocket-lab-impulse-space-for-space-weather-mission/",
       "pubDate": "2026-12-10T03:02:41.000Z",
@@ -208,31 +289,13 @@
       "source": "Payload"
     },
     {
-      "title": "Live coverage: SpaceX to launch classified payload for the National Reconnaissance Office",
+      "title": "SpaceX launches classified payload for the National Reconnaissance Office",
       "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
       "pubDate": "2026-12-10T02:03:43.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL_132_Vertical_pad.jpg",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261211_NROL-53_liftoff.jpeg",
       "author": "Will Robinson-Smith",
-      "excerpt": "The NROL-53 mission will see a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a window that opens at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
+      "excerpt": "The NROL-53 mission saw a SpaceX Falcon 9 rocket launch the payload into a rarely used retrograde orbit. Liftoff from pad 4E at Vandenberg Space Force Base occurred at 6 a.m. PST (9 a.m. EST / 1400 UTC).",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life",
-      "link": "https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/",
-      "pubDate": "2026-12-09T23:16:19.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/learn/science-activation-stories/2026/Teslin_Teaching_K_Water_Quality-Tori_Brannan.jpg?w=1024&#038;h=1536&#038;fit=clip",
-      "author": "",
-      "excerpt": "In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contribut",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA Awards Moon Base Transportation Engineering Support Contract",
-      "link": "https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/",
-      "pubDate": "2026-12-09T21:58:09.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
-      "author": "Jessica Taveau",
-      "excerpt": "NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base. The Moon Base Tr",
-      "source": "NASA"
     },
     {
       "title": "Department of the Air Force declares Initial Capability for Space PAEs ",
@@ -478,24 +541,6 @@
       "source": "Astronomy Magazine"
     },
     {
-      "title": "US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test",
-      "link": "https://payloadspace.com/us-admiral-cites-brazenness-of-chinese-space-weapon-test/",
-      "pubDate": "2026-12-07T13:00:08.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/HYtte2qaYAAV90v-200x200.jpeg",
-      "author": "Jacqueline Feldscher",
-      "excerpt": "US military officials have publicly confirmed that China recently tested a new kind of space weapon, designed to intercept a ground-launched missile from orbit. The post US Admiral Cites ‘Brazenness’ Of Chinese Space-Weapon Test appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
-      "title": "Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo",
-      "link": "https://payloadspace.com/zeno-power-secures-multi-year-nuclear-fuel-supply-from-oklo/",
-      "pubDate": "2026-12-07T12:30:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/Zeno_Oklo_Lunar_Horizon_Film_Still_1920x1080-200x200.png",
-      "author": "Douglas Gorman",
-      "excerpt": "Zeno Power just topped up its tank for the next few years. The post Zeno Power Secures Multi-Year Nuclear Fuel Supply From Oklo appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "US Space Force unveils hero workout in Guardian Arena 'Guardian Strike' event",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669686/us-space-force-unveils-hero-workout-in-guardian-arena-guardian-strike-event/",
       "pubDate": "2026-12-07T01:46:00.000Z",
@@ -604,15 +649,6 @@
       "source": "SpaceNews"
     },
     {
-      "title": "Humans ventured further than ever from Earth in 2026",
-      "link": "https://www.newscientist.com/article/2598126-humans-ventured-further-than-ever-from-earth-in-2026/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-12-03T10:00:00.000Z",
-      "image": null,
-      "author": "Leah Crane",
-      "excerpt": "NASA’s Artemis programme spent the year putting its various spacecraft through their paces in preparation to put astronauts on the surface of the moon for the first time in decades",
-      "source": "New Scientist"
-    },
-    {
       "title": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
       "link": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/",
       "pubDate": "2026-12-03T02:00:00.000Z",
@@ -712,15 +748,6 @@
       "source": "Space Force"
     },
     {
-      "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight",
-      "link": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-      "pubDate": "2026-11-30T14:00:00.000Z",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&amp;ssl=1",
-      "author": "UARX Space",
-      "excerpt": "The Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […] The post OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-Ho",
-      "source": "SpaceNews"
-    },
-    {
       "title": "NASA, SpaceX launch Northrop Grumman Cygnus spacecraft to the International Space Station",
       "link": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/",
       "pubDate": "2026-11-28T19:17:04.000Z",
@@ -745,33 +772,6 @@
       "image": "https://media.defense.gov/2026/Nov/21/2004036867/700/700/0/261104-X-F3250-1300.JPG",
       "author": "Pentagon News",
       "excerpt": "Scheduled to deliver regional capability this year and global coverage next year, the government-owned system will provide persistent, high-speed mesh network connectivity for U.S. and coalition command and control operations.",
-      "source": "Space Force"
-    },
-    {
-      "title": "Vice Chief of Space Operations visits Thomas Jefferson High School for Guardian Spark outreach",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4656331/vice-chief-of-space-operations-visits-thomas-jefferson-high-school-for-guardian/",
-      "pubDate": "2026-11-20T19:23:00.000Z",
-      "image": "https://media.defense.gov/2026/Nov/20/2004034671/700/700/0/261118-F-EC226-1078.JPG",
-      "author": "Pentagon News",
-      "excerpt": "Guardian Spark is a U.S. Space Force outreach program that connects Guardians with students in grades 3 through 12 and introduces them to the service’s mission, personnel and career opportunities.",
-      "source": "Space Force"
-    },
-    {
-      "title": "Guardian Week to build readiness, connection across Space Force",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4649749/guardian-week-to-build-readiness-connection-across-space-force/",
-      "pubDate": "2026-11-17T17:00:00.000Z",
-      "image": "https://media.defense.gov/2026/Nov/17/2004027916/700/700/0/261117-F-AF999-1011.JPG",
-      "author": "Jason Kelly",
-      "excerpt": "Through competition, professional development and family-focused events, participants will explore their roles in the Space Force mission and strengthen relationships across the service.",
-      "source": "Space Force"
-    },
-    {
-      "title": "DAF Chaplain Corps designates new role to support Guardians",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4648106/daf-chaplain-corps-designates-new-role-to-support-guardians/",
-      "pubDate": "2026-11-13T20:00:00.000Z",
-      "image": "https://media.defense.gov/2026/Nov/13/2004026917/700/700/0/261110-F-JJ904-1917.JPG",
-      "author": "Pentagon News",
-      "excerpt": "The DAF designated U.S. Air Force Chaplain (Brig. Gen.) David Kelley as the Chaplain of the Space Force to provide senior-level religious support advocacy for Guardians and their families.",
       "source": "Space Force"
     }
   ],
@@ -869,219 +869,174 @@
   ],
   "nytNews": [
     {
-      "title": "How to Understand Gen Z",
-      "link": "https://www.nytimes.com/2026/12/11/opinion/gen-z-mental-health-speechwriter-pandemic.html",
-      "pubDate": "2026-12-11T10:02:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/11/opinion/11ChanThumbnail/11ChanThumbnail-mediumSquareAt3X.png",
-      "author": "Lauren Dominguez Chan",
-      "excerpt": "The panic over Gen Z says as much about older generations as it does about us.",
+      "title": "One Killed in ‘Targeted Attack’ at Milwaukee Mosque, Police Say",
+      "link": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html",
+      "pubDate": "2026-12-12T02:45:35.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11nat-mosque-shooting-gvcb/11nat-mosque-shooting-gvcb-mediumSquareAt3X.jpg",
+      "author": "Mitch Smith and Michael Levenson",
+      "excerpt": "Another person was injured in the shooting on Friday at a Wisconsin Islamic center. The gunman was also killed, officials said.",
       "source": "NYT"
     },
     {
-      "title": "China Might Get High on Its ‘A.I. Sugar,’ but the U.S. Can Still Win Out",
-      "link": "https://www.nytimes.com/2026/12/11/opinion/ai-china-us-rivalry.html",
-      "pubDate": "2026-12-11T10:01:26.000Z",
-      "image": null,
-      "author": "Thomas L. Friedman, Havovi Cooper and Mehron Abdi",
-      "excerpt": "After a recent trip to China, Thomas L. Friedman shares what he saw on the ground — and how A.I. is reshaping the U.S.-China rivalry.",
+      "title": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+      "pubDate": "2026-12-12T02:20:17.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cong-hpkf/11dc-cong-hpkf-mediumSquareAt3X.jpg",
+      "author": "Catie Edmondson",
+      "excerpt": "The measure would place no restrictions on the war with Iran, dashing the hopes of Democrats who wanted to use the funding deadline to cut off money for the conflict.",
       "source": "NYT"
     },
     {
-      "title": "Punch, the Lonely Monkey Who Won Global Fame, Has Died",
-      "link": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
-      "pubDate": "2026-12-11T09:17:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11japan-punch-monkey-flqb/11japan-punch-monkey-flqb-mediumSquareAt3X.jpg",
-      "author": "Javier C. Hernández",
-      "excerpt": "The endearing macaque had been suffering from a parasitic infection, zoo officials in Japan said. He was 16 months old.",
+      "title": "Congress Gives Trump Power Over Copyright Office, Stoking A.I. Fears",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/congress-gives-trump-power-over-copyright-office.html",
+      "pubDate": "2026-12-12T02:18:53.000Z",
+      "image": "https://static01.nyt.com/images/2026/07/07/multimedia/00dc-library-gthw/00dc-library-gthw-mediumSquareAt3X.jpg",
+      "author": "Olivia Diaz",
+      "excerpt": "The Republican-written provision will empower the White House to shape intellectual property regulation in the age of A.I., fueling worries among Democrats.",
       "source": "NYT"
     },
     {
-      "title": "Gadi Eisenkot Replaces Benjamin Netanyahu as Israel’s Prime Minister",
-      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-eisenkot-new-prime-minister-netanyahu.html",
-      "pubDate": "2026-12-11T08:06:14.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10int-israel-vote-leadall-vzcl/10int-israel-vote-leadall-vzcl-mediumSquareAt3X.jpg",
-      "author": "Aaron Boxerman, Isabel Kershner, David M. Halbfinger and Michael Levenson",
-      "excerpt": "Mr. Eisenkot, a center-right opposition leader, denied Benjamin Netanyahu’s far-right government another term by forming an unwieldy coalition and vowing to close a chapter “of rupture and division.”",
+      "title": "Indian Prime Minister Modi Holds Rally in Toronto, Drawing Thousands",
+      "link": "https://www.nytimes.com/2026/12/11/world/canada/modi-india-toronto-rally.html",
+      "pubDate": "2026-12-12T02:13:21.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-canada-rally-top-modi-01-ckjb/11int-canada-rally-top-modi-01-ckjb-mediumSquareAt3X.jpg",
+      "author": "Vjosa Isai",
+      "excerpt": "Prime Minister Narendra Modi of India began his first bilateral trip to Canada since 2015 with a rally that drew thousands. On Saturday, he will seek a trade deal in Ottawa.",
       "source": "NYT"
     },
     {
-      "title": "Xi’s Trump Card: Play Nice With the President and Tune Out Washington",
-      "link": "https://www.nytimes.com/2026/12/11/world/asia/xi-trump-china-g20-miami.html",
-      "pubDate": "2026-12-11T07:48:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-china-us-diplo-htzj/12int-china-us-diplo-htzj-mediumSquareAt3X-v2.jpg",
-      "author": "David Pierson and Berry Wang",
-      "excerpt": "As China’s leader, Xi Jinping, heads to Miami to meet with President Trump, Beijing is avoiding a fight with Washington while strengthening its hand for the future.",
+      "title": "Man Suspected in Mosque Shooting Was a Quiet High-School Wrestler",
+      "link": "https://www.nytimes.com/2026/12/11/us/milwaukee-mosque-shooting-suspect.html",
+      "pubDate": "2026-12-12T01:33:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11milwaukee-mosque-shooter-bcvj/11milwaukee-mosque-shooter-bcvj-mediumSquareAt3X.jpg",
+      "author": "Madison Malone Kircher, Glenn Thrush, Alan Feuer and Aric Toler",
+      "excerpt": "Teammates from Edgerton, a small Wisconsin town, described him as reserved, but friendly. Friday’s violence miles away in Milwaukee stunned them.",
       "source": "NYT"
     },
     {
-      "title": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
-      "link": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
-      "pubDate": "2026-12-11T07:36:21.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10obit-McLean-jzgc/10obit-McLean-jzgc-mediumSquareAt3X.jpg",
-      "author": "Jim Farber",
-      "excerpt": "The 1971 hit, which eulogized “the day the music died,” struck a chord with generations of listeners. He was 81.",
+      "title": "Judge Keeps Teen Girl Charged in Subway Attack in Custody",
+      "link": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-family-court.html",
+      "pubDate": "2026-12-12T01:21:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11met-subway-hearing-01-pkmc/11met-subway-hearing-01-pkmc-mediumSquareAt3X.jpg",
+      "author": "Maia Coleman, Nate Schweber and Wesley Parnell",
+      "excerpt": "A family court judge delayed a fact-finding hearing for the girl accused in the attack on Liang Jiecai. She will return to court on Monday.",
       "source": "NYT"
     },
     {
-      "title": "Jimmy Kimmel Congratulates Trump on ‘Another Pretend Award’",
-      "link": "https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html",
-      "pubDate": "2026-12-11T06:39:13.000Z",
-      "image": null,
-      "author": "Trish Bendix",
-      "excerpt": "Jimmy Kimmel said that Trump was not the first president with the F.B.I.’s “honorary special agent” title, “but he is the first 34-time convicted felon to get one.”",
+      "title": "What We Know About Liang Jiecai’s Fatal Subway Attack",
+      "link": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html",
+      "pubDate": "2026-12-12T01:07:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12met-subway-wwk-03-mgfj/12met-subway-wwk-03-mgfj-mediumSquareAt3X.jpg",
+      "author": "Claire Fahy",
+      "excerpt": "The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.",
       "source": "NYT"
     },
     {
-      "title": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
-      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-      "pubDate": "2026-12-11T05:01:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-israel-eisenkot-issues-01-kwft/11int-israel-eisenkot-issues-01-kwft-mediumSquareAt3X.jpg",
+      "title": "Milwaukee Shooting Follows Over 70 Attacks or Threats on U.S. Mosques in 2026",
+      "link": "https://www.nytimes.com/2026/12/11/us/milwaukee-shooting-attacks-on-american-mosques.html",
+      "pubDate": "2026-12-11T23:56:42.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11milwaukee-mosque-violence-sub-vkzt/11milwaukee-mosque-violence-sub-vkzt-mediumSquareAt3X.jpg",
+      "author": "Madaleine Rubin",
+      "excerpt": "There was an uptick in instances of anti-Muslim hate against mosques in 2026, according to the Council on American-Islamic Relations.",
+      "source": "NYT"
+    },
+    {
+      "title": "What Mindy Kaling Left Out of Her GLP-1 Confession",
+      "link": "https://www.nytimes.com/2026/12/11/opinion/mindy-kaling-glp1-ro-weight-women.html",
+      "pubDate": "2026-12-11T23:52:36.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/112gay-kaling-zlhw/112gay-kaling-zlhw-mediumSquareAt3X.jpg",
+      "author": "Roxane Gay",
+      "excerpt": "It’s become commonplace for celebrities to lose weight and hide or deny how they did it. But it should still surprise us that it took them so long to surrender.",
+      "source": "NYT"
+    },
+    {
+      "title": "Pentagon’s Efforts to Punish Mark Kelly Were Unlawful, Appeals Court Rules",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+      "pubDate": "2026-12-11T22:57:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/07/24/multimedia/00dc-kelly-photo-gwkj/00dc-kelly-photo-gwkj-mediumSquareAt3X-v2.jpg",
+      "author": "Zach Montague and Robert Jimison",
+      "excerpt": "By a 2-to-1 vote, a three-judge panel found that the retired Navy captain’s message to troops was not a directive to disobey lawful orders.",
+      "source": "NYT"
+    },
+    {
+      "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html",
+      "pubDate": "2026-12-11T22:44:54.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-scotus-usatty-pgmq/00dc-scotus-usatty-pgmq-mediumSquareAt3X.jpg",
+      "author": "Ann E. Marimow",
+      "excerpt": "The justices will decide whether the administration’s appointments violate a federal law outlining the process for filling federal government vacancies.",
+      "source": "NYT"
+    },
+    {
+      "title": "Inside the Tumult at New York Public Radio",
+      "link": "https://www.nytimes.com/2026/12/11/business/media/new-york-public-radio-christy-tanner-lawsuit.html",
+      "pubDate": "2026-12-11T22:35:58.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/business/00nypr/00nypr-mediumSquareAt3X.jpg",
+      "author": "Sapna Maheshwari and Benjamin Mullin",
+      "excerpt": "Months of tension at an iconic New York institution led to the sudden dismissal of its sixth chief executive in eight years.",
+      "source": "NYT"
+    },
+    {
+      "title": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
+      "link": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
+      "pubDate": "2026-12-11T22:04:53.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-sudan-church-1-tlkm/11int-sudan-church-1-tlkm-mediumSquareAt3X.jpg",
+      "author": "Matthew Mpoke Bigg",
+      "excerpt": "Researchers say the medieval church on the banks of the River Nile in Sudan was most likely bigger than the White House, further evidence of the importance of Christianity in northeastern Africa.",
+      "source": "NYT"
+    },
+    {
+      "title": "Democrats Embrace Generational Change — Just Not All at Once",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/democrats-generational-change-committees.html",
+      "pubDate": "2026-12-11T22:04:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-democrats-01-cbkq/11dc-democrats-01-cbkq-mediumSquareAt3X.jpg",
+      "author": "Michael Gold",
+      "excerpt": "Democrats in Congress agreed to eventually impose term limits on committee leaders, but they also re-elected some of their longest-serving and oldest members for key posts.",
+      "source": "NYT"
+    },
+    {
+      "title": "5 Things to Know About Gadi Eisenkot, Israel’s Next Prime Minister",
+      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
+      "pubDate": "2026-12-11T21:41:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-who-is-eisenkot-cpmv/00israel-blog-who-is-eisenkot-cpmv-mediumSquareAt3X.jpg",
       "author": "David M. Halbfinger",
-      "excerpt": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
+      "excerpt": "The center-right former military chief of staff differs sharply from the former prime minister, Benjamin Netanyahu.",
       "source": "NYT"
     },
     {
-      "title": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
-      "pubDate": "2026-12-11T05:01:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11italy-meloni-01-pzql/11italy-meloni-01-pzql-mediumSquareAt3X.jpg",
-      "author": "Motoko Rich",
-      "excerpt": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
+      "title": "Mississippi Passes State Legislative Redistricting Plan in Bid to Help Republicans",
+      "link": "https://www.nytimes.com/2026/12/11/us/politics/mississippi-redistricting-map-state-legislature-republicans.html",
+      "pubDate": "2026-12-11T21:24:47.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00nat-miss-redistricting-fbch/00nat-miss-redistricting-fbch-mediumSquareAt3X.jpg",
+      "author": "Emily Cochrane",
+      "excerpt": "The new map is the second time this month that Mississippi has capitalized on a weakened Voting Rights Act to increase the chances of flipping seats to Republicans.",
       "source": "NYT"
     },
     {
-      "title": "Netanyahu’s Ouster May Purge Some of the Anger at Israel in Washington",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/netanyahu-israel-trump-congress.html",
-      "pubDate": "2026-12-11T03:33:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/08/04/multimedia/10dc-prexy/00dc-us-israel-wkvp-mediumSquareAt3X.jpg",
-      "author": "Peter Baker",
-      "excerpt": "For most of the past 30 years, Benjamin Netanyahu was the face of Israel in the U.S. capital, wheedling and lecturing officials. By the end, there was little love left for him.",
+      "title": "Author Sarah Chihaya Has Died. Here’s How She Spent Her Final Months.",
+      "link": "https://www.nytimes.com/2026/12/10/nyregion/sarah-chihaya-art-illness-death.html",
+      "pubDate": "2026-12-11T19:37:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11met-chihaya1-jvfh/11met-chihaya1-jvfh-mediumSquareAt3X.jpg",
+      "author": "Anna Kodé",
+      "excerpt": "Facing a terminal diagnosis, Sarah Chihaya, a celebrated author and critic, went on a quest to find her last words.",
       "source": "NYT"
     },
     {
-      "title": "‘Nice Feet’: Republicans Release Texts Meant to Tarnish Fauci",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/fauci-rand-paul-text-messages.html",
-      "pubDate": "2026-12-11T02:26:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10xp-fauci-zfkg/10xp-fauci-zfkg-mediumSquareAt3X.jpg",
-      "author": "Bayliss Wagner",
-      "excerpt": "Senator Rand Paul appeared to escalate a yearslong feud with Dr. Anthony S. Fauci by releasing hundreds of pages of emails and text messages that Dr. Fauci exchanged with an aide.",
+      "title": "Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence",
+      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
+      "pubDate": "2026-12-11T19:06:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11israel-politics-bjtq/11israel-politics-bjtq-mediumSquareAt3X-v2.jpg",
+      "author": "Adam Rasgon",
+      "excerpt": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
       "source": "NYT"
     },
     {
-      "title": "The Enduring Pop Culture Life of ‘American Pie’",
-      "link": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-american-pie-pop-culture.html",
-      "pubDate": "2026-12-11T02:09:51.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/arts/10cul-american-pie/10cul-american-pie-mediumSquareAt3X.jpg",
-      "author": "David Browne",
-      "excerpt": "Don McLean’s 1971 hit song mourned the end of an era in music but kept finding new life in covers, remakes and at least one classic comedy film.",
-      "source": "NYT"
-    },
-    {
-      "title": "For American Jews, New Israeli Government Brings Both Relief and Dismay",
-      "link": "https://www.nytimes.com/2026/12/10/us/israel-eisenkot-american-jews-reaction.html",
-      "pubDate": "2026-12-11T01:17:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/multimedia/00nat-israel-reax-hqwj/00nat-israel-reax-hqwj-mediumSquareAt3X.jpg",
-      "author": "Juliet Macur, Madison Malone Kircher and Yair Rosenberg",
-      "excerpt": "Many expressed hope that Gadi Eisenkot’s ascent to prime minister would give Israel a chance to repair its fraying ties with the international community.",
-      "source": "NYT"
-    },
-    {
-      "title": "Head of Nuclear Watchdog Calls War With Iran a ‘Waste of Time’",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/rafael-grossi-iran-war-nuclear-weapons.html",
-      "pubDate": "2026-12-11T01:00:16.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-iran-nukes-phkj/10dc-iran-nukes-phkj-mediumSquareAt3X.jpg",
-      "author": "David E. Sanger",
-      "excerpt": "The chief of the world’s nuclear inspection agency, Rafael Grossi, who wants to become U.N. secretary general, said a 2025 attack set back Iran’s nuclear program, but the months of war since have not.",
-      "source": "NYT"
-    },
-    {
-      "title": "Of All the Trains on the Northeast Corridor, Joe Biden Walked Onto Mine",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/biden-amtrak-train.html",
-      "pubDate": "2026-12-11T00:42:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/us/10dc-biden-amtrak/10dc-biden-amtrak-mediumSquareAt3X.jpg",
-      "author": "Shawn McCreesh",
-      "excerpt": "The former president plopped himself down on the Acela only to find out that his seatmate was a New York Times White House correspondent.",
-      "source": "NYT"
-    },
-    {
-      "title": "G.O.P.-Led Bill Would Restrict Some Loans to Companies With Trump Family Ties",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/republicans-restrictions-loans-trump-family-ties.html",
-      "pubDate": "2026-12-10T23:15:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/dc-trump-sons-01-gmqw/dc-trump-sons-01-gmqw-mediumSquareAt3X.jpg",
-      "author": "Sharon LaFraniere and Robert Jimison",
-      "excerpt": "A defense policy bill would bar the Export-Import Bank from lending to firms in which the president, his children and some cabinet members have invested.",
-      "source": "NYT"
-    },
-    {
-      "title": "Government Shutdown Threat Dims as Senate Plans Vote on Stopgap Spending Bill",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/shutdown-senate-spending-iran-farm-bills.html",
-      "pubDate": "2026-12-10T23:14:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-cong-hqwj/10dc-cong-hqwj-mediumSquareAt3X.jpg",
-      "author": "Catie Edmondson and Michael Gold",
-      "excerpt": "Senate leaders scheduled a Friday vote on a bill to fund the government through March, but major legislation on defense, agriculture and intelligence matters remained in limbo.",
-      "source": "NYT"
-    },
-    {
-      "title": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
-      "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
-      "pubDate": "2026-12-10T23:03:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10biz-huang-hearing-bhkp/10biz-huang-hearing-bhkp-mediumSquareAt3X.jpg",
-      "author": "David McCabe and Tripp Mickle",
-      "excerpt": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
-      "source": "NYT"
-    },
-    {
-      "title": "House Passes Measure to Limit Trump’s Power to Continue War With Iran",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/trump-war-powers-iran-house.html",
-      "pubDate": "2026-12-10T22:56:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-warpowers-glzj/10dc-warpowers-glzj-mediumSquareAt3X.jpg",
-      "author": "Robert Jimison",
-      "excerpt": "It was the 22nd time lawmakers voted on a resolution directing the president to end the war or win authorization for it.",
-      "source": "NYT"
-    },
-    {
-      "title": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-      "link": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-      "pubDate": "2026-12-10T22:39:27.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00biz-nvidia-stock-fall-mhfk/00biz-nvidia-stock-fall-mhfk-mediumSquareAt3X.jpg",
-      "author": "Joe Rennison",
-      "excerpt": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
-      "source": "NYT"
-    },
-    {
-      "title": "College Sports Bill Falters in the House, Likely Sealing Its Fate",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html",
-      "pubDate": "2026-12-10T22:10:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-collegesports-bwvj/10dc-collegesports-bwvj-mediumSquareAt3X.jpg",
-      "author": "Carl Hulse",
-      "excerpt": "A group of House Republicans joined Democrats in blocking debate on the legislation, forcing leaders to try to find another way forward and likely dooming its chances of enactment this year.",
-      "source": "NYT"
-    },
-    {
-      "title": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
-      "link": "https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html",
-      "pubDate": "2026-12-10T20:41:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/well/10WELL-HEART1/10WELL-HEART1-mediumSquareAt3X.jpg",
-      "author": "Roni Caryn Rabin",
-      "excerpt": "Leading cardiology groups also offered specific recommendations for women and men, as well as children and older adults.",
-      "source": "NYT"
-    },
-    {
-      "title": "Senators Vent Frustration With the Iran War and Those Running It",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html",
-      "pubDate": "2026-12-10T19:40:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/10dc-senate-iran-wvpj/10dc-senate-iran-wvpj-mediumSquareAt3X.jpg",
-      "author": "Greg Jaffe",
-      "excerpt": "The criticism from Republicans and Democrats at a routine confirmation hearing revealed a growing desire to demand accountability from the Pentagon.",
-      "source": "NYT"
-    },
-    {
-      "title": "Sarah Chihaya Has Died at 44. She Wrote ‘Bibliophobia,’ a Memoir of Depression.",
-      "link": "https://www.nytimes.com/2026/12/10/books/sarah-chihaya-dead.html",
-      "pubDate": "2026-12-10T17:31:05.000Z",
+      "title": "‘Listen’: My Mother Has Dementia. These Sounds Help Bring Her Back.",
+      "link": "https://www.nytimes.com/2026/11/12/opinion/dementia-memory-alaska-wilderness-sounds.html",
+      "pubDate": "2026-11-16T16:18:14.000Z",
       "image": null,
-      "author": "Penelope Green",
-      "excerpt": "The book was a Pulitzer finalist and changed her life. Then she developed a rare neurological disease.",
+      "author": "Taliesin Black-Brown and Hank Lentfer",
+      "excerpt": "In the Alaskan wilderness, a deeper truth awaits those who stop to listen.",
       "source": "NYT"
     }
   ]
