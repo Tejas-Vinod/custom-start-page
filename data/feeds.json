@@ -1,6 +1,69 @@
 {
   "spaceNews": [
     {
+      "title": "The smallest thing in the universe could be a black hole",
+      "link": "https://www.newscientist.com/article/2604035-the-smallest-thing-in-the-universe-could-be-a-black-hole/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2026-12-15T09:00:00.000Z",
+      "image": null,
+      "author": "Leah Crane",
+      "excerpt": "The question of the smallest object in the universe is complicated by the definition of “object”, but columnist Leah Crane says it turns out to be a black hole – probably",
+      "source": "New Scientist"
+    },
+    {
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "pubDate": "2026-12-15T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/2026-05-16-28_Sequence.jpgHighRes_low1.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
+      "source": "NASA"
+    },
+    {
+      "title": "Many Shades of Lake Magadi",
+      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "pubDate": "2026-12-15T05:01:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119.jpg",
+      "author": "",
+      "excerpt": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "source": "NASA"
+    },
+    {
+      "title": "Rocket Lab Wins $591M Viasat Order for 160 Flatellites",
+      "link": "https://payloadspace.com/rocket-lab-wins-591m-viasat-order-for-160-flatellites/",
+      "pubDate": "2026-12-15T01:10:44.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/08/Rocket-Lab-Flatellite-web-200x200.webp",
+      "author": "Victoria Woodburn",
+      "excerpt": "Rocket Lab ($RKLB) will provide 160 satellite buses for Viasat ($VSAT) Equatys’ initial LEO constellation, the companies announced Monday. The post Rocket Lab Wins $591M Viasat Order for 160 Flatellites appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "pubDate": "2026-12-14T21:57:22.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/starliner-media-accreditation-advisory-dec-12.jpg?w=2048",
+      "author": "Gerelle Q. Dodson",
+      "excerpt": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical pe",
+      "source": "NASA"
+    },
+    {
+      "title": "Winning images from Astronomy’s past photo contests",
+      "link": "https://www.astronomy.com/observing/winning-images-from-astronomys-past-photo-contests/",
+      "pubDate": "2026-12-14T19:20:43.000Z",
+      "image": null,
+      "author": "Brooks Mendenhall",
+      "excerpt": "Photography has been linked to astronomy since the art form’s beginnings. British astronomer John Herschel coined the term photography — Greek for “light” and “to write” — and his first photograph captured his father William Herschel’s 40-foot telescope, the instrument used to discover Enceladus. Astronomy magazine’s h",
+      "source": "Astronomy Magazine"
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "pubDate": "2026-12-14T19:08:48.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg?w=2048",
+      "author": "HQ Web Team",
+      "excerpt": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean. Kaani, north of the equator, turned counterclockwise, while Bertrand, south of the imaginary line, spun ",
+      "source": "NASA"
+    },
+    {
       "title": "NASA Data to Discovery Challenge",
       "link": "https://www.nasa.gov/directorates/stmd/prizes-challenges-crowdsourcing-program/nasa-data-to-discovery-challenge/",
       "pubDate": "2026-12-14T14:44:48.000Z",
@@ -170,42 +233,6 @@
       "author": "Tech. Sgt. William A. O’Brien",
       "excerpt": "CSO Schiess emphasized that Guardians are the primary weapon system of the Space Force and highlighted initiatives in capability maturation, sustained space maneuver, and moving target indication systems to ensure combat power at scale.",
       "source": "Space Force"
-    },
-    {
-      "title": "Historical Wind Tunnel Gallery",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "pubDate": "2026-12-11T19:22:28.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/e-7-stoval-wind-tunnel-test.jpg?w=1440",
-      "author": "Nancy Hall",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA. Historical Wind Tunnel Gallery Wind Tunnels Build by Students Wright Memorial Tunnel Gall",
-      "source": "NASA"
-    },
-    {
-      "title": "Basic Object Motion",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "pubDate": "2026-12-11T17:05:34.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/01/bmotion.jpg?w=701",
-      "author": "Nancy Hall",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changes location, from one point to another. And an object rotates, or changes its attitude. In general",
-      "source": "NASA"
-    },
-    {
-      "title": "Motion of Free Falling Object",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "pubDate": "2026-12-11T17:04:57.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-motion-of-free-falling.jpg?w=600",
-      "author": "Nancy Hall",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to be free falling and its moti",
-      "source": "NASA"
-    },
-    {
-      "title": "Free Fall without Air Resistance",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "pubDate": "2026-12-11T17:04:40.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2025/06/bga-free-fall-without-air-resistance.jpg?w=600",
-      "author": "Nancy Hall",
-      "excerpt": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weight W to be equal to the mass of the object m times the gravi",
-      "source": "NASA"
     },
     {
       "title": "Meink says funding coupled with excellence, vigilance needed to ensure US space superiority  ",
@@ -505,15 +532,6 @@
       "source": "Astronomy Magazine"
     },
     {
-      "title": "Golden Dome Caucus Will Lose ⅓ of Members Next Month",
-      "link": "https://payloadspace.com/golden-dome-caucus-will-lose-%e2%85%93-of-members-next-month/",
-      "pubDate": "2026-12-08T18:30:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2025/12/54536146884_3c22072f2b_c-1-200x200.jpg",
-      "author": "Jacqueline Feldscher",
-      "excerpt": "The brain drain comes at a time when the missile-defense program’s support on Capitol Hill is being thrown into question as Democrats take over both chambers of Congress. The post Golden Dome Caucus Will Lose ⅓ of Members Next Month appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
       "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
       "pubDate": "2026-12-08T16:09:19.000Z",
@@ -575,15 +593,6 @@
       "author": "Pentagon News",
       "excerpt": "The 2026 Annual Employee Survey, formerly FEVS, is open through Dec. 31 for Department of the Air Force civilian employees.",
       "source": "Space Force"
-    },
-    {
-      "title": "Venus may have been habitable once, but not for long",
-      "link": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-12-07T16:00:00.000Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323053195.jpg",
-      "author": "Leah Crane",
-      "excerpt": "Venus might have had the right temperature for life in its past, but the very conditions that made it habitable could have rapidly rendered it the sweltering hellscape it is today",
-      "source": "New Scientist"
     },
     {
       "title": "FCC approves SpaceX’s million-satellite data center",
@@ -665,15 +674,6 @@
       "author": "Pentagon News",
       "excerpt": "The initiative covers study materials, 24/7 tutoring, practice tests, academic advising and exam vouchers for active-duty, Guard, Reserve and retired Department of the Air Force families.",
       "source": "Space Force"
-    },
-    {
-      "title": "The Sky This Week from December 4 to 11: Catch Mercury and the Moon",
-      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-4-to-11-2026/",
-      "pubDate": "2026-12-04T06:00:00.000Z",
-      "image": null,
-      "author": "Alison Klesman",
-      "excerpt": "Friday, December 4Last week, we viewed the Winter Hexagon, which has cleared the eastern horizon by 10 P.M. local time. This week, we’re looking within this large asterism for a smaller one: the Winter Triangle, the cold-weather counterpart of the more famous Summer Triangle that is now setting in the west on December ",
-      "source": "Astronomy Magazine"
     },
     {
       "title": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
@@ -851,156 +851,129 @@
   ],
   "nytNews": [
     {
-      "title": "Rare-Earth Shortages Raise the Stakes for Trump’s Meeting With Xi",
-      "link": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-      "pubDate": "2026-12-14T15:25:22.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14Biz-China-RareEarths-01-zkph/14Biz-China-RareEarths-01-zkph-mediumSquareAt3X.jpg",
-      "author": "Keith Bradsher",
-      "excerpt": "Prices for some metals have soared to more than 100 times their price in China, and supply disruptions could threaten production of Nvidia’s advanced chips.",
+      "title": "At Least 3 Injured in Plane Collision at J.F.K.",
+      "link": "https://www.nytimes.com/2026/12/15/nyregion/jfk-airport-planes-collision.html",
+      "pubDate": "2026-12-15T11:43:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15xp-plane-collision-handout/15xp-plane-collision-handout-mediumSquareAt3X-v2.jpg",
+      "author": "Yan Zhuang and Qasim Nauman",
+      "excerpt": "One plane appeared to back into another and their tails made contact on a terminal ramp at Kennedy International Airport, officials said.",
       "source": "NYT"
     },
     {
-      "title": "Ten Commandments Can Be Required in Some Classrooms After Supreme Court Acts",
-      "link": "https://www.nytimes.com/2026/12/14/us/politics/supreme-court-ten-commandments-schools.html",
-      "pubDate": "2026-12-14T15:19:43.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-scotus-zpbf/14dc-scotus-zpbf-mediumSquareAt3X.jpg",
-      "author": "Ann E. Marimow",
-      "excerpt": "The justices declined to intervene and review lower-court rulings upholding laws in Texas and Louisiana requiring public schools to display the commandments in classrooms.",
-      "source": "NYT"
-    },
-    {
-      "title": "Lisa Cook, Fed Governor Targeted by Trump, to Face Fresh Scrutiny in Closed-Door Hearing",
-      "link": "https://www.nytimes.com/2026/12/14/business/lisa-cook-fed-hearing.html",
-      "pubDate": "2026-12-14T14:37:10.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14DC-FED-COOK-zfpw/14DC-FED-COOK-zfpw-mediumSquareAt3X-v2.jpg",
-      "author": "Colby Smith",
-      "excerpt": "A trio of President Trump’s deputies is conducting an investigation into Lisa D. Cook, a Federal Reserve governor whom Mr. Trump has been trying to fire over unproven accusations of mortgage fraud.",
-      "source": "NYT"
-    },
-    {
-      "title": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
-      "link": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
-      "pubDate": "2026-12-14T14:33:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/12/multimedia/12nat-tx-mosques-1-hczp/12nat-tx-mosques-1-hczp-mediumSquareAt3X.jpg",
-      "author": "Edgar Sandoval",
-      "excerpt": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Deepening Challenges Facing A.I. Data Center Companies",
-      "link": "https://www.nytimes.com/2026/12/14/technology/ai-data-center-companies-financing.html",
-      "pubDate": "2026-12-14T14:32:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11BIZ-Neoclouds-mzpt/11BIZ-Neoclouds-mzpt-mediumSquareAt3X.jpg",
-      "author": "Cory Weinberg",
-      "excerpt": "Known as “neoclouds,” young A.I. infrastructure companies appear increasingly at risk as concerns rise over their financing.",
-      "source": "NYT"
-    },
-    {
-      "title": "A.O.C. Is Out of the Presidential Race. To Whom Can Progressives Turn?",
-      "link": "https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html",
-      "pubDate": "2026-12-14T14:19:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14sunkara1-qjkg/14sunkara1-qjkg-mediumSquareAt3X.jpg",
-      "author": "Bhaskar Sunkara",
-      "excerpt": "The best way to build a successful pro-worker presidential campaign.",
-      "source": "NYT"
-    },
-    {
-      "title": "Israel Starts Oct. 7 Inquiry, Including Into Netanyahu’s Actions Before",
-      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/october-7-inquiry-israel-eisenkot.html",
-      "pubDate": "2026-12-14T13:51:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14israel-enquiry-swap-vqtk/14israel-enquiry-swap-vqtk-mediumSquareAt3X.jpg",
-      "author": "David M. Halbfinger",
-      "excerpt": "Prime Minister Gadi Eisenkot moved quickly to fulfill a top campaign promise. The investigation will examine, in part, Benjamin Netanyahu’s actions in office.",
-      "source": "NYT"
-    },
-    {
-      "title": "Xi Warns Europe Not to Try to Cut China Out",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-      "pubDate": "2026-12-14T12:40:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-china-g20-bkpf/14int-china-g20-bkpf-mediumSquareAt3X.jpg",
-      "author": "David Pierson",
-      "excerpt": "China’s leader, Xi Jinping, played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Oil Man",
-      "link": "https://www.nytimes.com/2026/12/14/briefing/alejandro-betancourt-venezuela-oil.html",
-      "pubDate": "2026-12-14T11:36:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14themorning-venezuela2-htpq/14themorning-venezuela2-htpq-mediumSquareAt3X.jpg",
+      "title": "Media Matters",
+      "link": "https://www.nytimes.com/2026/12/15/briefing/media-matters.html",
+      "pubDate": "2026-12-15T11:35:14.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/business/15themorning-nl-top/00biz-mediated-mediumSquareAt3X.jpg",
       "author": "Sam Sifton",
-      "excerpt": "We look at the businessman on track to become a top Venezuelan oil producer.",
+      "excerpt": "Meet our new media columnist.",
       "source": "NYT"
     },
     {
-      "title": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
-      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-      "pubDate": "2026-12-14T10:24:59.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14int-israel-eisenkot-iran-mtzg/14int-israel-eisenkot-iran-mtzg-mediumSquareAt3X.jpg",
-      "author": "Aaron Boxerman",
-      "excerpt": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
+      "title": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel’s Prime Minister",
+      "link": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+      "pubDate": "2026-12-15T10:02:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-israel-eisenkot-ticktock-1-bfzj/00int-israel-eisenkot-ticktock-1-bfzj-mediumSquareAt3X.jpg",
+      "author": "David M. Halbfinger, Johnatan Reiss and Natan Odenheimer",
+      "excerpt": "Even Gadi Eisenkot thought the odds were against him after a disappointing election result. The former military chief overcame repeated hurdles to oust Benjamin Netanyahu.",
       "source": "NYT"
     },
     {
-      "title": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
-      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-      "pubDate": "2026-12-14T10:19:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-europe-china-01-qtwc/11int-europe-china-01-qtwc-mediumSquareAt3X.jpg",
-      "author": "Jeanna Smialek and Koba Ryckewaert",
-      "excerpt": "As China bites into European industry, Brussels is racing to keep the continent in business.",
+      "title": "How to End Hamas’s Rule in Gaza",
+      "link": "https://www.nytimes.com/2026/12/15/opinion/israel-eisenkot-gaza-hamas.html",
+      "pubDate": "2026-12-15T10:01:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15mcgurk-kcjh/15mcgurk-kcjh-mediumSquareAt3X.jpg",
+      "author": "Brett McGurk",
+      "excerpt": "There is already an effective plan. Now there’s an Israeli government to back it up.",
       "source": "NYT"
     },
     {
-      "title": "What to Know About the G20 Meeting of World Leaders",
-      "link": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
-      "pubDate": "2026-12-14T10:03:45.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14g20-live-what-to-watch-mklf/14g20-live-what-to-watch-mklf-mediumSquareAt3X.jpg",
-      "author": "Anton Troianovski",
-      "excerpt": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
-      "source": "NYT"
-    },
-    {
-      "title": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
-      "link": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
-      "pubDate": "2026-12-14T10:03:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-g20-econ-topart-01-wzcq/14dc-g20-econ-topart-01-wzcq-mediumSquareAt3X.jpg",
-      "author": "Alan Rappeport and Matina Stevis-Gridneff",
-      "excerpt": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
-      "source": "NYT"
-    },
-    {
-      "title": "Why Did We Evolve to Dream? Scientists Want to Know.",
-      "link": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
-      "pubDate": "2026-12-14T10:03:33.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/science/14SCI-UNKNOWNS-DREAMS-promo-still/14SCI-UNKNOWNS-DREAMS-promo-still-mediumSquareAt3X.jpg",
-      "author": "Susan Dominus",
-      "excerpt": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
-      "source": "NYT"
-    },
-    {
-      "title": "Horror Films Love a Possessed Woman. Yes, It’s an Allegory.",
-      "link": "https://www.nytimes.com/2026/12/14/magazine/horror-possession-young-women.html",
-      "pubDate": "2026-12-14T10:02:19.000Z",
+      "title": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
+      "link": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html",
+      "pubDate": "2026-12-15T07:04:55.000Z",
       "image": null,
-      "author": "Coralie Kraft",
-      "excerpt": "These demon-bearers are telling us something about our politics.",
+      "author": "Trish Bendix",
+      "excerpt": "The meeting kicked off in Miami, “where all great diplomacy occurs,” Meyers said. “At a golf course.”",
       "source": "NYT"
     },
     {
-      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
-      "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
-      "pubDate": "2026-12-14T10:01:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/business/00private-markets/00private-markets-mediumSquareAt3X.png",
-      "author": "Erin Griffith",
-      "excerpt": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+      "title": "2027 Will Be Europe’s Crucible Year",
+      "link": "https://www.nytimes.com/2026/12/15/opinion/europe-putin-serbia-ukraine.html",
+      "pubDate": "2026-12-15T06:00:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15stephens-btvj/15stephens-btvj-mediumSquareAt3X-v3.jpg",
+      "author": "Bret Stephens",
+      "excerpt": "Europe’s crises are magnified by Trump but won’t end with him.",
       "source": "NYT"
     },
     {
-      "title": "‘Hate Don’t Win’: Milwaukee Muslims Call for Shift in Political Rhetoric",
-      "link": "https://www.nytimes.com/2026/12/13/us/milwaukee-mosque-shooting-vigil.html",
-      "pubDate": "2026-12-14T00:49:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/13/multimedia/13nat-mosque-vigil-wgbz/13nat-mosque-vigil-wgbz-mediumSquareAt3X.jpg",
-      "author": "Mitch Smith and Gary Achterberg",
-      "excerpt": "Several Muslim leaders said they saw a link between anti-Muslim rhetoric and the attack that killed a volunteer guard at a Milwaukee mosque on Friday.",
+      "title": "California Supreme Court Poised to Block Newsom’s Death Row Commutations",
+      "link": "https://www.nytimes.com/2026/12/14/us/newsom-death-row-california-supreme-court.html",
+      "pubDate": "2026-12-15T03:36:39.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14nat-ca-commutations-wbjz/14nat-ca-commutations-wbjz-mediumSquareAt3X.jpg",
+      "author": "Laurel Rosenhall",
+      "excerpt": "Gov. Gavin Newsom wants to prevent California from killing 548 prisoners. The state Supreme Court indicated it was prepared to reject his request to commute death sentences for more than half of them.",
+      "source": "NYT"
+    },
+    {
+      "title": "Warren Buffett Didn’t Forget Employees, Journalists and a Bridge Partner in His Will",
+      "link": "https://www.nytimes.com/2026/12/14/business/warren-buffett-will-beneficiaries.html",
+      "pubDate": "2026-12-15T03:32:34.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14biz-buffett-will-wmct/14biz-buffett-will-wmct-mediumSquareAt3X-v3.jpg",
+      "author": "Lauren Hirsch",
+      "excerpt": "Most of the billionaire’s wealth — and all of his Berkshire Hathaway stock — went to charity. But his will also spells out a range of beneficiaries.",
+      "source": "NYT"
+    },
+    {
+      "title": "From Perfume to Meth: How Traffickers Are Using Chemicals Too Common to Ban",
+      "link": "https://www.nytimes.com/2026/12/14/world/asia/thailand-drugs-precursors.html",
+      "pubDate": "2026-12-15T03:00:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/int-thailand-drugs-promo/int-thailand-drugs-tbwm-mediumSquareAt3X.jpg",
+      "author": "Azam Ahmed and Meridith Kohut",
+      "excerpt": "Illegal drug makers, cut off from some of the ingredients needed to produce their deadly wares, have come up with a solution: manufacturing their own.",
+      "source": "NYT"
+    },
+    {
+      "title": "2 White House Aides Played Role in Helping Trump Reassure Nvidia About Huang",
+      "link": "https://www.nytimes.com/2026/12/14/technology/jensen-huang-nvidia-trump-jay-clayton.html",
+      "pubDate": "2026-12-15T02:29:27.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00biz-nvidia-board1-vwzl/00biz-nvidia-board1-vwzl-mediumSquareAt3X-v3.jpg",
+      "author": "Michael S. Schmidt and Tripp Mickle",
+      "excerpt": "Jay Clayton, the director of national intelligence, and Cliff Sims, JD Vance’s national security adviser, spoke with a lawyer who was advising Nvidia’s board, people with knowledge of the conversations said.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Universities Coming Out Ahead Under Trump",
+      "link": "https://www.nytimes.com/2026/12/14/us/the-universities-coming-out-ahead-under-trump.html",
+      "pubDate": "2026-12-15T01:00:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-science-winners-promo-gjwk/15nat-science-winners-promo-gjwk-mediumSquareAt3X.jpg",
+      "author": "Mark Arsenault, Katrina Miller, Alan Blinder, Jeff Adelson and Irena Hwang",
+      "excerpt": "The Trump administration has slashed research funding at a wide set of universities. But some others are raking in research dollars related to the president’s priorities.",
+      "source": "NYT"
+    },
+    {
+      "title": "Putin Joined the G20 by Video. Then His Phantom Haunted the Summit.",
+      "link": "https://www.nytimes.com/2026/12/14/us/politics/putin-g20-summit-video.html",
+      "pubDate": "2026-12-14T23:06:59.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14dc-G20-jtgm/14dc-G20-jtgm-mediumSquareAt3X.jpg",
+      "author": "David E. Sanger and Matina Stevis-Gridneff",
+      "excerpt": "Rarely have the divisions of the Western alliance been on display quite as vividly as they were at the Group of 20 summit, hosted by President Trump.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘The Holiday’ Is 20 Years Old. Let’s Chat About It.",
+      "link": "https://www.nytimes.com/2026/12/11/movies/the-holiday-movie-watch-party.html",
+      "pubDate": "2026-12-14T15:21:51.000Z",
+      "image": null,
+      "author": "Barbara Chai",
+      "excerpt": "Revisit Nancy Meyers’s rom-com for its 20th anniversary and join us in the comments.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘The Holiday’ at 20 Years: Cameron Diaz and Nancy Meyers on the Film",
+      "link": "https://www.nytimes.com/2026/12/08/style/the-holiday-nancy-meyers-christmas.html",
+      "pubDate": "2026-12-08T20:49:12.000Z",
+      "image": null,
+      "author": "Remy Tumin",
+      "excerpt": "Two decades after the film’s release, Cameron Diaz, Kate Winslet, Jude Law and Nancy Meyers reflected on their favorite moments.",
       "source": "NYT"
     }
   ]
