@@ -1,6 +1,60 @@
 {
   "spaceNews": [
     {
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "pubDate": "2026-12-16T23:03:19.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. ",
+      "source": "NASA"
+    },
+    {
+      "title": "Space Force growth plan prioritizes selective talent and resilient infrastructure",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4679705/space-force-growth-plan-prioritizes-selective-talent-and-resilient-infrastructu/",
+      "pubDate": "2026-12-16T21:18:48.000Z",
+      "image": "https://media.defense.gov/2026/Dec/16/2004046417/700/700/0/260806-F-AF000-1005.JPG",
+      "author": "Pentagon News",
+      "excerpt": "Senior leaders at SFA’s Spacepower Conference emphasized during the two-part “Growing the Force” panel series how the USSF plans to add and develop roughly 5,000 Guardians while modernizing the installations, support systems and operating locations that underpin the mission.",
+      "source": "Space Force"
+    },
+    {
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+      "pubDate": "2026-12-16T21:08:26.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&#038;h=1246&#038;fit=clip",
+      "author": "",
+      "excerpt": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries ",
+      "source": "NASA"
+    },
+    {
+      "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
+      "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
+      "pubDate": "2026-12-16T19:02:39.000Z",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/AIRBUS_Blue.png?fit=1024%2C1024&amp;ssl=1",
+      "author": "Airbus",
+      "excerpt": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centralized Power Conditio",
+      "source": "SpaceNews"
+    },
+    {
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "pubDate": "2026-12-16T18:53:01.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&#038;h=150&#038;fit=clip",
+      "author": "",
+      "excerpt": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remot",
+      "source": "NASA"
+    },
+    {
+      "title": "Falling by Chris Beckett: read this unsettlingly brilliant science-fiction story",
+      "link": "https://www.newscientist.com/article/2604198-falling-by-chris-beckett-read-this-unsettlingly-brilliant-science-fiction-story/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2026-12-16T18:00:00.000Z",
+      "image": null,
+      "author": "Chris Beckett",
+      "excerpt": "A beautiful, dangerous object is heading for Earth in Arthur C. Clarke award winner Chris Beckett's new story, from the upcoming anthology Firmament",
+      "source": "New Scientist"
+    },
+    {
       "title": "OSIRIS-APEX Sees Earth from a Distance",
       "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
       "pubDate": "2026-12-16T16:45:01.000Z",
@@ -105,7 +159,7 @@
       "pubDate": "2026-12-16T00:39:49.000Z",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
       "author": "Will Robinson-Smith",
-      "excerpt": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:21 p.m. PST (9:21 p.m. EST / 0221 UTC).",
+      "excerpt": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 8:16 p.m. PST (11:16 p.m. EST / 0416 UTC).",
       "source": "Spaceflight Now"
     },
     {
@@ -127,15 +181,6 @@
       "source": "Payload"
     },
     {
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-      "pubDate": "2026-12-15T18:21:41.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/relocation.jpg?w=1280",
-      "author": "Lauren E. Low",
-      "excerpt": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station. Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s for",
-      "source": "NASA"
-    },
-    {
       "title": "2026 Wrapped: Space Policy",
       "link": "https://payloadspace.com/2026-wrapped-space-policy/",
       "pubDate": "2026-12-15T17:10:26.000Z",
@@ -143,24 +188,6 @@
       "author": "Jacqueline Feldscher",
       "excerpt": "From a new NASA moonshot to conflict in orbit to first-of-their-kind regulatory approvals, it’s been a big year for space policy. The post 2026 Wrapped: Space Policy appeared first on Payload.",
       "source": "Payload"
-    },
-    {
-      "title": "Great Egret at NASA Kennedy",
-      "link": "https://www.nasa.gov/image-article/great-egret-at-nasa-kennedy/",
-      "pubDate": "2026-12-15T16:32:13.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/ksc-20261124-ph-jls01-0004-ksc-wildlifeorig.jpg?w=2048",
-      "author": "HQ Web Team",
-      "excerpt": "A great egret takes flight on Nov. 24, 2026, over the wetlands of the Merritt Island Wildlife Refuge. The refuge shares a border with NASA’s Kennedy Space Center in Florida. Commonly seen wading birds like the great egret, snowy egret, and herons are some of the more than 330 native and migratory bird species, 25 […]",
-      "source": "NASA"
-    },
-    {
-      "title": "Multimedia: NASA Finds New Structures at Solar System’s Edge",
-      "link": "https://science.nasa.gov/svs/multimedia-nasa-finds-new-structures-at-solar-systems-edge/",
-      "pubDate": "2026-12-15T14:49:30.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/imap/IMAP_Ribbon_Still.jpg?w=150&#038;h=150&#038;fit=clip",
-      "author": "",
-      "excerpt": "During the first six months of its mission, NASA’s IMAP (Interstellar Mapping and Acceleration Probe) found new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our solar system from the dangerous DNA-damaging radiation and particles that fil",
-      "source": "NASA"
     },
     {
       "title": "NGC 1792 glows warmly in Columba the Dove",
@@ -622,15 +649,6 @@
       "source": "Astronomy Magazine"
     },
     {
-      "title": "The Nancy Grace Roman Space Telescope has released astounding first images",
-      "link": "https://www.newscientist.com/article/2603044-the-roman-space-telescope-has-released-astounding-first-images/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-12-07T20:51:08.000Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_323445958.jpg",
-      "author": "Leah Crane",
-      "excerpt": "The first science images from the Nancy Grace Roman Space Telescope reveal both the nearby and distant universe in unprecedented and stunning detail",
-      "source": "New Scientist"
-    },
-    {
       "title": "DAF Civilian Annual Employee Survey now open",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4670095/daf-civilian-annual-employee-survey-now-open/",
       "pubDate": "2026-12-07T17:30:00.000Z",
@@ -719,18 +737,18 @@
       "author": "Pentagon News",
       "excerpt": "The DAF launched the Modern Mobile Work initiative to provide Airmen, Guardians and civilian employees secure access to Microsoft 365 applications on eligible personal devices.",
       "source": "Space Force"
-    },
-    {
-      "title": "DAF publishes updated sexual assault prevention and response program instruction, enhancing victim support and independent oversight",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4661438/daf-publishes-updated-sexual-assault-prevention-and-response-program-instructio/",
-      "pubDate": "2026-12-02T13:00:00.000Z",
-      "image": "https://media.defense.gov/2026/Dec/04/2004040616/700/700/0/261204-F-AF999-1036.PNG",
-      "author": "Pentagon News",
-      "excerpt": "The Department of the Air Force published DAFI 90-6001, consolidating statutory mandates and Department of War policy to transition installation sexual assault response coordinators to command-level oversight while expanding reporting avenues, recovery care and advocacy services across the total force.",
-      "source": "Space Force"
     }
   ],
   "industryNews": [
+    {
+      "title": "Lockheed Martin Selected to Scale Next Generation Command and Control Capabilities for U.S. Army",
+      "link": "https://news.lockheedmartin.com/2026-12-16-Lockheed-Martin-Continues-to-Scale-Next-Generation-Command-and-Control-Capabilities-for-U-S-Army",
+      "pubDate": "2026-12-16T07:50:00.000Z",
+      "image": "https://news.lockheedmartin.com/file.php/184356/Lightning-Surge-6.png?thumbnail=144",
+      "author": "",
+      "excerpt": "",
+      "source": "Lockheed Martin"
+    },
     {
       "title": "Boeing delivers first 737-7 to Southwest Airlines",
       "link": "https://boeing.mediaroom.com/2026-12-15-Boeing-delivers-first-737-7-to-Southwest-Airlines",
@@ -804,15 +822,6 @@
       "source": "Lockheed Martin"
     },
     {
-      "title": "Lockheed Martin Demonstrates AI-Enabled Drone Swarms for Future Battlefields",
-      "link": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-Demonstrates-AI-Enabled-Drone-Swarms-for-Future-Battlefields",
-      "pubDate": "2026-12-10T13:46:00.000Z",
-      "image": "https://news.lockheedmartin.com/file.php/184333/lion-autonomy-RSDS-1920.jpg?thumbnail=144",
-      "author": "",
-      "excerpt": "Team Transitioned from Human Controlled to Fully Autonomous Swarm Mission",
-      "source": "Lockheed Martin"
-    },
-    {
       "title": "Archer Closes Acquisition of Boeing’s Wisk Aero, Insitu and SkyGrid Subsidiaries",
       "link": "https://boeing.mediaroom.com/news-releases-statements?item=131741",
       "pubDate": "2026-12-01T21:12:00.000Z",
@@ -824,12 +833,174 @@
   ],
   "nytNews": [
     {
+      "title": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
+      "pubDate": "2026-12-16T23:14:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-cuellar-clpm/16dc-cuellar-clpm-mediumSquareAt3X.jpg",
+      "author": "Chris Cameron",
+      "excerpt": "An ethics subcommittee charged Representative Henry Cuellar, Democrat of Texas, with House rules violations. President Trump had pardoned him of bribery charges in the matter.",
+      "source": "NYT"
+    },
+    {
+      "title": "A New Test Screens for Cancer in the Blood, but Will It Save Lives?",
+      "link": "https://www.nytimes.com/2026/12/16/opinion/cancer-blood-test-galleri.html",
+      "pubDate": "2026-12-16T22:56:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16lamas-czmg/16lamas-czmg-mediumSquareAt3X.jpg",
+      "author": "Daniela J. Lamas",
+      "excerpt": "The F.D.A. approved a cancer test that is popular among longevity enthusiasts, but that doesn’t mean that it saves lives.",
+      "source": "NYT"
+    },
+    {
+      "title": "World Leaders Push Back on Trump Policies at G20 Summit",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+      "pubDate": "2026-12-16T22:41:31.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-trump-deference-top-kbcg/16dc-trump-deference-top-kbcg-mediumSquareAt3X.jpg",
+      "author": "David E. Sanger, Matina Stevis-Gridneff and Alan Rappeport",
+      "excerpt": "There was a subtle but notable shift in the interactions among President Trump and his guests at the G20 summit, many of whom made it clear they believed the United States was on the wrong course.",
+      "source": "NYT"
+    },
+    {
+      "title": "Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer",
+      "link": "https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html",
+      "pubDate": "2026-12-16T22:28:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-TX-ice-austin-1-zcmp/16nat-TX-ice-austin-1-zcmp-mediumSquareAt3X.jpg",
+      "author": "Lauren McGaughy and Edgar Sandoval",
+      "excerpt": "Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop in Austin, Texas.",
+      "source": "NYT"
+    },
+    {
+      "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
+      "link": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
+      "pubDate": "2026-12-16T21:30:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg",
+      "author": "Hurubie Meko, Dana Rubinstein, Maggie Haberman and Tripp Mickle",
+      "excerpt": "The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.",
+      "source": "NYT"
+    },
+    {
+      "title": "Dashcam Video of Olivia Kim Quinn May Bolster Agent’s Self-Defense Claim",
+      "link": "https://www.nytimes.com/2026/12/16/us/sf-road-rage-shooting-olivia-quinn-charges.html",
+      "pubDate": "2026-12-16T21:14:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-sf-shooting-legal-qjhp/16nat-sf-shooting-legal-qjhp-mediumSquareAt3X.jpg",
+      "author": "Tim Arango",
+      "excerpt": "Dashcam video showing a woman driving erratically and screaming seemed to have quieted some voices demanding charges against the off-duty agent who killed her in San Francisco.",
+      "source": "NYT"
+    },
+    {
+      "title": "No Trump Official Has Faced the Grilling Lutnick Is About to Get",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/lutnick-republicans-senate.html",
+      "pubDate": "2026-12-16T21:10:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-lutnick-cbhz/16dc-lutnick-cbhz-mediumSquareAt3X.jpg",
+      "author": "Catie Edmondson, Maggie Haberman and Jonathan Swan",
+      "excerpt": "The commerce secretary is likely to face hostile questions from Republicans who have mostly shown deference to President Trump’s top advisers but have long regarded Howard Lutnick with scorn.",
+      "source": "NYT"
+    },
+    {
+      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
+      "link": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+      "pubDate": "2026-12-16T21:10:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
+      "author": "Cecilia Kang",
+      "excerpt": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
+      "source": "NYT"
+    },
+    {
+      "title": "When PETA Crashed a Rockettes Show, It Sent Lawyers A-Quarreling",
+      "link": "https://www.nytimes.com/2026/12/16/arts/dance/peta-lawsuit-animals-radio-city-rockettes-christmas.html",
+      "pubDate": "2026-12-16T21:07:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16cul-rockettes-peta-04-flqt/16cul-rockettes-peta-04-flqt-mediumSquareAt3X.jpg",
+      "author": "Julia Jacobs",
+      "excerpt": "After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a federal lawsuit.",
+      "source": "NYT"
+    },
+    {
+      "title": "Mitch McConnell Ruined the Senate He Adored",
+      "link": "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html",
+      "pubDate": "2026-12-16T21:05:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16macgillis-vlmp/16macgillis-vlmp-mediumSquareAt3X.jpg",
+      "author": "Alec MacGillis",
+      "excerpt": "Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next elections.",
+      "source": "NYT"
+    },
+    {
+      "title": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
+      "link": "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html",
+      "pubDate": "2026-12-16T20:58:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-ice-cases-list-lvzf/16nat-ice-cases-list-lvzf-mediumSquareAt3X.jpg",
+      "author": "Maia Spoto",
+      "excerpt": "Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.",
+      "source": "NYT"
+    },
+    {
       "title": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
       "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-      "pubDate": "2026-12-16T17:49:04.000Z",
+      "pubDate": "2026-12-16T20:56:02.000Z",
       "image": "https://static01.nyt.com/images/2026/12/11/multimedia/HFO-GoogleAI-hcwj/HFO-GoogleAI-hcwj-mediumSquareAt3X.jpg",
       "author": "Natasha Singer, Dana Goldstein and David McCabe",
       "excerpt": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "source": "NYT"
+    },
+    {
+      "title": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
+      "pubDate": "2026-12-16T20:52:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-peltola-campaign-1-cthp/16nat-peltola-campaign-1-cthp-mediumSquareAt3X.jpg",
+      "author": "Anna Griffin",
+      "excerpt": "A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.",
+      "source": "NYT"
+    },
+    {
+      "title": "Warren Buffett, Susie Buffett and a Marriage That Led to a $160 Billion Fortune Being Given Away",
+      "link": "https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html",
+      "pubDate": "2026-12-16T20:42:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16ST-SUSIE-BUFFETT-03-zcpt/16ST-SUSIE-BUFFETT-03-zcpt-mediumSquareAt3X.jpg",
+      "author": "Jacob Bernstein and Heather Knight",
+      "excerpt": "Susie Buffett was married to the “Oracle of Omaha” for 52 years, through affairs and homes in different cities. Her influence is seen in the way the bulk of his $160 billion fortune will be given away.",
+      "source": "NYT"
+    },
+    {
+      "title": "Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration",
+      "link": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
+      "pubDate": "2026-12-16T20:39:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-pretti-accountability-1-hcvm/16nat-pretti-accountability-1-hcvm-mediumSquareAt3X.jpg",
+      "author": "Jack Healy and Jazmine Ulloa",
+      "excerpt": "Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Jarring AI Chatbot Safety PSA That Has Parents Talking",
+      "link": "https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html",
+      "pubDate": "2026-12-16T20:10:34.000Z",
+      "image": null,
+      "author": "Callie Holtermann",
+      "excerpt": "A series of videos that dramatize chatbot conversations with children, putting A.I.’s words in parents’ mouths, recalls attention-grabbing P.S.A.s of the past.",
+      "source": "NYT"
+    },
+    {
+      "title": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
+      "link": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html",
+      "pubDate": "2026-12-16T19:53:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00nat-rehm-promo-cwfk/00nat-rehm-promo-cwfk-mediumSquareAt3X.jpg",
+      "author": "Anemona Hartocollis and Tierney L. Cross",
+      "excerpt": "Diane Rehm, a former NPR talk-show host, still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
+      "source": "NYT"
+    },
+    {
+      "title": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
+      "pubDate": "2026-12-16T19:01:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-johnson-lkpf/16dc-johnson-lkpf-mediumSquareAt3X.jpg",
+      "author": "Michael Gold",
+      "excerpt": "The outgoing House speaker, whose tenure has been marked by dysfunction, division and ceding of congressional power, presided over chaos in his chamber right until the bitter end.",
+      "source": "NYT"
+    },
+    {
+      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
+      "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
+      "pubDate": "2026-12-16T17:32:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00cli-pollution-enforcement-stillpromo/00cli-pollution-enforcement-stillpromo-mediumSquareAt3X.jpg",
+      "author": "Maxine Joselow and Harry Stevens",
+      "excerpt": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
       "source": "NYT"
     },
     {
@@ -842,51 +1013,6 @@
       "source": "NYT"
     },
     {
-      "title": "Supreme Court Will Review Bans on High-Capacity Gun Magazines",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-high-capacity-gun-magazines.html",
-      "pubDate": "2026-12-16T17:13:28.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-scotus-magazines-tjbq/16dc-scotus-magazines-tjbq-mediumSquareAt3X.jpg",
-      "author": "Ann E. Marimow",
-      "excerpt": "The justices are separately considering whether state and local bans on AR-15-style rifles conflict with the Second Amendment.",
-      "source": "NYT"
-    },
-    {
-      "title": "China Fends Off Another Push to Curb Its Cheap Exports",
-      "link": "https://www.nytimes.com/2026/12/16/business/economy/china-trade-exports-g20.html",
-      "pubDate": "2026-12-16T17:01:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-g20-china-01-ghqv/16dc-g20-china-01-ghqv-mediumSquareAt3X.jpg",
-      "author": "Alan Rappeport",
-      "excerpt": "President Xi Jinping brushed off criticism of China’s economic model at the Group of 20 summit and cast himself as a free trade evangelist.",
-      "source": "NYT"
-    },
-    {
-      "title": "Cut Off From Nvidia, China’s A.I. Companies Fear Becoming ‘Cannon Fodder’",
-      "link": "https://www.nytimes.com/2026/12/16/business/china-nvidia-ai-chips.html",
-      "pubDate": "2026-12-16T16:54:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/business/16biz-nw-chips/16biz-nw-chips-mediumSquareAt3X.jpg",
-      "author": "Li Yuan",
-      "excerpt": "With domestic chip design and manufacture falling short, businesspeople in China lament new U.S. restrictions on exporting chips.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Inside Story of How AIPAC Lost Washington",
-      "link": "https://www.nytimes.com/2026/12/16/magazine/aipac-israel-democrats-congress.html",
-      "pubDate": "2026-12-16T16:51:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/magazine/20mag-aipac-topperimage/20mag-aipac-topperimage-mediumSquareAt3X.jpg",
-      "author": "Charles Homans",
-      "excerpt": "For decades, the group guarded the U.S.-Israeli relationship. The recent midterms exposed how much its influence has weakened.",
-      "source": "NYT"
-    },
-    {
-      "title": "How to Protect Your Private Information From Hackers",
-      "link": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
-      "pubDate": "2026-12-16T16:11:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00inv-ransomware-service2-qlmk/00inv-ransomware-service2-qlmk-mediumSquareAt3X.jpg",
-      "author": "Tawnell D. Hobbs",
-      "excerpt": "You can’t prevent data breaches, but you can try to limit your exposure.",
-      "source": "NYT"
-    },
-    {
       "title": "When the Nazis Stole Our Photo Trove",
       "link": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
       "pubDate": "2026-12-16T16:02:23.000Z",
@@ -896,156 +1022,12 @@
       "source": "NYT"
     },
     {
-      "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-      "pubDate": "2026-12-16T15:38:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-ukraine-prisoners-01-jhmf/16dc-ukraine-prisoners-01-jhmf-mediumSquareAt3X-v2.jpg",
-      "author": "Anton Troianovski",
-      "excerpt": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-      "source": "NYT"
-    },
-    {
-      "title": "New York’s Attorney General Opens Investigation Into Nvidia",
-      "link": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
-      "pubDate": "2026-12-16T15:20:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg",
-      "author": "Hurubie Meko, Dana Rubinstein and Maggie Haberman",
-      "excerpt": "The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.",
-      "source": "NYT"
-    },
-    {
-      "title": "Our Favorite Desserts in America for 2026",
-      "link": "https://www.nytimes.com/2026/12/16/dining/best-desserts-america-2026.html",
-      "pubDate": "2026-12-16T15:13:31.000Z",
-      "image": null,
-      "author": "The New York Times Food Desk",
-      "excerpt": "We hope you saved room. …",
-      "source": "NYT"
-    },
-    {
-      "title": "Mitch McConnell Ruined the Senate He Adored",
-      "link": "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html",
-      "pubDate": "2026-12-16T14:52:26.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16macgillis-vlmp/16macgillis-vlmp-mediumSquareAt3X.jpg",
-      "author": "Alec MacGillis",
-      "excerpt": "Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next election.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Nvidia Scandal and A.I. Are Disrupting Trump’s Détente With China",
-      "link": "https://www.nytimes.com/2026/12/15/us/politics/trump-xi-china-detente-artificial-intelligence.html",
-      "pubDate": "2026-12-16T14:45:28.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-g20-china-zftk/15dc-g20-china-zftk-mediumSquareAt3X.jpg",
-      "author": "David E. Sanger and Edward Wong",
-      "excerpt": "For President Trump, the goal of his four meetings with Xi Jinping was to make China a partner. But export controls on chips and differences on A.I. are fueling anxieties.",
-      "source": "NYT"
-    },
-    {
-      "title": "Howard Lutnick, Why Did You Fail America?",
-      "link": "https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html",
-      "pubDate": "2026-12-16T14:18:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/opinion/16editorial-lutnick/16editorial-lutnick-mediumSquareAt3X-v2.jpg",
-      "author": "The Editorial Board",
-      "excerpt": "The Lutnick hearing should be merely the next step in the federal investigation of Nvidia.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Hackers Are Stealing Your Deepest Secrets",
-      "link": "https://www.nytimes.com/2026/12/16/technology/hackers-ai-cyberattack-ransom.html",
-      "pubDate": "2026-12-16T14:15:31.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/2026-11-20-ransomware-index/2026-11-20-ransomware-index-mediumSquareAt3X-v3.png",
-      "author": "Tawnell D. Hobbs, Danielle Ivory and Yanan Sun",
-      "excerpt": "They are using artificial intelligence to find easy targets, extract compromising information, and shake down patients and consumers.",
-      "source": "NYT"
-    },
-    {
-      "title": "The U.S. Takeover of Cuba’s Economy Has Already Begun",
-      "link": "https://www.nytimes.com/2026/12/16/world/americas/cuba-economy-us-takeover.html",
-      "pubDate": "2026-12-16T14:13:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-cuba-depend-clwb/16int-cuba-depend-clwb-mediumSquareAt3X.jpg",
-      "author": "Jack Nicas",
-      "excerpt": "The Trump administration has scared off other countries from trade with Cuba, making the U.S. the island’s main supplier of fuel and food for the first time since the revolution.",
-      "source": "NYT"
-    },
-    {
-      "title": "Warren Buffett, Susie Buffett and a Marriage That Led to a $160 Billion Fortune Being Given Away",
-      "link": "https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html",
-      "pubDate": "2026-12-16T13:40:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16ST-SUSIE-BUFFETT-03-zcpt/16ST-SUSIE-BUFFETT-03-zcpt-mediumSquareAt3X.jpg",
-      "author": "Jacob Bernstein and Heather Knight",
-      "excerpt": "Susie Buffett was married to the “Oracle of Omaha” for 52 years, through affairs and homes in different cities. Her influence is seen in the way the bulk of his $160 billion fortune will be given away.",
-      "source": "NYT"
-    },
-    {
-      "title": "At the G20 Summit",
-      "link": "https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html",
-      "pubDate": "2026-12-16T11:46:28.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16themorning-nl-top-lhcm/16themorning-nl-top-lhcm-mediumSquareAt3X-v2.jpg",
-      "author": "Sam Sifton",
-      "excerpt": "A look at the two-day assembly of world leaders.",
-      "source": "NYT"
-    },
-    {
-      "title": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
-      "link": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html",
-      "pubDate": "2026-12-16T11:45:27.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00nat-rehm-promo-cwfk/00nat-rehm-promo-cwfk-mediumSquareAt3X.jpg",
-      "author": "Anemona Hartocollis and Tierney L. Cross",
-      "excerpt": "The former NPR talk-show host still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
-      "source": "NYT"
-    },
-    {
-      "title": "Five Takeaways From The Times’s Report on AIPAC’s Declining Influence",
-      "link": "https://www.nytimes.com/2026/12/16/magazine/aipac-israel-elections-congress-influence.html",
-      "pubDate": "2026-12-16T10:07:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20mag-AIPAC-takeaways-mgtf/20mag-AIPAC-takeaways-mgtf-mediumSquareAt3X.jpg",
-      "author": "Charles Homans",
-      "excerpt": "Inside the collapse of AIPAC’s longstanding power in American politics.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Nvidia’s Chips Transformed A.I. Technology",
-      "link": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
-      "pubDate": "2026-12-16T10:06:29.000Z",
-      "image": null,
-      "author": "Cade Metz, Chris Whitworth, June Kim and Karl Mollohan",
-      "excerpt": "Cade Metz, a technology reporter for The New York Times, explains how Nvidia chips originally built to render graphics in video games have become critical to the artificial intelligence revolution.",
-      "source": "NYT"
-    },
-    {
       "title": "Is Turning Point USA at Its Own Turning Point?",
       "link": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html",
       "pubDate": "2026-12-16T10:03:36.000Z",
       "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-turningpoint-pckm/16nat-turningpoint-pckm-mediumSquareAt3X.jpg",
       "author": "Richard Fausset",
       "excerpt": "As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Best New Restaurants in New York for 2026",
-      "link": "https://www.nytimes.com/2026/12/16/dining/best-new-restaurants-new-york-2026.html",
-      "pubDate": "2026-12-16T10:00:47.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16FD-BEST-NYC-RESTAURANTS-cover1-bvmw/16FD-BEST-NYC-RESTAURANTS-cover1-bvmw-mediumSquareAt3X.jpg",
-      "author": "Ligaya Mishan, Mahira Rivers and Ryan Sutton",
-      "excerpt": "Our critics picked their favorite newcomers from a dining scene that never sleeps.",
-      "source": "NYT"
-    },
-    {
-      "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-      "link": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-      "pubDate": "2026-12-16T00:12:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-mediumSquareAt3X.jpg",
-      "author": "Tripp Mickle and Julian E. Barnes",
-      "excerpt": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
-      "source": "NYT"
-    },
-    {
-      "title": "Have High Costs Damped Your Holiday Plans?",
-      "link": "https://www.nytimes.com/2026/12/15/us/holiday-costs-callout.html",
-      "pubDate": "2026-12-15T20:40:38.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15nat-holiday-callout-wvbk/15nat-holiday-callout-wvbk-mediumSquareAt3X.jpg",
-      "author": "Audra D. S. Burch",
-      "excerpt": "A Times reporting team is looking for reader input on whether the economy has affected your holiday plans, and if so, what new traditions you are embracing.",
       "source": "NYT"
     },
     {
