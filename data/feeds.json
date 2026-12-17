@@ -157,9 +157,9 @@
       "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
       "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
       "pubDate": "2026-12-16T00:39:49.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/01/20260116_NROL-105_F9_pad.jpeg",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261216_USSF_491_Vertical.jpg",
       "author": "Will Robinson-Smith",
-      "excerpt": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 8:16 p.m. PST (11:16 p.m. EST / 0416 UTC).",
+      "excerpt": "The USSF-491 mission is the eighth mission supporting the the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 10:19 p.m. PST (1:19 p.m. EST / 0619 UTC).",
       "source": "Spaceflight Now"
     },
     {
@@ -833,6 +833,96 @@
   ],
   "nytNews": [
     {
+      "title": "Trump Vetoes Epstein Files Bill",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+      "pubDate": "2026-12-17T05:19:33.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-epstein-hfo-qzgw/00dc-epstein-hfo-qzgw-mediumSquareAt3X-v3.jpg",
+      "author": "Michael Gold and Chris Cameron",
+      "excerpt": "The legislation was passed with overwhelming support in Congress.",
+      "source": "NYT"
+    },
+    {
+      "title": "Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death",
+      "link": "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html",
+      "pubDate": "2026-12-17T04:50:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-indictments-subway1-ghpb/16met-indictments-subway1-ghpb-mediumSquareAt3X.jpg",
+      "author": "Santul Nerkar, Hurubie Meko and Andrea Barnes",
+      "excerpt": "Police Commissioner Jessica Tisch, along with federal officials, announced the charges on Wednesday amid growing concerns about safety in the subway system.",
+      "source": "NYT"
+    },
+    {
+      "title": "Congress Passes Sweeping Bill to Prevent Midair Collisions",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
+      "pubDate": "2026-12-17T04:40:58.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-rotor-vjwh/16dc-rotor-vjwh-mediumSquareAt3X.jpg",
+      "author": "Karoun Demirjian",
+      "excerpt": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.",
+      "source": "NYT"
+    },
+    {
+      "title": "House Rejects Defense Bill as Senate Grasps for a Deal",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
+      "pubDate": "2026-12-17T04:37:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-defensebill-ztck/16dc-defensebill-ztck-mediumSquareAt3X.jpg",
+      "author": "Robert Jimison",
+      "excerpt": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.",
+      "source": "NYT"
+    },
+    {
+      "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
+      "pubDate": "2026-12-17T04:31:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-veterans-mvhq/16dc-veterans-mvhq-mediumSquareAt3X.jpg",
+      "author": "Olivia Diaz",
+      "excerpt": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
+      "source": "NYT"
+    },
+    {
+      "title": "Restaurants and Diners in Limbo as Online Reservation System Goes Dark",
+      "link": "https://www.nytimes.com/2026/12/16/business/resy-service-disruption-suspicious-activity.html",
+      "pubDate": "2026-12-17T04:18:39.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16xp-resy/16xp-resy-mediumSquareAt3X.png",
+      "author": "Alexandra E. Petri and Rebecca Chao",
+      "excerpt": "The dining world scrambled for solutions as the Resy platform dealt with an unexpected outage. The cause was not immediately clear.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Democrats’ Midterm Wave Was Even Bigger Than It Appeared",
+      "link": "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html",
+      "pubDate": "2026-12-17T03:02:19.000Z",
+      "image": null,
+      "author": "Nate Cohn",
+      "excerpt": "By one measure, it was the biggest wave on record, and it burst the assumption that close elections are inevitable because of a divided nation.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
+      "link": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+      "pubDate": "2026-12-17T01:06:03.000Z",
+      "image": null,
+      "author": "Manohla Dargis",
+      "excerpt": "Timothée Chalamet stars in a brutal cautionary tale about power, Denis Villeneuve’s final contribution to this science-fiction cycle.",
+      "source": "NYT"
+    },
+    {
+      "title": "Carney, Back From G20 Summit, Says ‘No One Can Tell Us What to Do’",
+      "link": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
+      "pubDate": "2026-12-17T00:08:28.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16int-canada-carney-cpfg/16int-canada-carney-cpfg-mediumSquareAt3X.jpg",
+      "author": "Ian Austen",
+      "excerpt": "In reviewing the past year, Prime Minister Mark Carney of Canada said that he was working to make sure that no single nation, particularly the U.S., will hold ‘leverage’ over his country.",
+      "source": "NYT"
+    },
+    {
+      "title": "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
+      "link": "https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html",
+      "pubDate": "2026-12-16T23:37:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-mcconnell-kwvq/16dc-mcconnell-kwvq-mediumSquareAt3X.jpg",
+      "author": "Carl Hulse",
+      "excerpt": "The longest-serving leader drove a reshaping of the Supreme Court and used arcane rules to partisan advantage, crafting a disputed legacy in an institution he revered.",
+      "source": "NYT"
+    },
+    {
       "title": "House Committee Finds Henry Cuellar Accepted $600,000 From Foreign Interests",
       "link": "https://www.nytimes.com/2026/12/16/us/politics/henry-cuellar-house-ethics-committee-report.html",
       "pubDate": "2026-12-16T23:14:06.000Z",
@@ -860,21 +950,12 @@
       "source": "NYT"
     },
     {
-      "title": "Man Shot by ICE Agent in Austin Pleads Guilty to Assaulting Officer",
-      "link": "https://www.nytimes.com/2026/12/16/us/austin-ice-shooting-assault-guilty-plea-texas.html",
-      "pubDate": "2026-12-16T22:28:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-TX-ice-austin-1-zcmp/16nat-TX-ice-austin-1-zcmp-mediumSquareAt3X.jpg",
-      "author": "Lauren McGaughy and Edgar Sandoval",
-      "excerpt": "Prosecutors said the man struck an officer with his car’s side mirror as he drove away from an attempted traffic stop in Austin, Texas.",
-      "source": "NYT"
-    },
-    {
-      "title": "Letitia James, NY Attorney General, Opens Nvidia Investigation",
-      "link": "https://www.nytimes.com/2026/12/16/nyregion/nvidia-investigation-jensen-huang-ai-attorney-general.html",
-      "pubDate": "2026-12-16T21:30:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nvidia-lbvm/16met-nvidia-lbvm-mediumSquareAt3X.jpg",
-      "author": "Hurubie Meko, Dana Rubinstein, Maggie Haberman and Tripp Mickle",
-      "excerpt": "The office of Letitia James is examining what the company’s board knew of its chief executive’s relationship with a businesswoman connected to the Chinese government.",
+      "title": "NYPD to Deploy 200 Additional Officers in Subway, Addressing Fears After Jacky Liang’s Killing",
+      "link": "https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html",
+      "pubDate": "2026-12-16T21:22:49.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nypd-subway-tzmw/16met-nypd-subway-tzmw-mediumSquareAt3X.jpg",
+      "author": "Maia Coleman and Andrea Barnes",
+      "excerpt": "The announcement follows renewed fears about safety in the subway after several fatal attacks.",
       "source": "NYT"
     },
     {
@@ -896,39 +977,12 @@
       "source": "NYT"
     },
     {
-      "title": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’",
-      "link": "https://www.nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
-      "pubDate": "2026-12-16T21:10:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15biz-AI-SUIT-jqpm/15biz-AI-SUIT-jqpm-mediumSquareAt3X.jpg",
-      "author": "Cecilia Kang",
-      "excerpt": "A group of states led by New Mexico urged a federal court to force OpenAI, Anthropic and others to more safely develop technology they compared to nuclear weapons.",
-      "source": "NYT"
-    },
-    {
-      "title": "When PETA Crashed a Rockettes Show, It Sent Lawyers A-Quarreling",
-      "link": "https://www.nytimes.com/2026/12/16/arts/dance/peta-lawsuit-animals-radio-city-rockettes-christmas.html",
-      "pubDate": "2026-12-16T21:07:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16cul-rockettes-peta-04-flqt/16cul-rockettes-peta-04-flqt-mediumSquareAt3X.jpg",
-      "author": "Julia Jacobs",
-      "excerpt": "After a protester breached the stage during a Rockettes performance, tensions over live animals in the “Christmas Spectacular” boiled over into a federal lawsuit.",
-      "source": "NYT"
-    },
-    {
       "title": "Mitch McConnell Ruined the Senate He Adored",
       "link": "https://www.nytimes.com/2026/12/16/opinion/mitch-mcconnell-senate.html",
       "pubDate": "2026-12-16T21:05:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16macgillis-vlmp/16macgillis-vlmp-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16macgillis-vlmp/16macgillis-vlmp-mediumSquareAt3X-v2.jpg",
       "author": "Alec MacGillis",
       "excerpt": "Mr. McConnell had elevated a very particular form of politics, seeking power less to shape policy than to set himself and his party up for the next elections.",
-      "source": "NYT"
-    },
-    {
-      "title": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
-      "link": "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html",
-      "pubDate": "2026-12-16T20:58:32.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-ice-cases-list-lvzf/16nat-ice-cases-list-lvzf-mediumSquareAt3X.jpg",
-      "author": "Maia Spoto",
-      "excerpt": "Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.",
       "source": "NYT"
     },
     {
@@ -941,33 +995,6 @@
       "source": "NYT"
     },
     {
-      "title": "Alaska Says Democrats Broke No Laws by Recruiting Second Dan Sullivan",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/alaska-senate-ballot-stacking-peltola-dan-sullivan.html",
-      "pubDate": "2026-12-16T20:52:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-peltola-campaign-1-cthp/16nat-peltola-campaign-1-cthp-mediumSquareAt3X.jpg",
-      "author": "Anna Griffin",
-      "excerpt": "A state agency ended its investigation into the recruiting of Daniel J. Sullivan to run against Senator Dan S. Sullivan, the incumbent Republican.",
-      "source": "NYT"
-    },
-    {
-      "title": "Warren Buffett, Susie Buffett and a Marriage That Led to a $160 Billion Fortune Being Given Away",
-      "link": "https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html",
-      "pubDate": "2026-12-16T20:42:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16ST-SUSIE-BUFFETT-03-zcpt/16ST-SUSIE-BUFFETT-03-zcpt-mediumSquareAt3X.jpg",
-      "author": "Jacob Bernstein and Heather Knight",
-      "excerpt": "Susie Buffett was married to the “Oracle of Omaha” for 52 years, through affairs and homes in different cities. Her influence is seen in the way the bulk of his $160 billion fortune will be given away.",
-      "source": "NYT"
-    },
-    {
-      "title": "Murder Charges in Alex Pretti Shooting Signal Democrats’ New Fight on Immigration",
-      "link": "https://www.nytimes.com/2026/12/16/us/jesus-ochoa-pretti-killing-democrats-immigration.html",
-      "pubDate": "2026-12-16T20:39:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-pretti-accountability-1-hcvm/16nat-pretti-accountability-1-hcvm-mediumSquareAt3X.jpg",
-      "author": "Jack Healy and Jazmine Ulloa",
-      "excerpt": "Newly empowered Democrats in states and Washington are vowing to hold the Trump administration accountable for what they say are abuses by federal agents.",
-      "source": "NYT"
-    },
-    {
       "title": "The Jarring AI Chatbot Safety PSA That Has Parents Talking",
       "link": "https://www.nytimes.com/2026/12/16/style/ai-psa-chatbots-parenting-child-first-policy-center.html",
       "pubDate": "2026-12-16T20:10:34.000Z",
@@ -977,57 +1004,12 @@
       "source": "NYT"
     },
     {
-      "title": "Diane Rehm, Former NPR Host, on Choosing Medically Assisted Death",
-      "link": "https://www.nytimes.com/2026/12/16/us/diane-rehm-npr-cancer-medically-assisted-death.html",
-      "pubDate": "2026-12-16T19:53:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00nat-rehm-promo-cwfk/00nat-rehm-promo-cwfk-mediumSquareAt3X.jpg",
-      "author": "Anemona Hartocollis and Tierney L. Cross",
-      "excerpt": "Diane Rehm, a former NPR talk-show host, still does Pilates and goes to dinner parties, while she discusses her plan to use medical aid in dying.",
-      "source": "NYT"
-    },
-    {
-      "title": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html",
-      "pubDate": "2026-12-16T19:01:22.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-johnson-lkpf/16dc-johnson-lkpf-mediumSquareAt3X.jpg",
-      "author": "Michael Gold",
-      "excerpt": "The outgoing House speaker, whose tenure has been marked by dysfunction, division and ceding of congressional power, presided over chaos in his chamber right until the bitter end.",
-      "source": "NYT"
-    },
-    {
-      "title": "Toxic Gases and Diesel Leaks: Under Trump, Polluters Are Going Unpunished",
-      "link": "https://www.nytimes.com/2026/12/16/climate/trump-environmental-enforcement-pollution.html",
-      "pubDate": "2026-12-16T17:32:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00cli-pollution-enforcement-stillpromo/00cli-pollution-enforcement-stillpromo-mediumSquareAt3X.jpg",
-      "author": "Maxine Joselow and Harry Stevens",
-      "excerpt": "The government is pursuing far fewer cases against companies accused of breaking bedrock environmental laws like the Clean Air Act and Clean Water Act.",
-      "source": "NYT"
-    },
-    {
-      "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/supreme-court-e-jean-carroll-trump.html",
-      "pubDate": "2026-12-16T17:32:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-scotus-carroll-wfzb/00dc-scotus-carroll-wfzb-mediumSquareAt3X.jpg",
-      "author": "Abbie VanSickle",
-      "excerpt": "The case could serve as a major test of whether the president can be shielded from liability for actions taken in office.",
-      "source": "NYT"
-    },
-    {
       "title": "When the Nazis Stole Our Photo Trove",
       "link": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
       "pubDate": "2026-12-16T16:02:23.000Z",
       "image": "https://static01.nyt.com/images/2026/12/08/multimedia/00-PROJECTS-175-PARIS-ARCHIVES-BURGESS-11-bgcj/00-PROJECTS-175-PARIS-ARCHIVES-BURGESS-11-bgcj-mediumSquareAt3X.jpg",
       "author": "Anika Burgess",
       "excerpt": "Germany looted the images for propaganda purposes. The Monuments Men brought them back. Mysteries remain.",
-      "source": "NYT"
-    },
-    {
-      "title": "Is Turning Point USA at Its Own Turning Point?",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/turning-point-usa-americafest.html",
-      "pubDate": "2026-12-16T10:03:36.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16nat-turningpoint-pckm/16nat-turningpoint-pckm-mediumSquareAt3X.jpg",
-      "author": "Richard Fausset",
-      "excerpt": "As conservatives gather at AmericaFest, the annual meeting, some are questioning whether the group is meeting the new political reality.",
       "source": "NYT"
     },
     {
