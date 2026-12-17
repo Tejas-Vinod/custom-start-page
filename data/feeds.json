@@ -1,6 +1,51 @@
 {
   "spaceNews": [
     {
+      "title": "Northern Coalsack Nebula",
+      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "pubDate": "2026-12-17T17:13:58.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048",
+      "author": "HQ Web Team",
+      "excerpt": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the r",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "pubDate": "2026-12-17T16:52:46.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
+      "author": "Rachel H. Kraft",
+      "excerpt": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surfa",
+      "source": "NASA"
+    },
+    {
+      "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
+      "link": "https://spacenews.com/spirit-electronics-aligns-with-forwardedge-asic-to-strengthen-its-domestic-semiconductor-ecosystem/",
+      "pubDate": "2026-12-17T16:00:00.000Z",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/04/spirit-electronics-square.png?fit=1024%2C1024&amp;ssl=1",
+      "author": "Spirit Electronics",
+      "excerpt": "PHOENIX, AZ, 17 December 2026 — Spirit Electronics, a vertically integrated electronics design and manufacturing solutions provider, today announced a strategic collaboration with ForwardEdge ASIC to further expand its domestic […] The post Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semi",
+      "source": "SpaceNews"
+    },
+    {
+      "title": "Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall  Mars Mission",
+      "link": "https://spacenews.com/moog-to-provide-cruise-stage-thrusters-for-nasas-skyfall-mars-mission/",
+      "pubDate": "2026-12-17T15:52:56.000Z",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2025/03/moog-square.png?fit=1024%2C1024&amp;ssl=1",
+      "author": "Moog Inc.",
+      "excerpt": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission appeared first on SpaceNews.",
+      "source": "SpaceNews"
+    },
+    {
+      "title": "Lore Space Raises $10M Pre-Seed for 2028 Mars Mission",
+      "link": "https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission/",
+      "pubDate": "2026-12-17T13:55:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/Lore_Mars-1_payloads_highres2-200x200.jpeg",
+      "author": "Victoria Woodburn",
+      "excerpt": "Lore Space is challenging the notion that planetary exploration can’t be a commercial business. The post Lore Space Raises $10M Pre-Seed for 2028 Mars Mission appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
       "title": "FCC Watchdog Urges Congressional Oversight of ODC Approvals",
       "link": "https://payloadspace.com/fcc-watchdog-urges-congressional-oversight-of-odc-approvals/",
       "pubDate": "2026-12-17T12:43:51.000Z",
@@ -91,6 +136,15 @@
       "source": "New Scientist"
     },
     {
+      "title": "How to make a star wheel and your guide to stargazing in 2027",
+      "link": "https://www.newscientist.com/article/2595511-how-to-make-star-wheel-your-guide-stargazing-2027/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2026-12-16T17:33:25.000Z",
+      "image": null,
+      "author": "Leah Crane",
+      "excerpt": "2027 will be a year of astronomical delights, from a total solar eclipse to various meteor showers. Plan your stargazing with our guide to the year ahead, and make your own star wheel to help you spot the constellations in the night sky",
+      "source": "New Scientist"
+    },
+    {
       "title": "OSIRIS-APEX Sees Earth from a Distance",
       "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
       "pubDate": "2026-12-16T16:45:01.000Z",
@@ -145,15 +199,6 @@
       "source": "NASA"
     },
     {
-      "title": "NASA’s Hubble Catches an Exploding Star",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-      "pubDate": "2026-12-16T13:06:22.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/stars/supernovae/Hubble_SN2023ONO_v2_final.jpg?w=512&#038;h=452&#038;fit=clip",
-      "author": "",
-      "excerpt": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
-      "source": "NASA"
-    },
-    {
       "title": "Skynopy and Airbus Partner to Expand Ground Network",
       "link": "https://payloadspace.com/skynopy-and-airbus-partner-to-expand-ground-network/",
       "pubDate": "2026-12-16T13:00:00.000Z",
@@ -161,15 +206,6 @@
       "author": "Douglas Gorman",
       "excerpt": "The number of satellites in orbit is expected to balloon in the coming years, and the ground networks managing the connections to these fleets are growing to keep pace. The post Skynopy and Airbus Partner to Expand Ground Network appeared first on Payload.",
       "source": "Payload"
-    },
-    {
-      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-      "pubDate": "2026-12-16T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/11499.png?w=2042&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professi",
-      "source": "NASA"
     },
     {
       "title": "iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites",
@@ -514,15 +550,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "What Dueling NDAA Bills Mean for Space",
-      "link": "https://payloadspace.com/what-dueling-ndaa-bills-mean-for-space/",
-      "pubDate": "2026-12-10T13:00:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2025/06/IMG_5121-200x200.jpg",
-      "author": "Victoria Woodburn",
-      "excerpt": "The House and Senate each released text of the FY27 NDAA—providing an outlook on the future of the Space Force's big programs. The post What Dueling NDAA Bills Mean for Space appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "The most amazing space photos of 2026",
       "link": "https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
       "pubDate": "2026-12-10T12:00:00.000Z",
@@ -557,15 +584,6 @@
       "author": "SpaceNews Editor",
       "excerpt": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews.",
       "source": "SpaceNews"
-    },
-    {
-      "title": "Dark matter could be heating up stars at the centre of our galaxy",
-      "link": "https://www.newscientist.com/article/2603392-dark-matter-could-be-heating-up-stars-at-the-centre-of-our-galaxy/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-12-09T17:00:00.000Z",
-      "image": null,
-      "author": "Leah Crane",
-      "excerpt": "The stars that orbit close to our galaxy’s supermassive black hole lead perilous lives – and now they can add heating or cooling by dark matter to their list of dangers",
-      "source": "New Scientist"
     },
     {
       "title": "Dr. Hernandez-Baquero highlights acquisition speed, budget urgency at Spacepower Conference",
@@ -741,6 +759,33 @@
   ],
   "industryNews": [
     {
+      "title": "Lockheed Martin Awarded Contract for Guam Defense System Battle Management Suite Prototype",
+      "link": "https://news.lockheedmartin.com/2026-12-17-Lockheed-Martin-Awarded-Contract-for-Guam-Defense-System-Battle-Management-Suite-Prototype",
+      "pubDate": "2026-12-17T16:00:00.000Z",
+      "image": "https://news.lockheedmartin.com/file.php/184366/GDSBM-Award.jpg?thumbnail=144",
+      "author": "",
+      "excerpt": "",
+      "source": "Lockheed Martin"
+    },
+    {
+      "title": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
+      "link": "https://boeing.mediaroom.com/2026-12-17-UPS-Orders-20-Boeing-777-and-777-8-Freighters",
+      "pubDate": "2026-12-17T14:43:00.000Z",
+      "image": "https://mmx.prnewswire.com/media/MS2055700/12-15-26-Boeing-UPS-777F-and-777-8F.jpg?id=OA3136229&p=thumbnail",
+      "author": "",
+      "excerpt": "",
+      "source": "Boeing"
+    },
+    {
+      "title": "PAC-3 Edge™ Team Completes Seeker Compatibility Test, Advancing Future Interceptor Development",
+      "link": "https://news.lockheedmartin.com/2026-12-17-PAC-3-Edge-TM-Team-Completes-Seeker-Compatibility-Test,-Advancing-Future-Interceptor-Development",
+      "pubDate": "2026-12-17T14:00:00.000Z",
+      "image": "https://mmx.prnewswire.com/media/MS2055528/PAC3Edge.jpg?id=OA3135718&p=thumbnail",
+      "author": "",
+      "excerpt": "",
+      "source": "Lockheed Martin"
+    },
+    {
       "title": "Lockheed Martin Selected to Scale Next Generation Command and Control Capabilities for U.S. Army",
       "link": "https://news.lockheedmartin.com/2026-12-16-Lockheed-Martin-Continues-to-Scale-Next-Generation-Command-and-Control-Capabilities-for-U-S-Army",
       "pubDate": "2026-12-16T07:50:00.000Z",
@@ -802,97 +847,97 @@
       "author": "",
       "excerpt": "",
       "source": "Lockheed Martin"
-    },
-    {
-      "title": "Lockheed Martin and OpenAI Expand Collaboration to Accelerate Productivity and Support National Security ",
-      "link": "https://news.lockheedmartin.com/2026-12-10-Lockheed-Martin-and-OpenAI-Expand-Collaboration-to-Accelerate-Productivity-and-Support-National-Security",
-      "pubDate": "2026-12-10T14:00:00.000Z",
-      "image": "https://news.lockheedmartin.com/file.php/184332/OpenAI-partnership-900.jpg?thumbnail=144",
-      "author": "",
-      "excerpt": "This collaboration brings advanced AI into everyday work, alongside broader advancement on cybersecurity, software development and mission applications.",
-      "source": "Lockheed Martin"
-    },
-    {
-      "title": "Lockheed Martin Completes First Guided Flight Test for QuadStar® Missile",
-      "link": "https://news.lockheedmartin.com/Lockheed-Martin-Completes-First-Guided-Flight-Test-for-QuadStar-Missile",
-      "pubDate": "2026-12-10T14:00:00.000Z",
-      "image": "https://news.lockheedmartin.com/file.php/184325/QuadStar-900.jpg?thumbnail=144",
-      "author": "",
-      "excerpt": "Missile successfully hits target when launched from a Command Launch Assembly, completing a guided flight test.",
-      "source": "Lockheed Martin"
-    },
-    {
-      "title": "Archer Closes Acquisition of Boeing’s Wisk Aero, Insitu and SkyGrid Subsidiaries",
-      "link": "https://boeing.mediaroom.com/news-releases-statements?item=131741",
-      "pubDate": "2026-12-01T21:12:00.000Z",
-      "image": null,
-      "author": "",
-      "excerpt": "",
-      "source": "Boeing"
     }
   ],
   "nytNews": [
     {
-      "title": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-      "pubDate": "2026-12-17T12:51:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00dc-epstein-hfo-qzgw/00dc-epstein-hfo-qzgw-mediumSquareAt3X-v3.jpg",
-      "author": "Michael Gold and Chris Cameron",
-      "excerpt": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Nvidia’s Secretive, High-Pressure Influence Campaign Reshaped A.I. Rules",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
-      "pubDate": "2026-12-17T12:45:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/00dc-nvidia-lobbying-1-mpzj/00dc-nvidia-lobbying-1-mpzj-mediumSquareAt3X.jpg",
-      "author": "Eric Lipton, David Yaffe-Bellany, Tripp Mickle, Stuart A. Thompson, Ana Swanson and Cecilia Kang",
-      "excerpt": "Jensen Huang’s affair with a woman linked to Chinese intelligence is only part of the story. An intense lobbying campaign by Nvidia led to major shifts in Trump administration export control policies.",
+      "title": "Immigration in Outright Decline, for First Time Since 1930s",
+      "link": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
+      "pubDate": "2026-12-17T18:18:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-census-zcfh/17nat-census-zcfh-mediumSquareAt3X.jpg",
+      "author": "Sabrina Tavernise and Jeff Adelson",
+      "excerpt": "More people left the country than arrived in the last year, according to the U.S. Census Bureau.",
       "source": "NYT"
     },
     {
       "title": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
       "link": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-      "pubDate": "2026-12-17T12:43:48.000Z",
+      "pubDate": "2026-12-17T17:53:11.000Z",
       "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17uk-burnham-vplc/17uk-burnham-vplc-mediumSquareAt3X.jpg",
       "author": "Michael D. Shear and Stephen Castle",
       "excerpt": "Prime Minister Andy Burnham unveiled a proposal to abolish the centuries-old unelected chamber as part of a 10-year plan for the country.",
       "source": "NYT"
     },
     {
-      "title": "TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’",
-      "link": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
-      "pubDate": "2026-12-17T12:33:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-eu-tiktok-01-lkhw/17biz-eu-tiktok-01-lkhw-mediumSquareAt3X.jpg",
-      "author": "Jeanna Smialek and Koba Ryckewaert",
-      "excerpt": "The European Union said that the social media company had neglected the “harmful impact” of its app, especially on young people.",
+      "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
+      "link": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
+      "pubDate": "2026-12-17T17:33:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17SCI-ANTHROPIC-CONJECTURES-gltm/17SCI-ANTHROPIC-CONJECTURES-gltm-mediumSquareAt3X.jpg",
+      "author": "Cade Metz and Carolyn Y. Johnson",
+      "excerpt": "The company is inviting scientists to explore these “conjectures” proposed by its Claude model — and potentially prove them, through research and experimentation.",
       "source": "NYT"
     },
     {
-      "title": "Josh Hawley: Republicans Need to Change Course",
-      "link": "https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html",
-      "pubDate": "2026-12-17T12:13:36.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/opinion/17hawley/17hawley-mediumSquareAt3X.jpg",
-      "author": "Josh Hawley",
-      "excerpt": "If Republicans don’t recalibrate our priorities, we’ll have no path to regaining the majority.",
+      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+      "pubDate": "2026-12-17T17:33:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17ukraine-zelensky-01-chqb/17ukraine-zelensky-01-chqb-mediumSquareAt3X.jpg",
+      "author": "Siobhán O’Grady",
+      "excerpt": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
       "source": "NYT"
     },
     {
       "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
       "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-      "pubDate": "2026-12-17T12:09:36.000Z",
+      "pubDate": "2026-12-17T17:17:26.000Z",
       "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-Iran-gold-surveillance-02-hfjv/17int-Iran-gold-surveillance-02-hfjv-mediumSquareAt3X.jpg",
       "author": "Jo Becker, Yeganeh Torbati, Justin Scheck and James O’Toole",
       "excerpt": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
       "source": "NYT"
     },
     {
-      "title": "What to Know About Trump’s Epstein Files Veto and a Possible Override",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
-      "pubDate": "2026-12-17T12:09:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-epstein-veto-jhzg/17xp-epstein-veto-jhzg-mediumSquareAt3X.jpg",
-      "author": "Dan Watson",
-      "excerpt": "President Trump’s move to block the release of more files on the sex offender Jeffrey Epstein prompted a bipartisan backlash. The House planned a vote Thursday morning on overriding the veto.",
+      "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+      "pubDate": "2026-12-17T17:09:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg",
+      "author": "Stephen Castle",
+      "excerpt": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
+      "source": "NYT"
+    },
+    {
+      "title": "NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries",
+      "link": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
+      "pubDate": "2026-12-17T16:39:54.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-amazon-kpcm/17met-amazon-kpcm-mediumSquareAt3X.jpg",
+      "author": "Emma G. Fitzsimmons and Sally Goldenberg",
+      "excerpt": "The City Council is expected to approve a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that would regulate the company’s delivery practices.",
+      "source": "NYT"
+    },
+    {
+      "title": "Josh Hawley: Republicans Need to Change Course",
+      "link": "https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html",
+      "pubDate": "2026-12-17T15:39:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/opinion/17hawley/17hawley-mediumSquareAt3X.jpg",
+      "author": "Josh Hawley",
+      "excerpt": "If Republicans don’t recalibrate our priorities, we’ll have no path to regaining the majority.",
+      "source": "NYT"
+    },
+    {
+      "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
+      "pubDate": "2026-12-17T15:00:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-sabotage-pcjm/17dc-sabotage-pcjm-mediumSquareAt3X.jpg",
+      "author": "Julian E. Barnes",
+      "excerpt": "A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
+      "source": "NYT"
+    },
+    {
+      "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
+      "link": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
+      "pubDate": "2026-12-17T12:10:27.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-sf-apartment-hunter-01-chkq/17nat-sf-apartment-hunter-01-chkq-mediumSquareAt3X.jpg",
+      "author": "Heather Knight",
+      "excerpt": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
       "source": "NYT"
     },
     {
@@ -905,57 +950,12 @@
       "source": "NYT"
     },
     {
-      "title": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-      "pubDate": "2026-12-17T10:08:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-iran-gold-surveillance-fcbz/17int-iran-gold-surveillance-fcbz-mediumSquareAt3X.jpg",
-      "author": "Jo Becker",
-      "excerpt": "Post-9/11 security tools were designed to detect transactions to terrorists and blacklisted governments. But the program is not built to track gold.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
-      "pubDate": "2026-12-17T10:04:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-doj-voter-fraud-hunt-zvgb/17pol-doj-voter-fraud-hunt-zvgb-mediumSquareAt3X.jpg",
-      "author": "Nick Corasaniti",
-      "excerpt": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.",
-      "source": "NYT"
-    },
-    {
-      "title": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
-      "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
-      "pubDate": "2026-12-17T10:04:18.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-commerce--01-tkqf/17dc-lutnick-commerce--01-tkqf-mediumSquareAt3X.jpg",
-      "author": "Ana Swanson",
-      "excerpt": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
-      "source": "NYT"
-    },
-    {
-      "title": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
-      "link": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
-      "pubDate": "2026-12-17T10:03:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-export-controls--01-wjfz/17biz-export-controls--01-wjfz-mediumSquareAt3X.jpg",
-      "author": "Aaron Krolik",
-      "excerpt": "The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.",
-      "source": "NYT"
-    },
-    {
-      "title": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
-      "link": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
-      "pubDate": "2026-12-17T10:02:32.000Z",
-      "image": null,
-      "author": "Emily Anthes",
-      "excerpt": "Once rescued from a lab, the 35-year-old chimp developed a serious heart rhythm disorder earlier this year. “He hasn’t skipped a beat,” a veterinarian said.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
-      "pubDate": "2026-12-17T08:37:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-veto-reaction-cgqk/17xp-veto-reaction-cgqk-mediumSquareAt3X.jpg",
-      "author": "Yan Zhuang",
-      "excerpt": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
+      "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
+      "link": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
+      "pubDate": "2026-12-17T10:04:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-12-16-amazon-nyc-promo-index/2026-12-16-amazon-nyc-promo-index-mediumSquareAt3X-v10.png",
+      "author": "Keith Collins, Peter Eavis and Emma G. Fitzsimmons",
+      "excerpt": "A City Council vote on Thursday could force Amazon to change its relationships with the firms that use vans and e-cargo bikes to deliver its packages.",
       "source": "NYT"
     },
     {
@@ -965,69 +965,6 @@
       "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-packer-lawsuit-top-01-thfj/16met-packer-lawsuit-top-01-thfj-mediumSquareAt3X-v2.jpg",
       "author": "Katherine Rosman",
       "excerpt": "Parents of a former Packer Collegiate Institute student say their son, who died of a drug overdose at 27, had told friends he’d been sexually assaulted in the eighth grade.",
-      "source": "NYT"
-    },
-    {
-      "title": "Congress Clears Veterans Bill After Bitter Funding Fight",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/congress-veterans-bill.html",
-      "pubDate": "2026-12-17T07:40:31.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-veterans-mvhq/16dc-veterans-mvhq-mediumSquareAt3X.jpg",
-      "author": "Olivia Diaz",
-      "excerpt": "Legislation giving combat-injured veterans their full retirement pay passed the House after lawmakers brokered a bipartisan deal.",
-      "source": "NYT"
-    },
-    {
-      "title": "Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
-      "pubDate": "2026-12-17T07:37:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-rotor-vjwh/16dc-rotor-vjwh-mediumSquareAt3X.jpg",
-      "author": "Karoun Demirjian",
-      "excerpt": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.",
-      "source": "NYT"
-    },
-    {
-      "title": "House Rejects Defense Bill and Reaches Deal on FISA Extension",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/house-defense-bill-senate-iran.html",
-      "pubDate": "2026-12-17T07:34:00.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16dc-defensebill-ztck/16dc-defensebill-ztck-mediumSquareAt3X.jpg",
-      "author": "Robert Jimison",
-      "excerpt": "It was the latest setback for the annual defense policy bill, even as House leaders reached a last-minute compromise on an extension for a surveillance law.",
-      "source": "NYT"
-    },
-    {
-      "title": "Late Night Can’t Keep Up With Jensen Huang’s Foreign Affairs",
-      "link": "https://www.nytimes.com/2026/12/17/arts/television/late-night-jensen-huang-foreign.html",
-      "pubDate": "2026-12-17T06:58:11.000Z",
-      "image": null,
-      "author": "Trish Bendix",
-      "excerpt": "The Nvidia C.E.O. came in for more ribbing after he admitted to more dalliances with foreigners.",
-      "source": "NYT"
-    },
-    {
-      "title": "Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death",
-      "link": "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html",
-      "pubDate": "2026-12-17T04:50:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-indictments-subway1-ghpb/16met-indictments-subway1-ghpb-mediumSquareAt3X-v2.jpg",
-      "author": "Santul Nerkar, Hurubie Meko and Andrea Barnes",
-      "excerpt": "Police Commissioner Jessica Tisch, along with federal officials, announced the charges on Wednesday amid growing concerns about safety in the subway system.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Democrats’ Midterm Wave Was Even Bigger Than It Appeared",
-      "link": "https://www.nytimes.com/2026/12/16/upshot/democrats-midterm-wave-trump.html",
-      "pubDate": "2026-12-17T03:02:19.000Z",
-      "image": null,
-      "author": "Nate Cohn",
-      "excerpt": "By one measure, it was the biggest wave on record, and it burst the assumption that close elections are inevitable because of a divided nation.",
-      "source": "NYT"
-    },
-    {
-      "title": "NYPD to Deploy 200 Additional Officers in Subway, Addressing Fears After Jacky Liang’s Killing",
-      "link": "https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html",
-      "pubDate": "2026-12-16T21:22:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/16met-nypd-subway-tzmw/16met-nypd-subway-tzmw-mediumSquareAt3X.jpg",
-      "author": "Maia Coleman and Andrea Barnes",
-      "excerpt": "The announcement follows renewed fears about safety in the subway after several fatal attacks.",
       "source": "NYT"
     }
   ]
