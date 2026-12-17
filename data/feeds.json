@@ -1,6 +1,42 @@
 {
   "spaceNews": [
     {
+      "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+      "link": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
+      "pubDate": "2026-12-17T22:42:01.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
+      "author": "Will Robinson-Smith",
+      "excerpt": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036 UTC).",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "pubDate": "2026-12-17T22:05:52.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&#038;h=1024&#038;fit=clip",
+      "author": "",
+      "excerpt": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been m",
+      "source": "NASA"
+    },
+    {
+      "title": "Japan’s moon lander has found a rock from the lunar mantle for the first time",
+      "link": "https://www.newscientist.com/article/2605109-japans-moon-lander-has-found-a-rock-from-the-lunar-mantle-for-the-first-time/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2026-12-17T19:00:00.000Z",
+      "image": "https://www.newscientist.com/wp-content/uploads/2025/06/16102049/launchpad_2025_ed_newsletter_landingtiles_2400px4.jpg?w=600&amp;h=450&amp;crop=1",
+      "author": "Leah Crane",
+      "excerpt": "Rocks that originated deep within the moon have eluded us for decades, but Japan’s SLIM has finally found one – and along with it, hints at the moon’s past",
+      "source": "New Scientist"
+    },
+    {
+      "title": "Using space to fix the weather forecast with Rei Goffer",
+      "link": "https://spacenews.com/using-space-to-fix-the-weather-forecast-with-rei-goffer/",
+      "pubDate": "2026-12-17T18:31:12.000Z",
+      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-podcast-tomorrow-io-2000-1500.jpg?fit=1024%2C768&amp;ssl=1",
+      "author": "SpaceNews Editor",
+      "excerpt": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews.",
+      "source": "SpaceNews"
+    },
+    {
       "title": "Northern Coalsack Nebula",
       "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
       "pubDate": "2026-12-17T17:13:58.000Z",
@@ -188,15 +224,6 @@
       "author": "SpaceNews Brand Studio",
       "excerpt": "For generations, Purdue University has helped educate and train the professionals at the heart of America’s space program. The post The Space Industry’s Next Giant Leap Starts at Purdue appeared first on SpaceNews.",
       "source": "SpaceNews"
-    },
-    {
-      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-      "pubDate": "2026-12-16T13:16:11.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/s26-015-micah-jones.jpg?w=2048",
-      "author": "Bo Black",
-      "excerpt": "What does a highly specialized plumber for rockets look like? Meet Micah Jones. He will humbly tell you he, “puts tubing and components together to make things work” at NASA’s Stennis Space Center near Bay St. Louis, Mississippi. For nearly three decades, he has helped build and maintain complex systems, component tubi",
-      "source": "NASA"
     },
     {
       "title": "Skynopy and Airbus Partner to Expand Ground Network",
@@ -550,15 +577,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "The most amazing space photos of 2026",
-      "link": "https://www.newscientist.com/article/2601796-the-most-amazing-space-photos-of-2026/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-12-10T12:00:00.000Z",
-      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322655690.jpg",
-      "author": "Sophie Berdugo",
-      "excerpt": "A view of Earth setting behind the moon, a dazzling solar eclipse and a stunning close-up of the sun are some of the year's photographic highlights from astronomy",
-      "source": "New Scientist"
-    },
-    {
       "title": "SpaceX launches classified payload for the National Reconnaissance Office",
       "link": "https://spaceflightnow.com/2026/12/10/live-coverage-spacex-to-launch-classified-payload-for-the-national-reconnaissance-office-2/",
       "pubDate": "2026-12-10T02:03:43.000Z",
@@ -712,15 +730,6 @@
       "source": "Space Force"
     },
     {
-      "title": "SpaceX launches intelligence-gathering satellites for the NRO",
-      "link": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/",
-      "pubDate": "2026-12-05T18:44:12.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261205_NROL-132_liftoff.jpeg",
-      "author": "Will Robinson-Smith",
-      "excerpt": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
-      "source": "Spaceflight Now"
-    },
-    {
       "title": "AFAS offers free GED program for spouses, children",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4668520/afas-offers-free-ged-program-for-spouses-children/",
       "pubDate": "2026-12-04T14:00:00.000Z",
@@ -771,7 +780,7 @@
       "title": "UPS Orders 20 Boeing 777 and 777-8 Freighters",
       "link": "https://boeing.mediaroom.com/2026-12-17-UPS-Orders-20-Boeing-777-and-777-8-Freighters",
       "pubDate": "2026-12-17T14:43:00.000Z",
-      "image": "https://mmx.prnewswire.com/media/MS2055700/12-15-26-Boeing-UPS-777F-and-777-8F.jpg?id=OA3136229&p=thumbnail",
+      "image": "https://boeing.mediaroom.com/image/330558_UPS_777F_7778_genC_947721272_MR_0726_800px.jpg",
       "author": "",
       "excerpt": "",
       "source": "Boeing"
@@ -851,6 +860,114 @@
   ],
   "nytNews": [
     {
+      "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
+      "pubDate": "2026-12-17T22:37:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-trump-epstein-bvqg/17dc-trump-epstein-bvqg-mediumSquareAt3X.jpg",
+      "author": "Luke Broadwater",
+      "excerpt": "Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.",
+      "source": "NYT"
+    },
+    {
+      "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+      "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+      "pubDate": "2026-12-17T21:59:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
+      "author": "Ana Swanson",
+      "excerpt": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
+      "source": "NYT"
+    },
+    {
+      "title": "NYC Approves Bill Aimed at Regulating Amazon Deliveries",
+      "link": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
+      "pubDate": "2026-12-17T21:55:34.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-amazon-kpcm/17met-amazon-kpcm-mediumSquareAt3X.jpg",
+      "author": "Emma G. Fitzsimmons and Sally Goldenberg",
+      "excerpt": "The City Council approved a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that will regulate the company’s delivery practices.",
+      "source": "NYT"
+    },
+    {
+      "title": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
+      "link": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
+      "pubDate": "2026-12-17T21:55:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-arkansas-gjkt/00nat-arkansas-gjkt-mediumSquareAt3X.jpg",
+      "author": "Alan Blinder",
+      "excerpt": "The son of the chief justice, Karen R. Baker, had potentially benefited in a bar exam rigging scheme that has rocked the state’s legal system.",
+      "source": "NYT"
+    },
+    {
+      "title": "Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack",
+      "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html",
+      "pubDate": "2026-12-17T21:41:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-subway-hearing-01-tpwl/17met-subway-hearing-01-tpwl-mediumSquareAt3X.jpg",
+      "author": "Miles G. Cohen, Nate Schweber and Chelsia Rose Marcius",
+      "excerpt": "The girl was held in detention after her arrest in connection with the assault on Liang Jiecai. She faces a fact-finding hearing, the equivalent of a trial, in family court at a later date.",
+      "source": "NYT"
+    },
+    {
+      "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
+      "link": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
+      "pubDate": "2026-12-17T21:24:03.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
+      "author": "Ana Swanson",
+      "excerpt": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.",
+      "source": "NYT"
+    },
+    {
+      "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
+      "link": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+      "pubDate": "2026-12-17T20:57:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg",
+      "author": "Stephen Castle",
+      "excerpt": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
+      "source": "NYT"
+    },
+    {
+      "title": "America’s Population Is Shrinking. What Happens Next?",
+      "link": "https://www.nytimes.com/2026/12/17/opinion/population-census-america.html",
+      "pubDate": "2026-12-17T20:39:05.000Z",
+      "image": null,
+      "author": "Ezekiel Kweku",
+      "excerpt": "What does this mean for a country premised on constant expansion?",
+      "source": "NYT"
+    },
+    {
+      "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
+      "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
+      "pubDate": "2026-12-17T20:24:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg",
+      "author": "David McCabe, Natasha Singer and Dana Goldstein",
+      "excerpt": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+      "source": "NYT"
+    },
+    {
+      "title": "Five Takeaways From the Census Report Showing a Historic Decline in U.S. Immigration",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/immigration-decline-united-states.html",
+      "pubDate": "2026-12-17T20:19:51.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/nat-census-wwk-zpkm/nat-census-wwk-zpkm-mediumSquareAt3X.jpg",
+      "author": "Sabrina Tavernise and Jeff Adelson",
+      "excerpt": "For the first time since the 1930s, more people have left the United States than arrived. And 26 states experienced a net loss in immigration.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
+      "link": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
+      "pubDate": "2026-12-17T20:02:39.000Z",
+      "image": null,
+      "author": "The New York Times",
+      "excerpt": "Here is what we know about the sexual predator whose secrets spurred an international reckoning over money, power and complicity. Check back for updates.",
+      "source": "NYT"
+    },
+    {
+      "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
+      "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+      "pubDate": "2026-12-17T19:22:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg",
+      "author": "Alan Rappeport",
+      "excerpt": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+      "source": "NYT"
+    },
+    {
       "title": "Immigration in Outright Decline, for First Time Since 1930s",
       "link": "https://www.nytimes.com/2026/12/17/us/census-us-population.html",
       "pubDate": "2026-12-17T18:18:23.000Z",
@@ -887,42 +1004,6 @@
       "source": "NYT"
     },
     {
-      "title": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
-      "link": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
-      "pubDate": "2026-12-17T17:17:26.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-Iran-gold-surveillance-02-hfjv/17int-Iran-gold-surveillance-02-hfjv-mediumSquareAt3X.jpg",
-      "author": "Jo Becker, Yeganeh Torbati, Justin Scheck and James O’Toole",
-      "excerpt": "Gold is a financial lifeline for Tehran. Iran’s central bank, military financiers and companies tied to the supreme leader import the precious metal in bulk.",
-      "source": "NYT"
-    },
-    {
-      "title": "What Is the UK’s House of Lords and Why Does Burnham Want to Abolish It?",
-      "link": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
-      "pubDate": "2026-12-17T17:09:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17UK-lords-explainer-wfhj/17UK-lords-explainer-wfhj-mediumSquareAt3X.jpg",
-      "author": "Stephen Castle",
-      "excerpt": "Prime Minister Andy Burnham’s plan to abolish the Lords and replace it with an elected British senate would represent a profound shift, likely to face robust opposition.",
-      "source": "NYT"
-    },
-    {
-      "title": "NYC Is Set to Approve Changes Aimed at Regulating Amazon Deliveries",
-      "link": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-      "pubDate": "2026-12-17T16:39:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-amazon-kpcm/17met-amazon-kpcm-mediumSquareAt3X.jpg",
-      "author": "Emma G. Fitzsimmons and Sally Goldenberg",
-      "excerpt": "The City Council is expected to approve a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that would regulate the company’s delivery practices.",
-      "source": "NYT"
-    },
-    {
-      "title": "Josh Hawley: Republicans Need to Change Course",
-      "link": "https://www.nytimes.com/2026/12/17/opinion/josh-hawley-republicans-congress.html",
-      "pubDate": "2026-12-17T15:39:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/opinion/17hawley/17hawley-mediumSquareAt3X.jpg",
-      "author": "Josh Hawley",
-      "excerpt": "If Republicans don’t recalibrate our priorities, we’ll have no path to regaining the majority.",
-      "source": "NYT"
-    },
-    {
       "title": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
       "pubDate": "2026-12-17T15:00:04.000Z",
@@ -934,19 +1015,10 @@
     {
       "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
       "link": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
-      "pubDate": "2026-12-17T12:10:27.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-sf-apartment-hunter-01-chkq/17nat-sf-apartment-hunter-01-chkq-mediumSquareAt3X.jpg",
+      "pubDate": "2026-12-17T12:10:28.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-sf-apartment-hunter-01-chkq/17nat-sf-apartment-hunter-01-chkq-mediumSquareAt3X-v2.jpg",
       "author": "Heather Knight",
       "excerpt": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
-      "source": "NYT"
-    },
-    {
-      "title": "Behind the Blockade",
-      "link": "https://www.nytimes.com/2026/12/17/briefing/cuba-in-crisis.html",
-      "pubDate": "2026-12-17T11:48:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/07/27/multimedia/17themorning-int-cuba-depend-6-copy/17themorning-int-cuba-depend-6-copy-mediumSquareAt3X.jpg",
-      "author": "Sam Sifton",
-      "excerpt": "We look at the dire situation in Cuba.",
       "source": "NYT"
     },
     {
