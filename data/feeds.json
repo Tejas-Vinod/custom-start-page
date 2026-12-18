@@ -1,6 +1,105 @@
 {
   "spaceNews": [
     {
+      "title": "NASA Takes Quantum Communications to Skies",
+      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+      "pubDate": "2026-12-18T19:22:10.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06732.jpg?w=2048",
+      "author": "Diana Fitzgerald",
+      "excerpt": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward inco",
+      "source": "NASA"
+    },
+    {
+      "title": "Space Station Festivities",
+      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "pubDate": "2026-12-18T17:10:13.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg?w=2048",
+      "author": "HQ Web Team",
+      "excerpt": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
+      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+      "pubDate": "2026-12-18T16:56:28.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecra",
+      "source": "NASA"
+    },
+    {
+      "title": "LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’",
+      "link": "https://payloadspace.com/life-excerpt-isaacman-is-not-here-to-burn-it-all-down/",
+      "pubDate": "2026-12-18T16:11:42.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/03/55165944221_60d35d49b5_k-200x200.jpg",
+      "author": "Jacqueline Feldscher",
+      "excerpt": "In June, Payload Managing Editor Jacqueline Feldscher shadowed NASA Administrator Jared Isaacman for a day to learn more about his mission selling Artemis and the next era of human space exploration to the American people. The post LIFE Excerpt: Isaacman is ‘Not Here to Burn it All Down’ appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "EIC: Earth Science Technology Office",
+      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "pubDate": "2026-12-18T16:00:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&#038;h=150&#038;fit=clip",
+      "author": "",
+      "excerpt": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts ",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "pubDate": "2026-12-18T15:42:24.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
+      "author": "Loura Hall",
+      "excerpt": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase p",
+      "source": "NASA"
+    },
+    {
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "pubDate": "2026-12-18T15:27:54.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
+      "author": "Loura Hall",
+      "excerpt": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-",
+      "source": "NASA"
+    },
+    {
+      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
+      "pubDate": "2026-12-18T15:26:35.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820",
+      "author": "Loura Hall",
+      "excerpt": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions ",
+      "source": "NASA"
+    },
+    {
+      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
+      "pubDate": "2026-12-18T15:23:15.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898",
+      "author": "Loura Hall",
+      "excerpt": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science wi",
+      "source": "NASA"
+    },
+    {
+      "title": "LEAP: Legged Exploration Across the Plume",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/",
+      "pubDate": "2026-12-18T15:22:51.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-yim.png?w=1317",
+      "author": "Loura Hall",
+      "excerpt": "Justin YimUniversity of Illinois, Urbana-Champaign This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for",
+      "source": "NASA"
+    },
+    {
+      "title": "A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/",
+      "pubDate": "2026-12-18T15:22:33.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-sprenger.png?w=991",
+      "author": "Loura Hall",
+      "excerpt": "Ryan SprengerFauna Bio Inc. The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissu",
+      "source": "NASA"
+    },
+    {
       "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
       "link": "https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/",
       "pubDate": "2026-12-18T13:03:30.000Z",
@@ -8,15 +107,6 @@
       "author": "Jacqueline Feldscher",
       "excerpt": "“At every turn, NTIA has moved the goalposts to favor SpaceX—by rewriting the rules, delaying the program, and most recently, coercing states into meeting the demands of one company,” the letter says. The post Democrats Question SpaceX Favoritism in Rural Broadband Program appeared first on Payload.",
       "source": "Payload"
-    },
-    {
-      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
-      "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
-      "pubDate": "2026-12-18T13:00:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280&#038;h=620&#038;fit=clip",
-      "author": "",
-      "excerpt": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Pop",
-      "source": "NASA"
     },
     {
       "title": "ESA Ends 2026 on a Path to Independence",
@@ -28,15 +118,6 @@
       "source": "Payload"
     },
     {
-      "title": "Perseverance Update: The Martian Graffiti Artist",
-      "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-      "pubDate": "2026-12-18T06:12:30.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&#038;h=1086&#038;fit=clip",
-      "author": "",
-      "excerpt": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater i",
-      "source": "NASA"
-    },
-    {
       "title": "The Sky This Week from December 18 to 25: The winter solstice",
       "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/",
       "pubDate": "2026-12-18T06:00:00.000Z",
@@ -44,24 +125,6 @@
       "author": "Alison Klesman",
       "excerpt": "Friday, December 18The Moon passes 7° north of Saturn at 5 A.M. EST. You can catch them together in the early evening sky, high in the south, with the Moon in central Pisces and naked-eye Saturn to its lower right, just over the celestial border in Cetus. Later tonight, look east for the sky’s brightestContinue reading",
       "source": "Astronomy Magazine"
-    },
-    {
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-      "pubDate": "2026-12-18T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&#038;h=1800&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
-      "source": "NASA"
-    },
-    {
-      "title": "A Gold View of the Blue Planet",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-      "pubDate": "2026-12-18T05:01:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&#038;h=1998&#038;fit=clip",
-      "author": "",
-      "excerpt": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
-      "source": "NASA"
     },
     {
       "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
@@ -82,15 +145,6 @@
       "source": "Payload"
     },
     {
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "pubDate": "2026-12-17T23:11:51.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/moon-base-artists-concept.jpg?w=1936",
-      "author": "Jennifer M. Dooren",
-      "excerpt": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a.m. EST on Monday, Dec. 21, live from the agency’s Johnson Space Center in Houston. As NASA prepares to send Artemis astronauts to live and work on the Moon Base, humanity’s first permanent lunar outpost,",
-      "source": "NASA"
-    },
-    {
       "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
       "link": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
       "pubDate": "2026-12-17T22:42:01.000Z",
@@ -98,15 +152,6 @@
       "author": "Will Robinson-Smith",
       "excerpt": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is delayed to an undetermined date and time.",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-      "pubDate": "2026-12-17T22:05:52.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05102_opgs_edr_ncam_NRB_850439415EDR_F1271026NCAM00200M_.jpg?w=1024&#038;h=1024&#038;fit=clip",
-      "author": "",
-      "excerpt": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter. Odyssey had its own very productive 25-year science mission, of course, so it had been m",
-      "source": "NASA"
     },
     {
       "title": "Japan’s moon lander has found a rock from the lunar mantle for the first time",
@@ -125,24 +170,6 @@
       "author": "SpaceNews Editor",
       "excerpt": "In this episode, SpaceNews’ Jason Rainbow interviews Rei Goffer, co-founder and chief strategy officer at the space-enabled weather forecasting company Tomorrow.io. They talk about AI’s role in forecasting chaotic weather […] The post Using space to fix the weather forecast with Rei Goffer appeared first on SpaceNews.",
       "source": "SpaceNews"
-    },
-    {
-      "title": "Northern Coalsack Nebula",
-      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-      "pubDate": "2026-12-17T17:13:58.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg?w=2048",
-      "author": "HQ Web Team",
-      "excerpt": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the r",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "pubDate": "2026-12-17T16:52:46.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/08/architecture-illustrations-lunar-objectives-triptych.png?w=1536",
-      "author": "Rachel H. Kraft",
-      "excerpt": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surfa",
-      "source": "NASA"
     },
     {
       "title": "Spirit Electronics Aligns with ForwardEdge ASIC to Strengthen Its Domestic Semiconductor Ecosystem",
@@ -188,24 +215,6 @@
       "author": "Leah Crane",
       "excerpt": "Starting in May of 2026, the US government began releasing huge batches of internal documents on possible alien sightings",
       "source": "New Scientist"
-    },
-    {
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "pubDate": "2026-12-17T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Nogales_Geminidas.jpeg?w=2048&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
-      "source": "NASA"
-    },
-    {
-      "title": "Terra’s Parting Shot",
-      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "pubDate": "2026-12-17T05:00:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg",
-      "author": "",
-      "excerpt": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "source": "NASA"
     },
     {
       "title": "Space Force growth plan prioritizes selective talent and resilient infrastructure",
@@ -395,15 +404,6 @@
       "author": "Houston Harwood",
       "excerpt": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "NASA Eyes Northrop Kick Stage for Artemis Moon Landings",
-      "link": "https://payloadspace.com/nasa-eyes-northrop-kick-stage-for-artemis-moon-landings/",
-      "pubDate": "2026-12-14T02:33:29.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/Screenshot-2026-12-13-at-8.30.16-PM-200x200.png",
-      "author": "Victoria Woodburn",
-      "excerpt": "NASA announced plans to work with Northrop Grumman on a kick stage that would give Orion an extra push into low lunar orbit on future Artemis missions. The post NASA Eyes Northrop Kick Stage for Artemis Moon Landings appeared first on Payload.",
-      "source": "Payload"
     },
     {
       "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
@@ -667,15 +667,6 @@
       "source": "Astronomy Magazine"
     },
     {
-      "title": "Craft Prospect builds the foundations of Smart, Secure, Space",
-      "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
-      "pubDate": "2026-12-08T16:09:19.000Z",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/White-CPL-Logo-2000-x-2000-px.png?fit=1024%2C1024&amp;ssl=1",
-      "author": "Craft Prospect",
-      "excerpt": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […] The post Craft Prospect builds the foundations of Smart, Secure, Space appeared first ",
-      "source": "SpaceNews"
-    },
-    {
       "title": "How to build a travel astroimaging rig",
       "link": "https://www.astronomy.com/observing/how-to-build-a-travel-astroimaging-rig/",
       "pubDate": "2026-12-08T14:00:00.000Z",
@@ -860,39 +851,111 @@
   ],
   "nytNews": [
     {
-      "title": "Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+      "title": "Live Updates: Family and Officials Proclaim ‘We Are Jacky’ at Liang’s Funeral",
+      "link": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
+      "pubDate": "2026-12-18T19:28:40.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18live-subway-promo-2pm-new-ztfw/18live-subway-promo-2pm-new-ztfw-mediumSquareAt3X.jpg",
+      "author": "The New York Times",
+      "excerpt": "Crowds came out to mourn Liang Jiecai, a chef who was fatally beaten in the subway platform last month. “I am so heartbroken that his devotion to New York City was repaid with such cruelty,” said Mayor Zohran Mamdani.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+      "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+      "pubDate": "2026-12-18T19:24:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
+      "author": "Amy Qin",
+      "excerpt": "Organizers hoped for 30 rallies to call for justice in the killing of Mr. Liang, a Chinese immigrant chef. They got more than 100, all over the country.",
+      "source": "NYT"
+    },
+    {
+      "title": "Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break",
+      "link": "https://www.nytimes.com/2026/12/18/nyregion/sinkhole-brooklyn-evacuations-water-main-break.html",
+      "pubDate": "2026-12-18T19:20:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/lens/SINK-HOLE-01/SINK-HOLE-01-mediumSquareAt3X.jpg",
+      "author": "Claire Fahy",
+      "excerpt": "The sinkhole opened up after a water main break around 3 a.m. Friday in Sunset Park.",
+      "source": "NYT"
+    },
+    {
+      "title": "Nice Sweater. Horrifying Backstory.",
+      "link": "https://www.nytimes.com/2026/12/18/opinion/christmas-gifts-fashion-sweatshops-bangladesh.html",
+      "pubDate": "2026-12-18T18:23:44.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/opinion/18thomas-illo/18thomas-illo-mediumSquareAt3X.jpg",
+      "author": "Dana Thomas",
+      "excerpt": "A story that starts half a world away is closer than it seems.",
+      "source": "NYT"
+    },
+    {
+      "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+      "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+      "pubDate": "2026-12-18T17:43:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
+      "author": "Michael S. Schmidt and Tripp Mickle",
+      "excerpt": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+      "source": "NYT"
+    },
+    {
+      "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+      "pubDate": "2026-12-18T16:34:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-lords-01-bmjt/18int-uk-lords-01-bmjt-mediumSquareAt3X-v2.jpg",
+      "author": "Michael D. Shear",
+      "excerpt": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
+      "source": "NYT"
+    },
+    {
+      "title": "Jacky Liang’s Immigrant Story Resonates for Funeral Mourners",
+      "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-jiecai-funeral-crowd.html",
+      "pubDate": "2026-12-18T16:26:21.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18subway-funeral-voices-01-dhef/18met-subway-funeral-promo-930am-ET-fwpz-mediumSquareAt3X.jpg",
+      "author": "Viola Zhou, Andrea Barnes, Miles G. Cohen and Amy Qin",
+      "excerpt": "The Chinese chef’s funeral drew a diverse crowd, a reflection of the anger and grief that have followed his death.",
+      "source": "NYT"
+    },
+    {
+      "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
+      "pubDate": "2026-12-18T16:21:49.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-France-Marriage-01-zmwv/18int-France-Marriage-01-zmwv-mediumSquareAt3X.jpg",
+      "author": "Mark Landler",
+      "excerpt": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?",
+      "link": "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html",
+      "pubDate": "2026-12-18T15:46:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/Michelin-inspectors-cover1-mwzb/Michelin-inspectors-cover1-mwzb-mediumSquareAt3X.jpg",
+      "author": "Brett Anderson",
+      "excerpt": "Chefs and owners have long wondered about the guide’s secret practices. Former employees shed some light.",
+      "source": "NYT"
+    },
+    {
+      "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
+      "pubDate": "2026-12-18T15:46:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-fqgj/18dc-cong-fqgj-mediumSquareAt3X.jpg",
+      "author": "Catie Edmondson",
+      "excerpt": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
+      "source": "NYT"
+    },
+    {
+      "title": "Five Stunning Prices Approved by Medical Arbitrators",
+      "link": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
+      "pubDate": "2026-12-18T15:38:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-arbitrators-sidebar-khwq/00dc-arbitrators-sidebar-khwq-mediumSquareAt3X.jpg",
+      "author": "Margot Sanger-Katz, Sarah Kliff and Alicia Parlapiano",
+      "excerpt": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
+      "source": "NYT"
+    },
+    {
+      "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
       "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-      "pubDate": "2026-12-18T14:58:37.000Z",
+      "pubDate": "2026-12-18T15:35:20.000Z",
       "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
       "author": "Claire Brown, Catrin Einhorn and Carl Zimmer",
       "excerpt": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
-      "source": "NYT"
-    },
-    {
-      "title": "Live Updates: Mamdani and Hochul to Speak at Liang Jiecai’s Funeral",
-      "link": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
-      "pubDate": "2026-12-18T14:50:22.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-subway-funeral-promo-930am-ET-fwpz/18met-subway-funeral-promo-930am-ET-fwpz-mediumSquareAt3X.jpg",
-      "author": "The New York Times",
-      "excerpt": "Crowds are turning out in Brooklyn to mourn the 42-year-old chef, who died after being fatally beaten on a subway platform last month.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
-      "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
-      "pubDate": "2026-12-18T14:18:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/17met-subway-ticktock-print/17met-subway-ticktock-print-mediumSquareAt3X-v2.jpg",
-      "author": "Andy Newman, Chelsia Rose Marcius, Miles G. Cohen and Jamie Leventhal",
-      "excerpt": "Videos taken from multiple angles show the moments that led from adolescent horsing around to the murder of Liang Jiecai.",
-      "source": "NYT"
-    },
-    {
-      "title": "Germany Gives Vast New Powers to Intelligence Agencies",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-      "pubDate": "2026-12-18T13:58:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
-      "author": "Jim Tankersley and Christopher F. Schuetze",
-      "excerpt": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
       "source": "NYT"
     },
     {
@@ -902,33 +965,6 @@
       "image": "https://static01.nyt.com/images/2026/12/18/opinion/18goldberg/18goldberg-mediumSquareAt3X.jpg",
       "author": "Michelle Goldberg",
       "excerpt": "Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Costs of Lutnick’s Blame-Game Defense",
-      "link": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
-      "pubDate": "2026-12-18T13:04:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18db-lutnick-tgjp/18db-lutnick-tgjp-mediumSquareAt3X.jpg",
-      "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe and Sri Muppidi",
-      "excerpt": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
-      "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-      "pubDate": "2026-12-18T13:03:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
-      "author": "Amy Qin",
-      "excerpt": "Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
-      "link": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
-      "pubDate": "2026-12-18T12:57:48.000Z",
-      "image": null,
-      "author": "Manohla Dargis",
-      "excerpt": "Timothée Chalamet stars in a brutal cautionary tale about power, Denis Villeneuve’s final contribution to this science-fiction cycle.",
       "source": "NYT"
     },
     {
@@ -950,57 +986,12 @@
       "source": "NYT"
     },
     {
-      "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-      "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-      "pubDate": "2026-12-18T10:57:16.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg",
-      "author": "Javier C. Hernández",
-      "excerpt": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Trump’s Immigration Policies Slowed U.S. Population Growth",
-      "link": "https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html",
-      "pubDate": "2026-12-18T10:03:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-immig-census-2-qtgb/17nat-immig-census-2-qtgb-mediumSquareAt3X.jpg",
-      "author": "Jazmine Ulloa",
-      "excerpt": "His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.",
-      "source": "NYT"
-    },
-    {
-      "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
-      "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
-      "pubDate": "2026-12-18T10:03:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00cli-colossal-takeaways-02-cgjh/00cli-colossal-takeaways-02-cgjh-mediumSquareAt3X.jpg",
-      "author": "Claire Brown, Catrin Einhorn and Carl Zimmer",
-      "excerpt": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
-      "source": "NYT"
-    },
-    {
-      "title": "Nice Sweater. Horrifying Backstory.",
-      "link": "https://www.nytimes.com/2026/12/18/opinion/christmas-gifts-fashion-sweatshops-bangladesh.html",
-      "pubDate": "2026-12-18T10:02:32.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/opinion/18thomas-illo/18thomas-illo-mediumSquareAt3X.jpg",
-      "author": "Dana Thomas",
-      "excerpt": "A story that starts half a world away is closer than it seems.",
-      "source": "NYT"
-    },
-    {
       "title": "Denis Villeneuve Narrates a Scene From ‘Dune: Part Three’",
       "link": "https://www.nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html",
       "pubDate": "2026-12-18T10:02:15.000Z",
       "image": null,
       "author": "Mekado Murphy",
       "excerpt": "The director narrates a sequence featuring Robert Pattinson and Zendaya.",
-      "source": "NYT"
-    },
-    {
-      "title": "Five Stunning Prices Approved by Medical Arbitrators",
-      "link": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
-      "pubDate": "2026-12-18T10:02:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-arbitrators-sidebar-khwq/00dc-arbitrators-sidebar-khwq-mediumSquareAt3X.jpg",
-      "author": "Margot Sanger-Katz, Sarah Kliff and Alicia Parlapiano",
-      "excerpt": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
       "source": "NYT"
     },
     {
@@ -1022,57 +1013,12 @@
       "source": "NYT"
     },
     {
-      "title": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
-      "pubDate": "2026-12-18T09:59:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg",
-      "author": "Michael Schwirtz and Adam Goldman",
-      "excerpt": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
-      "source": "NYT"
-    },
-    {
-      "title": "Why Europe Struggles to Stop Russia’s Shadow War",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
-      "pubDate": "2026-12-18T09:41:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-nato-hybrid-kljq/18int-nato-hybrid-kljq-mediumSquareAt3X.jpg",
-      "author": "Lara Jakes",
-      "excerpt": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
-      "source": "NYT"
-    },
-    {
-      "title": "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files",
-      "link": "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html",
-      "pubDate": "2026-12-18T07:45:26.000Z",
+      "title": "‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’",
+      "link": "https://www.nytimes.com/2026/12/18/movies/dune-part-three-recap.html",
+      "pubDate": "2026-12-18T10:00:38.000Z",
       "image": null,
-      "author": "Trish Bendix",
-      "excerpt": "Jimmy Kimmel said that the president was trying to “distance himself from his B.F.-Jeff.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html",
-      "pubDate": "2026-12-18T06:03:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17DC-DHS-fjtv/17DC-DHS-fjtv-mediumSquareAt3X.jpg",
-      "author": "David A. Fahrenthold and Nicholas Nehamas",
-      "excerpt": "House Democrats said a whistle-blower had revealed favoritism and incompetence in contracts to buy used jets and to help immigrants “self-deport.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
-      "pubDate": "2026-12-18T04:44:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-tpusa-opening-day-hvpk/17pol-tpusa-opening-day-hvpk-mediumSquareAt3X.jpg",
-      "author": "Emily Davies and John Yoon",
-      "excerpt": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
-      "pubDate": "2026-12-17T22:37:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-trump-epstein-bvqg/17dc-trump-epstein-bvqg-mediumSquareAt3X.jpg",
-      "author": "Luke Broadwater",
-      "excerpt": "Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.",
+      "author": "Sarah Bahr",
+      "excerpt": "Paul Atreides is now emperor, there’s a holy war underway and — wait, why did Chani leave, again?",
       "source": "NYT"
     }
   ]
