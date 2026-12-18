@@ -1,6 +1,24 @@
 {
   "spaceNews": [
     {
+      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
+      "link": "https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/",
+      "pubDate": "2026-12-18T13:03:30.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2025/03/starlink-mini-200x200.webp",
+      "author": "Jacqueline Feldscher",
+      "excerpt": "“At every turn, NTIA has moved the goalposts to favor SpaceX—by rewriting the rules, delaying the program, and most recently, coercing states into meeting the demands of one company,” the letter says. The post Democrats Question SpaceX Favoritism in Rural Broadband Program appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "Evidence Stacks Up: NASA’s Webb Details Some of First Stars to Form",
+      "link": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+      "pubDate": "2026-12-18T13:00:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/webb/science/2026/12/STScI-01M4RGRNK1RM91ZMJHWVPRT7C6.jpg?w=1280&#038;h=620&#038;fit=clip",
+      "author": "",
+      "excerpt": "NASA’s James Webb Space Telescope may have provided the first look at some of the earliest stars to form in the universe — “pristine” stars without elements heavier than hydrogen and helium. Researchers have long waited for direct evidence about the universe’s oldest stars, because what’s known to date about these “Pop",
+      "source": "NASA"
+    },
+    {
       "title": "ESA Ends 2026 on a Path to Independence",
       "link": "https://payloadspace.com/esa-ends-2026-on-a-path-to-independence/",
       "pubDate": "2026-12-18T06:33:00.000Z",
@@ -187,15 +205,6 @@
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/terra’s-parting-shot/terrafirstlast_tmo_20000224.jpg",
       "author": "",
       "excerpt": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "source": "NASA"
-    },
-    {
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "pubDate": "2026-12-16T23:03:19.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/mars2020/2026/perseverance-rover-updates/Perseverance_Mars2020_blog_infographic_12-07-2026-jgre70427-fig-0003-m.jpg?w=2048&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "Written by Margaret Deahn, Ph.D. candidate at Purdue University Dec. 7, 2026 In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. ",
       "source": "NASA"
     },
     {
@@ -476,15 +485,6 @@
       "author": "Pentagon News",
       "excerpt": "In a keynote address at the Space Force Association’s Spacepower Conference, SECAF Meink highlighted rapid advancements in adversary space capabilities while detailing U.S. Space Force modernization milestones.",
       "source": "Space Force"
-    },
-    {
-      "title": "Space Force Lays Out War Plans as Budget Fight Drags On",
-      "link": "https://payloadspace.com/space-force-lays-out-war-plans-as-budget-fight-drags-on/",
-      "pubDate": "2026-12-11T13:27:41.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/261209-F-CO632-1030-200x200.jpeg",
-      "author": "Victoria Woodburn",
-      "excerpt": "Space Force officials gathered in Orlando, FL this week for the annual Spacepower Conference among budget fights on the Hill. The post Space Force Lays Out War Plans as Budget Fight Drags On appeared first on Payload.",
-      "source": "Payload"
     },
     {
       "title": "Negligence or cover-up? Solving the mystery of Europe’s missing supernova",
@@ -860,30 +860,192 @@
   ],
   "nytNews": [
     {
+      "title": "Colossal Biosciences Said Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+      "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+      "pubDate": "2026-12-18T14:58:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-wolf-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
+      "author": "Claire Brown, Catrin Einhorn and Carl Zimmer",
+      "excerpt": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
+      "source": "NYT"
+    },
+    {
+      "title": "Live Updates: Mamdani and Hochul to Speak at Liang Jiecai’s Funeral",
+      "link": "https://www.nytimes.com/live/2026/12/18/nyregion/jacky-liang-funeral",
+      "pubDate": "2026-12-18T14:50:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-subway-funeral-promo-930am-ET-fwpz/18met-subway-funeral-promo-930am-ET-fwpz-mediumSquareAt3X.jpg",
+      "author": "The New York Times",
+      "excerpt": "Crowds are turning out in Brooklyn to mourn the 42-year-old chef, who died after being fatally beaten on a subway platform last month.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
+      "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
+      "pubDate": "2026-12-18T14:18:34.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/17met-subway-ticktock-print/17met-subway-ticktock-print-mediumSquareAt3X-v2.jpg",
+      "author": "Andy Newman, Chelsia Rose Marcius, Miles G. Cohen and Jamie Leventhal",
+      "excerpt": "Videos taken from multiple angles show the moments that led from adolescent horsing around to the murder of Liang Jiecai.",
+      "source": "NYT"
+    },
+    {
+      "title": "Germany Gives Vast New Powers to Intelligence Agencies",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "pubDate": "2026-12-18T13:58:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
+      "author": "Jim Tankersley and Christopher F. Schuetze",
+      "excerpt": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
+      "source": "NYT"
+    },
+    {
+      "title": "For Trump, the Reckoning Is Almost Here",
+      "link": "https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html",
+      "pubDate": "2026-12-18T13:37:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/opinion/18goldberg/18goldberg-mediumSquareAt3X.jpg",
+      "author": "Michelle Goldberg",
+      "excerpt": "Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Costs of Lutnick’s Blame-Game Defense",
+      "link": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
+      "pubDate": "2026-12-18T13:04:53.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18db-lutnick-tgjp/18db-lutnick-tgjp-mediumSquareAt3X.jpg",
+      "author": "Andrew Ross Sorkin, Bernhard Warner, Sarah Kessler, Michael J. de la Merced, Niko Gallogly, Brian O’Keefe and Sri Muppidi",
+      "excerpt": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
+      "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
+      "pubDate": "2026-12-18T13:03:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
+      "author": "Amy Qin",
+      "excerpt": "Organizers hoped for 30 rallies to call for justice in the killing of Liang Jiecai. They got more than 100, all over the country.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Dune: Part Three’ Review: From Hero to Despot, Across Stars and Sand",
+      "link": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+      "pubDate": "2026-12-18T12:57:48.000Z",
+      "image": null,
+      "author": "Manohla Dargis",
+      "excerpt": "Timothée Chalamet stars in a brutal cautionary tale about power, Denis Villeneuve’s final contribution to this science-fiction cycle.",
+      "source": "NYT"
+    },
+    {
+      "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+      "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+      "pubDate": "2026-12-18T11:54:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X.jpg",
+      "author": "Rob Copeland",
+      "excerpt": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
+      "source": "NYT"
+    },
+    {
+      "title": "What to Cook",
+      "link": "https://www.nytimes.com/2026/12/18/briefing/cooking-holidays-christmas.html",
+      "pubDate": "2026-12-18T11:39:06.000Z",
+      "image": "https://static01.nyt.com/images/2025/12/22/multimedia/18themorning-22FD-SIMPLE-MOCKTAIL/18themorning-22FD-SIMPLE-MOCKTAIL-mediumSquareAt3X-v2.jpg",
+      "author": "Sam Sifton",
+      "excerpt": "Here’s some advice just before the holidays.",
+      "source": "NYT"
+    },
+    {
+      "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
+      "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
+      "pubDate": "2026-12-18T10:57:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-japan-security-zkvq/18int-japan-security-zkvq-mediumSquareAt3X.jpg",
+      "author": "Javier C. Hernández",
+      "excerpt": "Prime Minister Sanae Takaichi said the government would increase spending by 54 percent, part of an effort to counter Beijing’s growing military might.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Trump’s Immigration Policies Slowed U.S. Population Growth",
+      "link": "https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html",
+      "pubDate": "2026-12-18T10:03:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-immig-census-2-qtgb/17nat-immig-census-2-qtgb-mediumSquareAt3X.jpg",
+      "author": "Jazmine Ulloa",
+      "excerpt": "His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.",
+      "source": "NYT"
+    },
+    {
+      "title": "Takeaways From The Times’s Investigation of Colossal Biosciences",
+      "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-investigation-takeaways.html",
+      "pubDate": "2026-12-18T10:03:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00cli-colossal-takeaways-02-cgjh/00cli-colossal-takeaways-02-cgjh-mediumSquareAt3X.jpg",
+      "author": "Claire Brown, Catrin Einhorn and Carl Zimmer",
+      "excerpt": "Our reporting revealed a company that has overstated its achievements and sidestepped rules.",
+      "source": "NYT"
+    },
+    {
+      "title": "Nice Sweater. Horrifying Backstory.",
+      "link": "https://www.nytimes.com/2026/12/18/opinion/christmas-gifts-fashion-sweatshops-bangladesh.html",
+      "pubDate": "2026-12-18T10:02:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/opinion/18thomas-illo/18thomas-illo-mediumSquareAt3X.jpg",
+      "author": "Dana Thomas",
+      "excerpt": "A story that starts half a world away is closer than it seems.",
+      "source": "NYT"
+    },
+    {
+      "title": "Denis Villeneuve Narrates a Scene From ‘Dune: Part Three’",
+      "link": "https://www.nytimes.com/2026/12/18/movies/denis-villeneuve-dune-part-three-clip.html",
+      "pubDate": "2026-12-18T10:02:15.000Z",
+      "image": null,
+      "author": "Mekado Murphy",
+      "excerpt": "The director narrates a sequence featuring Robert Pattinson and Zendaya.",
+      "source": "NYT"
+    },
+    {
+      "title": "Five Stunning Prices Approved by Medical Arbitrators",
+      "link": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
+      "pubDate": "2026-12-18T10:02:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-arbitrators-sidebar-khwq/00dc-arbitrators-sidebar-khwq-mediumSquareAt3X.jpg",
+      "author": "Margot Sanger-Katz, Sarah Kliff and Alicia Parlapiano",
+      "excerpt": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
+      "source": "NYT"
+    },
+    {
+      "title": "What Howard Lutnick Won’t Say About Sending Chips to China",
+      "link": "https://www.nytimes.com/2026/12/18/magazine/howard-lutnick-chips-china.html",
+      "pubDate": "2026-12-18T10:01:29.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-context-PROMO/03mag-context-PROMO-mediumSquareAt3X.jpg",
+      "author": "Michael Steinberger",
+      "excerpt": "Export controls help policymakers balance commercial and national security interests. How well do they work?",
+      "source": "NYT"
+    },
+    {
+      "title": "How Arbitration Firms Are Setting Sky-High Prices for Medical Care",
+      "link": "https://www.nytimes.com/2026/12/18/us/medical-prices-arbitrators.html",
+      "pubDate": "2026-12-18T10:00:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/09/multimedia/00dc-arbitrators-top-gtlq/00dc-arbitrators-top-gtlq-mediumSquareAt3X.jpg",
+      "author": "Sarah Kliff, Margot Sanger-Katz and Alicia Parlapiano",
+      "excerpt": "Arbitration firms earn billions settling medical billing disputes. They ignore federal rules and systematically favor doctors, The Times found.",
+      "source": "NYT"
+    },
+    {
+      "title": "Poland, U.K. Hacks by Secretive Russian Agency Signal Shift",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+      "pubDate": "2026-12-18T09:59:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-FSB-kjwf/18int-FSB-kjwf-mediumSquareAt3X.jpg",
+      "author": "Michael Schwirtz and Adam Goldman",
+      "excerpt": "The Russian unit known as Center 16 has quietly looked inside other countries’ systems for years, but cyberattacks in Poland and Britain suggest an escalation, experts say.",
+      "source": "NYT"
+    },
+    {
+      "title": "Why Europe Struggles to Stop Russia’s Shadow War",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html",
+      "pubDate": "2026-12-18T09:41:58.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-nato-hybrid-kljq/18int-nato-hybrid-kljq-mediumSquareAt3X.jpg",
+      "author": "Lara Jakes",
+      "excerpt": "Western officials predict “hybrid” attacks will escalate in 2027, especially as artificial intelligence grows in sophistication. Here’s what you need to know.",
+      "source": "NYT"
+    },
+    {
       "title": "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files",
       "link": "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html",
       "pubDate": "2026-12-18T07:45:26.000Z",
       "image": null,
       "author": "Trish Bendix",
       "excerpt": "Jimmy Kimmel said that the president was trying to “distance himself from his B.F.-Jeff.”",
-      "source": "NYT"
-    },
-    {
-      "title": "What Does the AfD Really Believe? We Asked.",
-      "link": "https://www.nytimes.com/2026/12/18/opinion/germany-afd-foreign-policy.html",
-      "pubDate": "2026-12-18T07:35:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/opinion/18-radchenko-sies/18-radchenko-sies-mediumSquareAt3X.jpg",
-      "author": "Sergey Radchenko and Peter Sies",
-      "excerpt": "It’s bad, but not in the way some people fear.",
-      "source": "NYT"
-    },
-    {
-      "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-      "pubDate": "2026-12-18T07:26:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
-      "author": "Jim Tankersley and Christopher F. Schuetze",
-      "excerpt": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
       "source": "NYT"
     },
     {
@@ -896,15 +1058,6 @@
       "source": "NYT"
     },
     {
-      "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
-      "pubDate": "2026-12-18T05:01:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-israel-tmbj/18int-uk-israel-tmbj-mediumSquareAt3X.jpg",
-      "author": "Michael D. Shear and Adam Rasgon",
-      "excerpt": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
-      "source": "NYT"
-    },
-    {
       "title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
       "pubDate": "2026-12-18T04:44:29.000Z",
@@ -914,120 +1067,12 @@
       "source": "NYT"
     },
     {
-      "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-      "link": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-      "pubDate": "2026-12-18T03:32:43.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg",
-      "author": "Erin Griffith",
-      "excerpt": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
-      "source": "NYT"
-    },
-    {
-      "title": "California Church Leader Spent $2 Million in Donations on Himself, U.S. Says",
-      "link": "https://www.nytimes.com/2026/12/17/us/huntington-beach-church-fraud.html",
-      "pubDate": "2026-12-18T03:20:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-church-wqbh/17xp-church-wqbh-mediumSquareAt3X.jpg",
-      "author": "Nicole Stock",
-      "excerpt": "Federal prosecutors said a Southern California preacher who called himself the New Age Moses paid for Teslas, Las Vegas hotels and luxury rentals while preaching a modest lifestyle.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
-      "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
-      "pubDate": "2026-12-18T03:03:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/17met-subway-ticktock-print/17met-subway-ticktock-mjtq-mediumSquareAt3X.jpg",
-      "author": "Andy Newman, Chelsia Rose Marcius, Miles G. Cohen and Jamie Leventhal",
-      "excerpt": "Videos taken from multiple angles show the moments that led from adolescent horsing around to the murder of Liang Jiecai.",
-      "source": "NYT"
-    },
-    {
-      "title": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
-      "link": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
-      "pubDate": "2026-12-18T01:11:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-arkansas-gjkt/00nat-arkansas-gjkt-mediumSquareAt3X.jpg",
-      "author": "Alan Blinder",
-      "excerpt": "The son of the chief justice, Karen R. Baker, had potentially benefited in a bar exam rigging scheme that has rocked the state’s legal system.",
-      "source": "NYT"
-    },
-    {
-      "title": "Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack",
-      "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html",
-      "pubDate": "2026-12-17T23:49:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-subway-hearing-01-tpwl/17met-subway-hearing-01-tpwl-mediumSquareAt3X.jpg",
-      "author": "Miles G. Cohen, Nate Schweber and Chelsia Rose Marcius",
-      "excerpt": "The girl had been held in detention after her arrest in connection with the assault on Liang Jiecai. She faces a fact-finding hearing, the equivalent of a trial, at a later date.",
-      "source": "NYT"
-    },
-    {
-      "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
-      "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-      "pubDate": "2026-12-17T23:09:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
-      "author": "Ana Swanson",
-      "excerpt": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
-      "source": "NYT"
-    },
-    {
       "title": "Trump’s Grip on G.O.P. Seems to Break as Republicans Override Epstein Bill Veto and Grill Lutnick",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-republicans-epstein-veto-congress.html",
       "pubDate": "2026-12-17T22:37:50.000Z",
       "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-trump-epstein-bvqg/17dc-trump-epstein-bvqg-mediumSquareAt3X.jpg",
       "author": "Luke Broadwater",
       "excerpt": "Lawmakers overrode a veto, grilled the president’s commerce secretary and derailed his loyalist nominee for a key post. Few Republicans expressed concern about incurring his wrath.",
-      "source": "NYT"
-    },
-    {
-      "title": "Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns",
-      "link": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html",
-      "pubDate": "2026-12-17T22:25:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-bishop-gzjw/17dc-bishop-gzjw-mediumSquareAt3X.jpg",
-      "author": "Alan Feuer and Glenn Thrush",
-      "excerpt": "The reason remained unclear, but Senator Thom Tillis of North Carolina told one news outlet that Dan Bishop had “refused to move forward with a matter he felt was not justified.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
-      "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
-      "pubDate": "2026-12-17T21:51:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-cong-epstein/17epstein-veto-hp-fzwg-mediumSquareAt3X.jpg",
-      "author": "Michael Gold",
-      "excerpt": "The overwhelming votes in both the House and Senate amounted to an extraordinary clash between the president and his party on an issue that has continued to dog him.",
-      "source": "NYT"
-    },
-    {
-      "title": "Takeaways From Lutnick’s Senate Testimony on Nvidia and Megaspeed",
-      "link": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html",
-      "pubDate": "2026-12-17T21:24:03.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
-      "author": "Ana Swanson",
-      "excerpt": "The commerce secretary sought to deflect blame during bipartisan questioning and said he believed Alice Huang, the former Megaspeed executive who had an affair with Nvidia’s chief executive, would soon be indicted.",
-      "source": "NYT"
-    },
-    {
-      "title": "Synagogues Are Under Threat. Should Members Be Allowed to Carry Guns?",
-      "link": "https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html",
-      "pubDate": "2026-12-17T21:10:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-synagogue-guns-1-fchb/17nat-synagogue-guns-1-fchb-mediumSquareAt3X.jpg",
-      "author": "Campbell Robertson",
-      "excerpt": "At a time of spreading antisemitism, members of a volunteer security team at a Maryland synagogue carried guns while walking to Sabbath services until a new county law was passed.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Big Questions About Jeffrey Epstein: What The Times Has Learned",
-      "link": "https://www.nytimes.com/article/jeffrey-epstein-sex-abuse-times-investigations.html",
-      "pubDate": "2026-12-17T20:02:39.000Z",
-      "image": null,
-      "author": "The New York Times",
-      "excerpt": "Here is what we know about the sexual predator whose secrets spurred an international reckoning over money, power and complicity. Check back for updates.",
-      "source": "NYT"
-    },
-    {
-      "title": "A Closer Look at Robin Williams’s Dance Number in ‘The Birdcage,’ 30 Years On",
-      "link": "https://www.nytimes.com/2026/12/17/arts/dance/the-birdcage-dance-robin-williams-fosse.html",
-      "pubDate": "2026-12-17T10:00:08.000Z",
-      "image": null,
-      "author": "Gia Kourlas",
-      "excerpt": "Thirty years ago, Vincent Paterson created a miniature spectacle for Robin Williams in “The Birdcage.” It merits a fresh round of applause — and a closer look.",
       "source": "NYT"
     }
   ]
