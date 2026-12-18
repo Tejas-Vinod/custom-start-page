@@ -1,6 +1,60 @@
 {
   "spaceNews": [
     {
+      "title": "ESA Ends 2026 on a Path to Independence",
+      "link": "https://payloadspace.com/esa-ends-2026-on-a-path-to-independence/",
+      "pubDate": "2026-12-18T06:33:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/103298-Large-200x200.jpeg",
+      "author": "Douglas Gorman",
+      "excerpt": "ESA ended 2026 by declaring its pending independence from NASA. The post ESA Ends 2026 on a Path to Independence appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "pubDate": "2026-12-18T06:12:30.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.jpg?w=1280&#038;h=1086&#038;fit=clip",
+      "author": "",
+      "excerpt": "Written by Alex Jones, Ph.D. student at Imperial College London Dec. 18, 2026 Ever since landing in 2021, Perseverance has used its trusty abrasion tool to expose fresh rock surfaces for scientists to analyze, and its drill bit to collect rock core samples for potential future return to Earth. The rocks of the crater i",
+      "source": "NASA"
+    },
+    {
+      "title": "The Sky This Week from December 18 to 25: The winter solstice",
+      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/",
+      "pubDate": "2026-12-18T06:00:00.000Z",
+      "image": null,
+      "author": "Alison Klesman",
+      "excerpt": "Friday, December 18The Moon passes 7° north of Saturn at 5 A.M. EST. You can catch them together in the early evening sky, high in the south, with the Moon in central Pisces and naked-eye Saturn to its lower right, just over the celestial border in Cetus. Later tonight, look east for the sky’s brightestContinue reading",
+      "source": "Astronomy Magazine"
+    },
+    {
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "pubDate": "2026-12-18T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/GrbLensB_FermiSwift_3200.jpg?w=2048&#038;h=1800&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
+      "source": "NASA"
+    },
+    {
+      "title": "A Gold View of the Blue Planet",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "pubDate": "2026-12-18T05:01:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/a-gold-view-of-the-blue-planet/escapade_earth_20261109.jpg?w=2000&#038;h=1998&#038;fit=clip",
+      "author": "",
+      "excerpt": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+      "source": "NASA"
+    },
+    {
+      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
+      "link": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
+      "pubDate": "2026-12-18T02:17:01.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
+      "author": "Houston Harwood",
+      "excerpt": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
+      "source": "Spaceflight Now"
+    },
+    {
       "title": "NASA Shares Details of its Moon Base Buildout Plan",
       "link": "https://payloadspace.com/nasa-shares-details-of-its-moon-base-buildout-plan/",
       "pubDate": "2026-12-18T01:29:56.000Z",
@@ -19,12 +73,12 @@
       "source": "NASA"
     },
     {
-      "title": "Live coverage: European Ariane 6 rocket to launch polar-orbiting weather satellite",
+      "title": "Ground system issue scrubs European Ariane 6 rocket launch of polar-orbiting weather satellite",
       "link": "https://spaceflightnow.com/2026/12/17/live-coverage-european-ariane-6-rocket-to-launch-polar-orbiting-weather-satellite/",
       "pubDate": "2026-12-17T22:42:01.000Z",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
       "author": "Will Robinson-Smith",
-      "excerpt": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is scheduled for 9:36 p.m. Kourou time (7:36 p.m. EST / 0036 UTC).",
+      "excerpt": "The mission is the second in the first pair of Metop Second Generation satellites. Liftoff from Kourou, French Guiana, is delayed to an undetermined date and time.",
       "source": "Spaceflight Now"
     },
     {
@@ -154,15 +208,6 @@
       "source": "Space Force"
     },
     {
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "pubDate": "2026-12-16T21:08:26.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a015100/a015123/Roman_banner.png?w=2048&#038;h=1246&#038;fit=clip",
-      "author": "",
-      "excerpt": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail. Pushing cosmic boundaries: The telescope’s first science-quality images showcase its power to unravel mysteries ",
-      "source": "NASA"
-    },
-    {
       "title": "MVPCU: The Game-Changing Centralized Power Conditioning Unit",
       "link": "https://spacenews.com/mvpcu-the-game-changing-centralized-power-conditioning-unit/",
       "pubDate": "2026-12-16T19:02:39.000Z",
@@ -170,15 +215,6 @@
       "author": "Airbus",
       "excerpt": "Designed to support the full spectrum of satellite platforms from lower-cost, highly adaptable SmallGEO satellites to large-scale BigGEO telecommunications platforms, multi-orbit constellations, and complex scientific observatories the MVPCU establishes a […] The post MVPCU: The Game-Changing Centralized Power Conditio",
       "source": "SpaceNews"
-    },
-    {
-      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
-      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
-      "pubDate": "2026-12-16T18:53:01.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014600/a014606/EIC_NASAandFire_Main_Image.jpg?w=150&#038;h=150&#038;fit=clip",
-      "author": "",
-      "excerpt": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how NASA plays a role in conservation, and the potential of using remot",
-      "source": "NASA"
     },
     {
       "title": "Falling by Chris Beckett: read this unsettlingly brilliant science-fiction story",
@@ -197,15 +233,6 @@
       "author": "Leah Crane",
       "excerpt": "2027 will be a year of astronomical delights, from a total solar eclipse to various meteor showers. Plan your stargazing with our guide to the year ahead, and make your own star wheel to help you spot the constellations in the night sky",
       "source": "New Scientist"
-    },
-    {
-      "title": "OSIRIS-APEX Sees Earth from a Distance",
-      "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
-      "pubDate": "2026-12-16T16:45:01.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png?w=2048",
-      "author": "HQ Web Team",
-      "excerpt": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface. In comparison, satellites in low Earth orbit are typically at altitudes up to about 1,200 miles (2,000 kilometers). This image, captured by the spacecraft’s StowCam imager, shows the OSIRIS-APEX instrument deck",
-      "source": "NASA"
     },
     {
       "title": "Astronomy Magazine’s 2026 Astrophotography Contest",
@@ -460,15 +487,6 @@
       "source": "Payload"
     },
     {
-      "title": "Amazon Leo Signs Launch Deal with Relativity Space",
-      "link": "https://payloadspace.com/amazon-leo-signs-launch-deal-with-relativity-space/",
-      "pubDate": "2026-12-11T12:58:56.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/HZL67twaoAEQuOX-200x200.jpeg",
-      "author": "Douglas Gorman",
-      "excerpt": "Launch is big business—even, apparently, for companies who’ve yet to reach orbit. The post Amazon Leo Signs Launch Deal with Relativity Space appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "Negligence or cover-up? Solving the mystery of Europe’s missing supernova",
       "link": "https://www.newscientist.com/article/2590719-negligence-or-cover-up-solving-the-mystery-of-europes-missing-supernova/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
       "pubDate": "2026-12-11T10:30:00.000Z",
@@ -694,24 +712,6 @@
       "source": "Space Force"
     },
     {
-      "title": "FCC approves SpaceX’s million-satellite data center",
-      "link": "https://www.astronomy.com/science/fcc-approves-spacexs-million-satellite-data-center/",
-      "pubDate": "2026-12-07T15:46:05.000Z",
-      "image": null,
-      "author": "Brooks Mendenhall",
-      "excerpt": "One million new satellites — some 50 times the number in orbit today — could circle Earth by 2040 as part of SpaceX’s plan for an artificial intelligence data center system called Starmind. On Nov. 25, the Federal Communications Commission (FCC) gave that plan its stamp of approval. SpaceX argues that space is the logi",
-      "source": "Astronomy Magazine"
-    },
-    {
-      "title": "SpaceX Falcon 9 launch kicks off constellation renewal for satellite internet rival, Eutelsat",
-      "link": "https://spaceflightnow.com/2026/12/07/live-coverage-spacex-falcon-9-launch-kicks-off-constellation-renewal-for-satellite-internet-rival-eutelsat/",
-      "pubDate": "2026-12-07T15:08:07.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261207_OneWeb_Launch_21-1.jpeg",
-      "author": "Will Robinson-Smith",
-      "excerpt": "The OneWeb Launch 21 mission is the first in the company’s refresh of its low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 7:50 a.m. PST (10:50 a.m. EST / 1550 UTC).",
-      "source": "Spaceflight Now"
-    },
-    {
       "title": "US Space Force unveils hero workout in Guardian Arena 'Guardian Strike' event",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4669686/us-space-force-unveils-hero-workout-in-guardian-arena-guardian-strike-event/",
       "pubDate": "2026-12-07T01:46:00.000Z",
@@ -860,9 +860,81 @@
   ],
   "nytNews": [
     {
+      "title": "Late Night Blasts Trump’s ‘Donny De-Veto’ on Releasing More Epstein Files",
+      "link": "https://www.nytimes.com/2026/12/18/arts/television/late-night-trump-epstein-files.html",
+      "pubDate": "2026-12-18T07:45:26.000Z",
+      "image": null,
+      "author": "Trish Bendix",
+      "excerpt": "Jimmy Kimmel said that the president was trying to “distance himself from his B.F.-Jeff.”",
+      "source": "NYT"
+    },
+    {
+      "title": "What Does the AfD Really Believe? We Asked.",
+      "link": "https://www.nytimes.com/2026/12/18/opinion/germany-afd-foreign-policy.html",
+      "pubDate": "2026-12-18T07:35:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/opinion/18-radchenko-sies/18-radchenko-sies-mediumSquareAt3X.jpg",
+      "author": "Sergey Radchenko and Peter Sies",
+      "excerpt": "It’s bad, but not in the way some people fear.",
+      "source": "NYT"
+    },
+    {
+      "title": "Germany Is Set to Give Vast New Powers to Intelligence Agencies",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
+      "pubDate": "2026-12-18T07:26:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-germany-intel-vtbz/18int-germany-intel-vtbz-mediumSquareAt3X.jpg",
+      "author": "Jim Tankersley and Christopher F. Schuetze",
+      "excerpt": "A new law seeks to bolster spy services that allies have called ineffective amid growing tensions with Russia. Critics say the legislation tramples on civil liberties.",
+      "source": "NYT"
+    },
+    {
+      "title": "Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html",
+      "pubDate": "2026-12-18T06:03:57.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17DC-DHS-fjtv/17DC-DHS-fjtv-mediumSquareAt3X.jpg",
+      "author": "David A. Fahrenthold and Nicholas Nehamas",
+      "excerpt": "House Democrats said a whistle-blower had revealed favoritism and incompetence in contracts to buy used jets and to help immigrants “self-deport.”",
+      "source": "NYT"
+    },
+    {
+      "title": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
+      "link": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
+      "pubDate": "2026-12-18T05:01:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-israel-tmbj/18int-uk-israel-tmbj-mediumSquareAt3X.jpg",
+      "author": "Michael D. Shear and Adam Rasgon",
+      "excerpt": "Britain is pushing Prime Minister Gadi Eisenkot to restore its consulate in East Jerusalem. Its near complete closure marked a nadir for U.K.-Israel relations.",
+      "source": "NYT"
+    },
+    {
+      "title": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
+      "link": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
+      "pubDate": "2026-12-18T04:44:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17pol-tpusa-opening-day-hvpk/17pol-tpusa-opening-day-hvpk-mediumSquareAt3X.jpg",
+      "author": "Emily Davies and John Yoon",
+      "excerpt": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
+      "source": "NYT"
+    },
+    {
+      "title": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+      "link": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+      "pubDate": "2026-12-18T03:32:43.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/BIZ-HOLMES-sub2-vgfl/BIZ-HOLMES-sub2-vgfl-mediumSquareAt3X.jpg",
+      "author": "Erin Griffith",
+      "excerpt": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
+      "source": "NYT"
+    },
+    {
+      "title": "California Church Leader Spent $2 Million in Donations on Himself, U.S. Says",
+      "link": "https://www.nytimes.com/2026/12/17/us/huntington-beach-church-fraud.html",
+      "pubDate": "2026-12-18T03:20:49.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17xp-church-wqbh/17xp-church-wqbh-mediumSquareAt3X.jpg",
+      "author": "Nicole Stock",
+      "excerpt": "Federal prosecutors said a Southern California preacher who called himself the New Age Moses paid for Teslas, Las Vegas hotels and luxury rentals while preaching a modest lifestyle.",
+      "source": "NYT"
+    },
+    {
       "title": "The Moments Leading Up to Jacky Liang’s Fatal Encounter on the NYC Subway",
       "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-subway-attack-encounter.html",
-      "pubDate": "2026-12-18T01:19:57.000Z",
+      "pubDate": "2026-12-18T03:03:42.000Z",
       "image": "https://static01.nyt.com/images/2026/12/18/multimedia/17met-subway-ticktock-print/17met-subway-ticktock-mjtq-mediumSquareAt3X.jpg",
       "author": "Andy Newman, Chelsia Rose Marcius, Miles G. Cohen and Jamie Leventhal",
       "excerpt": "Videos taken from multiple angles show the moments that led from adolescent horsing around to the murder of Liang Jiecai.",
@@ -878,15 +950,6 @@
       "source": "NYT"
     },
     {
-      "title": "Mamdani Offered Free Tattoos. New Yorkers Took Him Up On It.",
-      "link": "https://www.nytimes.com/2026/12/17/nyregion/trash-tattoos-mamdani-nyc.html",
-      "pubDate": "2026-12-18T00:14:21.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-trash-tattoos--01-pcqb/17met-trash-tattoos--01-pcqb-mediumSquareAt3X.jpg",
-      "author": "Emma G. Fitzsimmons",
-      "excerpt": "As New York City’s Sanitation Department expands a program to move loose trash bags into bins, 31 New Yorkers celebrated by getting permanent tattoos of rats and garbage trucks.",
-      "source": "NYT"
-    },
-    {
       "title": "Judge Releases 15-Year-Old Girl Accused of Attempted Assault in Jacky Liang Subway Attack",
       "link": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html",
       "pubDate": "2026-12-17T23:49:46.000Z",
@@ -896,7 +959,7 @@
       "source": "NYT"
     },
     {
-      "title": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+      "title": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
       "link": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
       "pubDate": "2026-12-17T23:09:06.000Z",
       "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-lutnick-01-phqb/17c-lutnick-01-phqb-mediumSquareAt3X.jpg",
@@ -914,16 +977,16 @@
       "source": "NYT"
     },
     {
-      "title": "NYC Approves Bill Aimed at Regulating Amazon Deliveries",
-      "link": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html",
-      "pubDate": "2026-12-17T21:55:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-amazon-kpcm/17met-amazon-kpcm-mediumSquareAt3X.jpg",
-      "author": "Emma G. Fitzsimmons and Sally Goldenberg",
-      "excerpt": "The City Council approved a bill, backed by Mayor Zohran Mamdani and vigorously opposed by Amazon, that will regulate the company’s delivery practices.",
+      "title": "Dan Bishop, Who Led Trump’s Election Fraud Inquiry, Resigns",
+      "link": "https://www.nytimes.com/2026/12/17/us/dan-bishop-resigns-election-investigation-trump.html",
+      "pubDate": "2026-12-17T22:25:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-bishop-gzjw/17dc-bishop-gzjw-mediumSquareAt3X.jpg",
+      "author": "Alan Feuer and Glenn Thrush",
+      "excerpt": "The reason remained unclear, but Senator Thom Tillis of North Carolina told one news outlet that Dan Bishop had “refused to move forward with a matter he felt was not justified.”",
       "source": "NYT"
     },
     {
-      "title": "Congress Overrides Trump’s Veto of Epstein Files Bill",
+      "title": "Epstein Files Bill Becomes Law After Congress Overrides Trump’s Veto",
       "link": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
       "pubDate": "2026-12-17T21:51:58.000Z",
       "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17dc-cong-epstein/17epstein-veto-hp-fzwg-mediumSquareAt3X.jpg",
@@ -941,12 +1004,12 @@
       "source": "NYT"
     },
     {
-      "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
-      "link": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
-      "pubDate": "2026-12-17T20:24:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-google-ai-kids-tjmv/17biz-google-ai-kids-tjmv-mediumSquareAt3X.jpg",
-      "author": "David McCabe, Natasha Singer and Dana Goldstein",
-      "excerpt": "The Federal Trade Commission’s 49-page complaint laid out details from internal company documents showing how Google promoted its Gemini chatbot for children.",
+      "title": "Synagogues Are Under Threat. Should Members Be Allowed to Carry Guns?",
+      "link": "https://www.nytimes.com/2026/12/17/us/orthodox-synogogue-guns-shabbat-silver-spring-maryland.html",
+      "pubDate": "2026-12-17T21:10:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-synagogue-guns-1-fchb/17nat-synagogue-guns-1-fchb-mediumSquareAt3X.jpg",
+      "author": "Campbell Robertson",
+      "excerpt": "At a time of spreading antisemitism, members of a volunteer security team at a Maryland synagogue carried guns while walking to Sabbath services until a new county law was passed.",
       "source": "NYT"
     },
     {
@@ -956,60 +1019,6 @@
       "image": null,
       "author": "The New York Times",
       "excerpt": "Here is what we know about the sexual predator whose secrets spurred an international reckoning over money, power and complicity. Check back for updates.",
-      "source": "NYT"
-    },
-    {
-      "title": "If Scaring People on Climate Change Didn’t Work, What Will?",
-      "link": "https://www.nytimes.com/2026/12/17/opinion/climate-change-politics-democrats.html",
-      "pubDate": "2026-12-17T20:00:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/opinion/17opinions-climate/17opinions-climate-mediumSquareAt3X-v2.png",
-      "author": "Astra Taylor, David Wallace-Wells and Derek Arthur",
-      "excerpt": "We stopped talking about climate change. Politics can — and should — fix that.",
-      "source": "NYT"
-    },
-    {
-      "title": "Lutnick Blames Bessent and Everyone but Himself for Nvidia Chips Sold to China",
-      "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
-      "pubDate": "2026-12-17T19:22:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-bkzp/17lutnick-bkzp-mediumSquareAt3X.jpg",
-      "author": "Alan Rappeport",
-      "excerpt": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
-      "source": "NYT"
-    },
-    {
-      "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
-      "link": "https://www.nytimes.com/2026/12/17/science/anthropic-conjectures-biology-ai.html",
-      "pubDate": "2026-12-17T17:33:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17SCI-ANTHROPIC-CONJECTURES-gltm/17SCI-ANTHROPIC-CONJECTURES-gltm-mediumSquareAt3X.jpg",
-      "author": "Cade Metz and Carolyn Y. Johnson",
-      "excerpt": "The company is inviting scientists to explore these “conjectures” proposed by its Claude model — and potentially prove them, through research and experimentation.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-      "link": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-      "pubDate": "2026-12-17T17:33:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17ukraine-zelensky-01-chqb/17ukraine-zelensky-01-chqb-mediumSquareAt3X.jpg",
-      "author": "Siobhán O’Grady",
-      "excerpt": "President Trump said Ukraine did not want to end the war. “Nonsense,” the Ukrainian president, Volodymyr Zelensky, replied.",
-      "source": "NYT"
-    },
-    {
-      "title": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
-      "link": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
-      "pubDate": "2026-12-17T12:10:28.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/17nat-sf-apartment-hunter-01-chkq/17nat-sf-apartment-hunter-01-chkq-mediumSquareAt3X-v2.jpg",
-      "author": "Heather Knight",
-      "excerpt": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
-      "source": "NYT"
-    },
-    {
-      "title": "How a New Law Could Upend Speedy Amazon Deliveries in N.Y.C.",
-      "link": "https://www.nytimes.com/2026/12/17/business/amazon-delivery-drivers-nyc-law.html",
-      "pubDate": "2026-12-17T10:04:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-12-16-amazon-nyc-promo-index/2026-12-16-amazon-nyc-promo-index-mediumSquareAt3X-v10.png",
-      "author": "Keith Collins, Peter Eavis and Emma G. Fitzsimmons",
-      "excerpt": "A City Council vote on Thursday could force Amazon to change its relationships with the firms that use vans and e-cargo bikes to deliver its packages.",
       "source": "NYT"
     },
     {
