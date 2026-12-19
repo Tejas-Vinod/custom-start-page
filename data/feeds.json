@@ -851,21 +851,48 @@
   ],
   "nytNews": [
     {
-      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-      "pubDate": "2026-12-19T19:27:45.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
-      "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous",
-      "excerpt": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
+      "title": "What’s Next for Luigi Mangione? He Faces Potentially More Prison Time From a State Trial",
+      "link": "https://www.nytimes.com/2026/12/19/nyregion/luigi-mangione-prison-sentence-state-trial.html",
+      "pubDate": "2026-12-19T22:20:42.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-state-case-topart-tjcp/19met-mangione-state-case-topart-tjcp-mediumSquareAt3X.jpg",
+      "author": "Ashley Southall and Claire Fahy",
+      "excerpt": "He was sentenced in federal court on Friday to 35 years in prison, but still faces a possible state trial on second-degree murder.",
       "source": "NYT"
     },
     {
-      "title": "Doomscroll, Interrupted",
-      "link": "https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html",
-      "pubDate": "2026-12-19T18:27:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/opinion/19jongfast-stillshare/19jongfast-stillshare-mediumSquareAt3X.jpg",
-      "author": "Molly Jong-Fast and Matthew Johnson",
-      "excerpt": "I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.",
+      "title": "JD Vance Is Jeered During Speech at Conservative Conference",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+      "pubDate": "2026-12-19T21:48:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
+      "author": "Emily Davies",
+      "excerpt": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "pubDate": "2026-12-19T21:38:35.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
+      "author": "Brooks Barnes",
+      "excerpt": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+      "source": "NYT"
+    },
+    {
+      "title": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama",
+      "link": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
+      "pubDate": "2026-12-19T21:26:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19cul-dune-china-lgbt/19cul-dune-china-lgbt-mediumSquareAt3X.jpg",
+      "author": "Derrick Bryson Taylor",
+      "excerpt": "“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan spiritual leader whom China views as a separatist.",
+      "source": "NYT"
+    },
+    {
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "pubDate": "2026-12-19T20:04:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+      "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous",
+      "excerpt": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
       "source": "NYT"
     },
     {
@@ -878,6 +905,15 @@
       "source": "NYT"
     },
     {
+      "title": "Trump’s Way of Doing Things Is Over",
+      "link": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html",
+      "pubDate": "2026-12-19T17:11:27.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/opinion/19opinions-roundtable-image/19opinions-roundtable-image-mediumSquareAt3X-v2.png",
+      "author": "Robert Siegel, E.J. Dionne Jr., Christine Rosen and Vishakha Darbha",
+      "excerpt": "American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.",
+      "source": "NYT"
+    },
+    {
       "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
       "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
       "pubDate": "2026-12-19T17:01:05.000Z",
@@ -887,39 +923,12 @@
       "source": "NYT"
     },
     {
-      "title": "At Luigi Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
-      "link": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html",
-      "pubDate": "2026-12-19T16:46:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg",
-      "author": "Hurubie Meko, Anusha Bayya and Kate Christobek",
-      "excerpt": "Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.",
-      "source": "NYT"
-    },
-    {
       "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
       "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
       "pubDate": "2026-12-19T15:34:18.000Z",
       "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19pol-villegas-vftc/19pol-villegas-vftc-mediumSquareAt3X-v2.jpg",
       "author": "Jennifer Medina",
       "excerpt": "Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.",
-      "source": "NYT"
-    },
-    {
-      "title": "As Tisch Steps Up Anti-Crime Rhetoric, Mamdani Gives Tacit Backing",
-      "link": "https://www.nytimes.com/2026/12/19/nyregion/tisch-mamdani-liang-crime.html",
-      "pubDate": "2026-12-19T15:06:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-tisch-mamdani-01-gpbc/19met-tisch-mamdani-01-gpbc-mediumSquareAt3X.jpg",
-      "author": "Sally Goldenberg and Maria Cramer",
-      "excerpt": "Commissioner Jessica Tisch’s embrace of federal involvement in two subway crime cases might seem to run counter to the wishes of Mayor Zohran Mamdani, but he has reasons to support her.",
-      "source": "NYT"
-    },
-    {
-      "title": "An Immigrant Chef, Liang “Jacky” Jiecai Became a Symbol After a Brutal Death",
-      "link": "https://www.nytimes.com/2026/12/19/nyregion/jacky-liang-obituary.html",
-      "pubDate": "2026-12-19T14:48:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-liang-obit-zjfv/19met-liang-obit-zjfv-mediumSquareAt3X.jpg",
-      "author": "Andy Newman, Keith Bradsher and Miles G. Cohen",
-      "excerpt": "Liang Jiecai left a village known for its radishes and found restaurant work in Venezuela and Brooklyn. His fatal beating spurred a protest movement.",
       "source": "NYT"
     },
     {
@@ -941,21 +950,21 @@
       "source": "NYT"
     },
     {
-      "title": "Short Story",
-      "link": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
-      "pubDate": "2026-12-19T11:23:10.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/19themorning-nl/19themorning-nl-mediumSquareAt3X.jpg",
-      "author": "Melissa Kirsch",
-      "excerpt": "The winter solstice is almost here, and with it, those strange, in-between weeks that close out the year.",
-      "source": "NYT"
-    },
-    {
       "title": "Andrew Garfield Feels It All. Including in This Interview.",
       "link": "https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html",
       "pubDate": "2026-12-19T10:15:07.000Z",
       "image": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-interview-garfield-04/03mag-interview-garfield-04-mediumSquareAt3X.jpg",
       "author": "David Marchese",
       "excerpt": "The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+      "link": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+      "pubDate": "2026-12-19T10:02:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19ST-DUNESDAY-01-tcmj/19ST-DUNESDAY-01-tcmj-mediumSquareAt3X.jpg",
+      "author": "Sarah Bahr, Sophia June and Lanna Apisukh",
+      "excerpt": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
       "source": "NYT"
     },
     {
@@ -968,12 +977,12 @@
       "source": "NYT"
     },
     {
-      "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
-      "pubDate": "2026-12-18T17:27:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-vance-top-tqbk/18dc-vance-top-tqbk-mediumSquareAt3X.jpg",
-      "author": "Peter Baker",
-      "excerpt": "In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.",
+      "title": "Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.",
+      "link": "https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html",
+      "pubDate": "2026-12-18T19:46:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-kimmelman-eisenhower-wpgb/18cul-kimmelman-eisenhower-wpgb-mediumSquareAt3X.jpg",
+      "author": "Michael Kimmelman",
+      "excerpt": "A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.",
       "source": "NYT"
     }
   ]
