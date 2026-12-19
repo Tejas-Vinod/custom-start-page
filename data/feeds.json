@@ -851,6 +851,51 @@
   ],
   "nytNews": [
     {
+      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+      "pubDate": "2026-12-19T19:27:45.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
+      "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous",
+      "excerpt": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 14 people and injured more than 1,700.",
+      "source": "NYT"
+    },
+    {
+      "title": "Doomscroll, Interrupted",
+      "link": "https://www.nytimes.com/2026/12/19/opinion/doomscroll-phone-2026-events.html",
+      "pubDate": "2026-12-19T18:27:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/opinion/19jongfast-stillshare/19jongfast-stillshare-mediumSquareAt3X.jpg",
+      "author": "Molly Jong-Fast and Matthew Johnson",
+      "excerpt": "I, like most addicts, believe my phone, and the deluge of information it delivers, is making me more miserable.",
+      "source": "NYT"
+    },
+    {
+      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+      "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+      "pubDate": "2026-12-19T18:17:53.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
+      "author": "Andrew Higgins",
+      "excerpt": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
+      "source": "NYT"
+    },
+    {
+      "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+      "pubDate": "2026-12-19T17:01:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19dc-millers-02-cjft/19dc-millers-02-cjft-mediumSquareAt3X.jpg",
+      "author": "Elisabeth Bumiller",
+      "excerpt": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+      "source": "NYT"
+    },
+    {
+      "title": "At Luigi Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
+      "link": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html",
+      "pubDate": "2026-12-19T16:46:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg",
+      "author": "Hurubie Meko, Anusha Bayya and Kate Christobek",
+      "excerpt": "Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.",
+      "source": "NYT"
+    },
+    {
       "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
       "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
       "pubDate": "2026-12-19T15:34:18.000Z",
@@ -878,30 +923,12 @@
       "source": "NYT"
     },
     {
-      "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-      "link": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
-      "pubDate": "2026-12-19T14:45:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-mangione-uhc-wqft/18met-mangione-uhc-wqft-mediumSquareAt3X.jpg",
-      "author": "Reed Abelson and Christopher Rowland",
-      "excerpt": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
-      "source": "NYT"
-    },
-    {
       "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
       "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
       "pubDate": "2026-12-19T13:31:33.000Z",
       "image": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-mediumSquareAt3X.jpg",
       "author": "Michael S. Schmidt and Jodi Kantor",
       "excerpt": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
-      "source": "NYT"
-    },
-    {
-      "title": "A Lame-Duck Trump Faces a Changing World",
-      "link": "https://www.nytimes.com/2026/12/19/opinion/trump-lame-duck-congress-epstein.html",
-      "pubDate": "2026-12-19T12:00:27.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/opinion/19opinions-roundtable-image/19opinions-roundtable-image-mediumSquareAt3X-v2.png",
-      "author": "Robert Siegel, E.J. Dionne Jr., Christine Rosen and Vishakha Darbha",
-      "excerpt": "American politics is at a turning point. Robert Siegel, E.J. Dionne Jr. and Christine Rosen takes stock of the year and looks ahead to what’s next.",
       "source": "NYT"
     },
     {
@@ -941,57 +968,12 @@
       "source": "NYT"
     },
     {
-      "title": "At Luigi Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing",
-      "link": "https://www.nytimes.com/2026/12/19/nyregion/at-mangiones-federal-sentencing-two-families-destroyed-by-a-killing.html",
-      "pubDate": "2026-12-19T08:00:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19met-mangione-ztqm/19met-mangione-ztqm-mediumSquareAt3X.jpg",
-      "author": "Hurubie Meko, Anusha Bayya and Kate Christobek",
-      "excerpt": "Several family members of Brian Thompson, the slain health care executive, all spoke publicly for the first time of their loss in the courtroom hearing.",
-      "source": "NYT"
-    },
-    {
-      "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
-      "pubDate": "2026-12-19T04:05:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-somalis-wkzp/18dc-somalis-wkzp-mediumSquareAt3X-v2.jpg",
-      "author": "Michael Crowley and Miriam Jordan",
-      "excerpt": "More than 4,400 Somalis without green cards could be forced to leave the country.",
-      "source": "NYT"
-    },
-    {
-      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
-      "link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
-      "pubDate": "2026-12-19T03:21:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-faa-ai-lgpq/18dc-faa-ai-lgpq-mediumSquareAt3X.jpg",
-      "author": "Kate Kelly, Karoun Demirjian and Nicholas Nehamas",
-      "excerpt": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
-      "source": "NYT"
-    },
-    {
-      "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
-      "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
-      "pubDate": "2026-12-19T03:10:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg",
-      "author": "Liam Stack",
-      "excerpt": "Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
-      "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
-      "pubDate": "2026-12-18T23:48:00.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
-      "author": "Ana Swanson",
-      "excerpt": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
-      "pubDate": "2026-12-18T23:41:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-biden-huang-top-cvfz/18dc-biden-huang-top-cvfz-mediumSquareAt3X.jpg",
-      "author": "Jonathan Swan, Maggie Haberman and Julian E. Barnes",
-      "excerpt": "New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.",
+      "title": "Warning of ‘Revolution,’ Vance Tests Populist Themes With an Eye on 2028",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/vance-populism-economy.html",
+      "pubDate": "2026-12-18T17:27:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-vance-top-tqbk/18dc-vance-top-tqbk-mediumSquareAt3X.jpg",
+      "author": "Peter Baker",
+      "excerpt": "In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.",
       "source": "NYT"
     }
   ]
