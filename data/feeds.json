@@ -1,6 +1,15 @@
 {
   "spaceNews": [
     {
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "pubDate": "2026-12-19T03:21:02.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/twtr-tunnel-blueback.jpg?w=1365",
+      "author": "Norman Schaeffler",
+      "excerpt": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, parti",
+      "source": "NASA"
+    },
+    {
       "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
       "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
       "pubDate": "2026-12-18T23:22:21.000Z",
@@ -97,15 +106,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820",
       "author": "Loura Hall",
       "excerpt": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions ",
-      "source": "NASA"
-    },
-    {
-      "title": "Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/",
-      "pubDate": "2026-12-18T15:23:15.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-zha-1.png?w=1898",
-      "author": "Loura Hall",
-      "excerpt": "Ge-Cheng ZhaCoflow Jet Aerospace Inc. The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science wi",
       "source": "NASA"
     },
     {
@@ -851,21 +851,102 @@
   ],
   "nytNews": [
     {
+      "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+      "pubDate": "2026-12-19T04:05:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-somalis-wkzp/18dc-somalis-wkzp-mediumSquareAt3X.jpg",
+      "author": "Michael Crowley and Miriam Jordan",
+      "excerpt": "More than 4,400 Somalis without green cards could be forced to leave the country.",
+      "source": "NYT"
+    },
+    {
+      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties",
+      "link": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html",
+      "pubDate": "2026-12-19T03:21:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-faa-ai-lgpq/18dc-faa-ai-lgpq-mediumSquareAt3X.jpg",
+      "author": "Kate Kelly, Karoun Demirjian and Nicholas Nehamas",
+      "excerpt": "In a recent meeting with air traffic leaders, a senior F.A.A. official described an initiative to use human controllers only by “exception” in the oversight of high-altitude aircraft.",
+      "source": "NYT"
+    },
+    {
+      "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
+      "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
+      "pubDate": "2026-12-19T03:10:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg",
+      "author": "Liam Stack",
+      "excerpt": "Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.",
+      "source": "NYT"
+    },
+    {
+      "title": "San Francisco Police Say Slain Driver May Have Had 5 Prior Road Disputes",
+      "link": "https://www.nytimes.com/2026/12/18/us/san-francisco-road-rage-shooting.html",
+      "pubDate": "2026-12-19T02:54:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18nat-sf-quinn-tzhc/18nat-sf-quinn-tzhc-mediumSquareAt3X.jpg",
+      "author": "Soumya Karlamangla and Madison Malone Kircher",
+      "excerpt": "The police say the vehicle driven by the woman shot by an off-duty federal agent in an apparent road rage incident was connected to past reports of confrontations. The shooting investigation is ongoing.",
+      "source": "NYT"
+    },
+    {
+      "title": "Luigi Mangione Sentenced to 35 Years in Killing of UnitedHealthcare CEO",
+      "link": "https://www.nytimes.com/2026/12/18/nyregion/luigi-mangione-sentence-prison.html",
+      "pubDate": "2026-12-19T01:57:14.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18mangione-leadall-mzwg/18mangione-leadall-mzwg-mediumSquareAt3X.jpg",
+      "author": "Hurubie Meko, Kate Christobek and Thomas Fuller",
+      "excerpt": "Prosecutors had sought a life sentence after Mr. Mangione pleaded guilty to a federal stalking charge. He still faces a murder trial in state court in February.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Says He Plans to Meet North Korea’s Kim Jong-un ‘Sometime Next Year’",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-north-south-korea-nuclear-troops.html",
+      "pubDate": "2026-12-19T01:48:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-prexy-fvgz/18dc-prexy-fvgz-mediumSquareAt3X.jpg",
+      "author": "David E. Sanger",
+      "excerpt": "During a meeting with South Korea’s president, Mr. Trump threatened to remove U.S. troops if the South did not spend more on its defense.",
+      "source": "NYT"
+    },
+    {
+      "title": "Soldier Who Bet on Maduro Is Guilty of Wire Fraud, but Acquitted of Most Charges",
+      "link": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
+      "pubDate": "2026-12-19T01:34:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-polymarket-verdict-01-hpzt/18met-polymarket-verdict-01-hpzt-mediumSquareAt3X.jpg",
+      "author": "Kate Christobek and Santul Nerkar",
+      "excerpt": "The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Administration Bypasses Congress to Advance Nearly $7 Billion in Arms to Israel",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-israel-arms-sale.html",
+      "pubDate": "2026-12-19T00:58:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-arms-gwcl/18dc-cong-arms-gwcl-mediumSquareAt3X.jpg",
+      "author": "Robert Jimison and Edward Wong",
+      "excerpt": "The State Department is pushing through the offensive weapons sales over Democrats’ objections, leaving Congress little time to intervene before the new session begins.",
+      "source": "NYT"
+    },
+    {
       "title": "Democrats’ First 100-Hour To-Do List: Medicaid, Iran and Tariffs",
       "link": "https://www.nytimes.com/2026/12/18/us/politics/democrats-congress-agenda.html",
-      "pubDate": "2026-12-18T23:08:19.000Z",
+      "pubDate": "2026-12-19T00:01:43.000Z",
       "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-dems-ptwj/18dc-dems-ptwj-mediumSquareAt3X.jpg",
       "author": "Michael Gold",
       "excerpt": "Representative Hakeem Jeffries, the incoming speaker, said his party’s first three bills will roll back Medicaid cuts, repeal President Trump’s tariffs and direct him to end the war.",
       "source": "NYT"
     },
     {
-      "title": "Soldier Accused of Betting on Maduro Capture Acquitted of Most Charges",
-      "link": "https://www.nytimes.com/2026/12/18/nyregion/nicolas-maduro-polymarket-bet-soldier.html",
-      "pubDate": "2026-12-18T22:54:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-polymarket-verdict-01-hpzt/18met-polymarket-verdict-01-hpzt-mediumSquareAt3X.jpg",
-      "author": "Kate Christobek and Santul Nerkar",
-      "excerpt": "The U.S. Special Forces officer had argued that he used public information, not classified briefings, in betting on Nicolás Maduro’s ouster from Venezuela.",
+      "title": "U.S. Adds Dozens of Companies to Trade Blacklist",
+      "link": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+      "pubDate": "2026-12-18T23:48:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-entity-list-01-pzgk/18dc-entity-list-01-pzgk-mediumSquareAt3X.jpg",
+      "author": "Ana Swanson",
+      "excerpt": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+      "link": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+      "pubDate": "2026-12-18T23:41:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-biden-huang-top-cvfz/18dc-biden-huang-top-cvfz-mediumSquareAt3X.jpg",
+      "author": "Jonathan Swan, Maggie Haberman and Julian E. Barnes",
+      "excerpt": "New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.",
       "source": "NYT"
     },
     {
@@ -878,57 +959,12 @@
       "source": "NYT"
     },
     {
-      "title": "Thousands of Artworks Suspected as Forgeries Seized in Europe",
-      "link": "https://www.nytimes.com/2026/12/18/arts/design/thousands-artworks-seized-suspected-forgeries.html",
-      "pubDate": "2026-12-18T22:31:51.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/arts/18cul-art-seize/18cul-art-seize-mediumSquareAt3X.jpg",
-      "author": "Jonathan Abrams",
-      "excerpt": "Three European countries are investigating a network suspected of forging works by Picasso, Salvador Dalí and Henri Matisse.",
-      "source": "NYT"
-    },
-    {
-      "title": "Photos: At Jacky Liang’s Funeral, Mourners Pour Into Brooklyn to Pay Respects",
-      "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-photos.html",
-      "pubDate": "2026-12-18T21:41:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-visual-promo/18met-funeral-visual-06-lkcm-mediumSquareAt3X.jpg",
-      "author": "Caitlyn Freeman and Lexi Parra",
-      "excerpt": "The killing of Mr. Liang, who was brutally beaten on the subway last month, has drawn an outpouring of emotion across the country and in New York, where his funeral was held.",
-      "source": "NYT"
-    },
-    {
       "title": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?",
       "link": "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html",
       "pubDate": "2026-12-18T21:35:54.000Z",
       "image": "https://static01.nyt.com/images/2026/12/16/multimedia/Michelin-inspectors-cover1-mwzb/Michelin-inspectors-cover1-mwzb-mediumSquareAt3X.jpg",
       "author": "Brett Anderson",
       "excerpt": "Chefs and owners have long wondered about the guide’s secret practices. Former employees shed some light.",
-      "source": "NYT"
-    },
-    {
-      "title": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him",
-      "link": "https://www.nytimes.com/2026/12/18/nyregion/jacky-liang-funeral-service.html",
-      "pubDate": "2026-12-18T21:22:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-funeral-ledeall-01-zlkf/18met-funeral-ledeall-01-zlkf-mediumSquareAt3X.jpg",
-      "author": "Liam Stack",
-      "excerpt": "Hundreds of mourners joined family and officials in southern Brooklyn to honor the life of the man known as Jacky who died this month after a brutal subway attack.",
-      "source": "NYT"
-    },
-    {
-      "title": "Senate Panel Demands Intelligence Reports on Chip Diversion to China",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/senate-intelligence-chips-china.html",
-      "pubDate": "2026-12-18T21:20:51.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-spy-chip-tjpw/18dc-spy-chip-tjpw-mediumSquareAt3X.jpg",
-      "author": "Julian E. Barnes",
-      "excerpt": "Senators Mark Warner and Tom Cotton are seeking seven years of records to figure out how advanced Nvidia chips ended up in the country.",
-      "source": "NYT"
-    },
-    {
-      "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
-      "link": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
-      "pubDate": "2026-12-18T20:36:27.000Z",
-      "image": null,
-      "author": "Malia Mendez",
-      "excerpt": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.",
       "source": "NYT"
     },
     {
@@ -968,15 +1004,6 @@
       "source": "NYT"
     },
     {
-      "title": "The UK’s House of Lords Survived Centuries. Is This How It Ends?",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
-      "pubDate": "2026-12-18T16:34:16.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-uk-lords-01-bmjt/18int-uk-lords-01-bmjt-mediumSquareAt3X-v2.jpg",
-      "author": "Michael D. Shear",
-      "excerpt": "The British prime minister’s plan to replace the legislative chamber would put an abrupt end to the lifelong peerages enjoyed by the friends and colleagues of his predecessors.",
-      "source": "NYT"
-    },
-    {
       "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
       "link": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
       "pubDate": "2026-12-18T16:21:49.000Z",
@@ -992,33 +1019,6 @@
       "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-fqgj/18dc-cong-fqgj-mediumSquareAt3X.jpg",
       "author": "Catie Edmondson",
       "excerpt": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
-      "source": "NYT"
-    },
-    {
-      "title": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-      "link": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-      "pubDate": "2026-12-18T11:54:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/business/20CoreWeave-illo/20CoreWeave-illo-mediumSquareAt3X-v3.jpg",
-      "author": "Rob Copeland",
-      "excerpt": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Dune’ Recap: What to Remember Before ‘Dune: Part Three’",
-      "link": "https://www.nytimes.com/2026/12/18/movies/dune-part-three-recap.html",
-      "pubDate": "2026-12-18T10:00:38.000Z",
-      "image": null,
-      "author": "Sarah Bahr",
-      "excerpt": "Paul Atreides is now emperor, there’s a holy war underway and — wait, why did Chani leave, again?",
-      "source": "NYT"
-    },
-    {
-      "title": "The 6 Onscreen Moments That Made (and Nearly Broke) Marvel",
-      "link": "https://www.nytimes.com/2026/12/16/arts/marvel-mcu-moments-doomsday.html",
-      "pubDate": "2026-12-16T10:04:45.000Z",
-      "image": null,
-      "author": "Maya Phillips",
-      "excerpt": "The biggest battles, the most egregious crossovers and the other defining turning points in pop culture’s most sprawling and successful universe.",
       "source": "NYT"
     }
   ]
