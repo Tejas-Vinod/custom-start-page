@@ -1,6 +1,15 @@
 {
   "spaceNews": [
     {
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "pubDate": "2026-12-19T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/FisheyeSolargraphyPanorama360Milovanova.jpg?w=4397&#038;h=4397&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
+      "source": "NASA"
+    },
+    {
       "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
       "pubDate": "2026-12-19T03:21:02.000Z",
@@ -24,7 +33,7 @@
       "pubDate": "2026-12-18T22:46:37.000Z",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261218_Leo_Falcon-4_fairing.jpeg",
       "author": "Will Robinson-Smith",
-      "excerpt": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled during a window that opens at 3:53 a.m. EST (0853 UTC).",
+      "excerpt": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for 6:18 a.m. EST (1118 UTC).",
       "source": "Spaceflight Now"
     },
     {
@@ -97,15 +106,6 @@
       "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-carr.png?w=1370",
       "author": "Loura Hall",
       "excerpt": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-",
-      "source": "NASA"
-    },
-    {
-      "title": "The Ribbon: Structure Free Sail for Solar Polar Observation",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/",
-      "pubDate": "2026-12-18T15:26:35.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820",
-      "author": "Loura Hall",
-      "excerpt": "Gyula GreschikTentGuild Engineering Co The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made. On the first front of concept advancement, the key questions ",
       "source": "NASA"
     },
     {
@@ -851,6 +851,15 @@
   ],
   "nytNews": [
     {
+      "title": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+      "link": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+      "pubDate": "2026-12-19T05:26:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18xp-grants-bzfl/18xp-grants-bzfl-mediumSquareAt3X.jpg",
+      "author": "Qasim Nauman",
+      "excerpt": "The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.",
+      "source": "NYT"
+    },
+    {
       "title": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
       "link": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
       "pubDate": "2026-12-19T04:05:07.000Z",
@@ -959,15 +968,6 @@
       "source": "NYT"
     },
     {
-      "title": "How Can Michelin Rate Thousands of Restaurants With So Few Inspectors?",
-      "link": "https://www.nytimes.com/2026/12/18/dining/michelin-stars-inspectors-restaurants.html",
-      "pubDate": "2026-12-18T21:35:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/Michelin-inspectors-cover1-mwzb/Michelin-inspectors-cover1-mwzb-mediumSquareAt3X.jpg",
-      "author": "Brett Anderson",
-      "excerpt": "Chefs and owners have long wondered about the guide’s secret practices. Former employees shed some light.",
-      "source": "NYT"
-    },
-    {
       "title": "For Trump, the Reckoning Is Almost Here",
       "link": "https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html",
       "pubDate": "2026-12-18T20:14:41.000Z",
@@ -979,19 +979,10 @@
     {
       "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
       "link": "https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
-      "pubDate": "2026-12-18T20:11:03.000Z",
+      "pubDate": "2026-12-18T20:11:04.000Z",
       "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18biz-nvidia-letter-ckhg/18biz-nvidia-letter-ckhg-mediumSquareAt3X.jpg",
       "author": "Michael S. Schmidt and Tripp Mickle",
       "excerpt": "In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
-      "link": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-      "pubDate": "2026-12-18T19:24:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-asian-protest-vtlm/00nat-asian-protest-vtlm-mediumSquareAt3X.jpg",
-      "author": "Amy Qin",
-      "excerpt": "Organizers hoped for 30 rallies to call for justice in the killing of Mr. Liang, a Chinese immigrant chef. They got more than 100, all over the country.",
       "source": "NYT"
     },
     {
@@ -1001,24 +992,6 @@
       "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-vance-top-tqbk/18dc-vance-top-tqbk-mediumSquareAt3X.jpg",
       "author": "Peter Baker",
       "excerpt": "In challenging conservative orthodoxy, the vice president has prompted a ferocious debate inside his party over what it means to be a Republican as President Trump begins heading toward the exit.",
-      "source": "NYT"
-    },
-    {
-      "title": "Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear",
-      "link": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
-      "pubDate": "2026-12-18T16:21:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18int-France-Marriage-01-zmwv/18int-France-Marriage-01-zmwv-mediumSquareAt3X.jpg",
-      "author": "Mark Landler",
-      "excerpt": "France’s civil code never explicitly said that spouses were obliged to have sex with each other, but French courts had often interpreted it that way.",
-      "source": "NYT"
-    },
-    {
-      "title": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
-      "link": "https://www.nytimes.com/2026/12/18/us/politics/nvidia-congress-power.html",
-      "pubDate": "2026-12-18T15:46:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-cong-fqgj/18dc-cong-fqgj-mediumSquareAt3X.jpg",
-      "author": "Catie Edmondson",
-      "excerpt": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
       "source": "NYT"
     }
   ]
