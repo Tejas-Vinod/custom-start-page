@@ -6,7 +6,7 @@
       "pubDate": "2026-12-20T14:24:25.000Z",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
       "author": "Will Robinson-Smith",
-      "excerpt": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
+      "excerpt": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 at 3:01 p.m. CST (4:01 p.m. EST / 2101 UTC)",
       "source": "Spaceflight Now"
     },
     {
@@ -851,30 +851,75 @@
   ],
   "nytNews": [
     {
-      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
-      "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
-      "pubDate": "2026-12-20T14:15:00.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg",
-      "author": "Eli Saslow and Erin Schaff",
-      "excerpt": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+      "title": "Cancer Research Has Been Disrupted Under Trump",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "pubDate": "2026-12-20T18:38:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg",
+      "author": "Sarah Kliff and Irena Hwang",
+      "excerpt": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "source": "NYT"
+    },
+    {
+      "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+      "pubDate": "2026-12-20T18:31:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-vance-TPUSA-pghk/20pol-vance-TPUSA-pghk-mediumSquareAt3X.jpg",
+      "author": "Emily Davies",
+      "excerpt": "Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews",
+      "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "pubDate": "2026-12-20T17:48:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
+      "author": "Brooks Barnes",
+      "excerpt": "The Marvel movie collected $365 million in North America, probably cannibalizing ticket sales for “Dune: Part Three,” which nonetheless had a sizable $78 million debut.",
+      "source": "NYT"
+    },
+    {
+      "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+      "pubDate": "2026-12-20T17:23:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20nat-huntington-maga-pkhl/20nat-huntington-maga-pkhl-mediumSquareAt3X.jpg",
+      "author": "Jill Cowan",
+      "excerpt": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
       "source": "NYT"
     },
     {
       "title": "10 Ways Science Is Under Siege",
       "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-      "pubDate": "2026-12-20T13:41:48.000Z",
+      "pubDate": "2026-12-20T16:42:46.000Z",
       "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif",
       "author": "Peter Wallsten",
       "excerpt": "President Trump has shaken the American research engine to its core.",
       "source": "NYT"
     },
     {
-      "title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
+      "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
       "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-      "pubDate": "2026-12-20T13:17:00.000Z",
+      "pubDate": "2026-12-20T16:34:34.000Z",
       "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
-      "author": "Aaron Boxerman",
-      "excerpt": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.",
+      "author": "Aaron Boxerman and Heedo Abu Laban",
+      "excerpt": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
+      "source": "NYT"
+    },
+    {
+      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+      "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+      "pubDate": "2026-12-20T14:15:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg",
+      "author": "Eli Saslow and Erin Schaff",
+      "excerpt": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+      "source": "NYT"
+    },
+    {
+      "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
+      "pubDate": "2026-12-20T13:12:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-immig-qhbt/20dc-immig-qhbt-mediumSquareAt3X.jpg",
+      "author": "Zolan Kanno-Youngs and Hamed Aleaziz",
+      "excerpt": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
       "source": "NYT"
     },
     {
@@ -887,39 +932,21 @@
       "source": "NYT"
     },
     {
-      "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
-      "pubDate": "2026-12-20T12:26:37.000Z",
-      "image": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg",
-      "author": "Sarah Kliff and Irena Hwang",
-      "excerpt": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "title": "We Should Treat Divorce Like the Tragedy It Is",
+      "link": "https://www.nytimes.com/2026/12/20/opinion/divorce-parties-marriage.html",
+      "pubDate": "2026-12-20T11:53:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/opinion/20perry/20perry-mediumSquareAt3X.jpg",
+      "author": "Louise Perry",
+      "excerpt": "The case for a solemn breakup.",
       "source": "NYT"
     },
     {
-      "title": "The Gilded Age is Actually A Black Show",
-      "link": "https://www.nytimes.com/2026/12/20/opinion/gilded-age-phylicia-rashad-black.html",
-      "pubDate": "2026-12-20T12:05:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/opinion/19givhan/19givhan-mediumSquareAt3X.png",
-      "author": "Robin Givhan",
-      "excerpt": "Phylicia Rashad’s presence in this 1880s world foreshadows the arrival of Clair Huxtable a century later.",
-      "source": "NYT"
-    },
-    {
-      "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
-      "pubDate": "2026-12-20T10:05:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-cong-surveillance-law-01-lhvm/20dc-cong-surveillance-law-01-lhvm-mediumSquareAt3X.jpg",
-      "author": "Robert Jimison",
-      "excerpt": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
-      "source": "NYT"
-    },
-    {
-      "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
-      "pubDate": "2026-12-20T10:01:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20nat-huntington-maga-pkhl/20nat-huntington-maga-pkhl-mediumSquareAt3X.jpg",
-      "author": "Jill Cowan",
-      "excerpt": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
+      "title": "The Alex Pretti Case Is the Most Important Murder Case in America",
+      "link": "https://www.nytimes.com/2026/12/20/opinion/pretti-ochoa-minneapolis-murder-minneapolis.html",
+      "pubDate": "2026-12-20T11:00:27.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20french-cjwv/20french-cjwv-mediumSquareAt3X-v2.jpg",
+      "author": "David French",
+      "excerpt": "Can there be justice for Alex Pretti?",
       "source": "NYT"
     },
     {
@@ -934,46 +961,19 @@
     {
       "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
       "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-      "pubDate": "2026-12-20T10:00:38.000Z",
+      "pubDate": "2026-12-20T10:00:39.000Z",
       "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
       "author": "Rebecca F. Elliott, Tyler Pager and Anatoly Kurmanaev",
       "excerpt": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
       "source": "NYT"
     },
     {
-      "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
-      "link": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
-      "pubDate": "2026-12-20T07:08:58.000Z",
-      "image": null,
-      "author": "Ezra Klein",
-      "excerpt": "The jagged consequences of artificial intelligence.",
-      "source": "NYT"
-    },
-    {
-      "title": "Congress Gives Final Approval to Landmark College Sports Bill",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-      "pubDate": "2026-12-20T06:51:43.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg",
-      "author": "Carl Hulse",
-      "excerpt": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
-      "source": "NYT"
-    },
-    {
-      "title": "JD Vance Is Jeered During Speech at Conservative Conference",
-      "link": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-      "pubDate": "2026-12-20T05:02:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19POL-VANCE-SPEECH-TPUSA-01-flqj/19POL-VANCE-SPEECH-TPUSA-01-flqj-mediumSquareAt3X.jpg",
-      "author": "Emily Davies and John Yoon",
-      "excerpt": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
-      "source": "NYT"
-    },
-    {
-      "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
-      "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
-      "pubDate": "2026-12-18T15:35:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg",
-      "author": "Claire Brown, Catrin Einhorn and Carl Zimmer",
-      "excerpt": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
+      "title": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
+      "link": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html",
+      "pubDate": "2026-12-20T01:56:58.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19NAT-SOMALIS-01-pmtk/19NAT-SOMALIS-01-pmtk-mediumSquareAt3X.jpg",
+      "author": "Jack Healy, Pooja Salhotra and Jeff Ernst",
+      "excerpt": "Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.",
       "source": "NYT"
     }
   ]
