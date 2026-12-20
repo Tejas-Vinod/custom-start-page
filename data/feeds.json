@@ -1,6 +1,15 @@
 {
   "spaceNews": [
     {
+      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+      "pubDate": "2026-12-20T14:24:25.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
+      "author": "Will Robinson-Smith",
+      "excerpt": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 during a window opening at 3 p.m. CST (4 p.m. EST / 2100 UTC).",
+      "source": "Spaceflight Now"
+    },
+    {
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
       "pubDate": "2026-12-20T05:05:00.000Z",
@@ -640,15 +649,6 @@
       "source": "Space Force"
     },
     {
-      "title": "California nonprofit, BioAstra, reserves astronaut seat onboard Starlab’s space station",
-      "link": "https://spaceflightnow.com/2026/12/09/california-nonprofit-bioastra-reserves-astronaut-seat-onboard-starlabs-space-station/",
-      "pubDate": "2026-12-09T14:03:21.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261209_Starlab-External-Config-06.jpeg",
-      "author": "Will Robinson-Smith",
-      "excerpt": "The position is the first seat to be reserved for a future, long-duration flight onboard the commercial space station.",
-      "source": "Spaceflight Now"
-    },
-    {
       "title": "AnySignal Launches AstroModem S1, the First SDN-Compatible Radio Available at Commercial Scale",
       "link": "https://spacenews.com/anysignal-launches-astromodem-s1-the-first-sdn-compatible-radio-available-at-commercial-scale/",
       "pubDate": "2026-12-09T14:00:00.000Z",
@@ -851,6 +851,96 @@
   ],
   "nytNews": [
     {
+      "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
+      "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
+      "pubDate": "2026-12-20T14:15:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00Marios-SNAP-14-SUB-tvkb/00Marios-SNAP-14-SUB-tvkb-mediumSquareAt3X.jpg",
+      "author": "Eli Saslow and Erin Schaff",
+      "excerpt": "As SNAP benefits shrank, Mario Berlanga covered for customers and employees who could no longer afford groceries. Now he’s falling behind too.",
+      "source": "NYT"
+    },
+    {
+      "title": "10 Ways Science Is Under Siege",
+      "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+      "pubDate": "2026-12-20T13:41:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif",
+      "author": "Peter Wallsten",
+      "excerpt": "President Trump has shaken the American research engine to its core.",
+      "source": "NYT"
+    },
+    {
+      "title": "Eisenkot Vows No ‘Surrender’ as Israeli Protests Turn Violent Again",
+      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+      "pubDate": "2026-12-20T13:17:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
+      "author": "Aaron Boxerman",
+      "excerpt": "Right-wing activists against the new government of Gadi Eisenkot clashed with the police. Since losing power, Benjamin Netanyahu has urged supporters onto the streets.",
+      "source": "NYT"
+    },
+    {
+      "title": "Dream Jobs",
+      "link": "https://www.nytimes.com/2026/12/20/briefing/dream-jobs.html",
+      "pubDate": "2026-12-20T12:30:38.000Z",
+      "image": null,
+      "author": "Jodi Rudoren",
+      "excerpt": "What’s it like to test products for a living?",
+      "source": "NYT"
+    },
+    {
+      "title": "Lost Grants, Changed Rules: Cancer Research Has Been Disrupted Under Trump",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
+      "pubDate": "2026-12-20T12:26:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/10/29/multimedia/cancer-promo-fbhc/cancer-promo-fbhc-mediumSquareAt3X.jpg",
+      "author": "Sarah Kliff and Irena Hwang",
+      "excerpt": "At a moment of major breakthroughs, the National Cancer Institute is caught in the Trump administration’s push to overhaul science funding.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Gilded Age is Actually A Black Show",
+      "link": "https://www.nytimes.com/2026/12/20/opinion/gilded-age-phylicia-rashad-black.html",
+      "pubDate": "2026-12-20T12:05:40.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/opinion/19givhan/19givhan-mediumSquareAt3X.png",
+      "author": "Robin Givhan",
+      "excerpt": "Phylicia Rashad’s presence in this 1880s world foreshadows the arrival of Clair Huxtable a century later.",
+      "source": "NYT"
+    },
+    {
+      "title": "Senate Approves Surveillance Extension, but Defense Bill Stalls",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/senate-defense-bill-fisa-iran.html",
+      "pubDate": "2026-12-20T10:05:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-cong-surveillance-law-01-lhvm/20dc-cong-surveillance-law-01-lhvm-mediumSquareAt3X.jpg",
+      "author": "Robert Jimison",
+      "excerpt": "The impasse over the National Defense Authorization Act threatened to end a more than six-decade streak of bipartisan action on the annual legislation in Congress.",
+      "source": "NYT"
+    },
+    {
+      "title": "The MAGA Bubble on the Beach, Where Trumpism Lives On",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/huntington-beach-maga.html",
+      "pubDate": "2026-12-20T10:01:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20nat-huntington-maga-pkhl/20nat-huntington-maga-pkhl-mediumSquareAt3X.jpg",
+      "author": "Jill Cowan",
+      "excerpt": "Republicans devoted to President Trump retained control of the City Council in Huntington Beach, Calif., long a conservative enclave in a liberal state. Mindful of the sweeping Democratic gains all around them, they pledge to govern with more comity.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
+      "pubDate": "2026-12-20T10:00:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-11-30-black-turnout-index/2026-11-30-black-turnout-index-mediumSquareAt3X-v12.png",
+      "author": "Emily Cochrane, Evan Reynolds, Luke Vrotsos and Christine Zhang",
+      "excerpt": "Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.",
+      "source": "NYT"
+    },
+    {
+      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
+      "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
+      "pubDate": "2026-12-20T10:00:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
+      "author": "Rebecca F. Elliott, Tyler Pager and Anatoly Kurmanaev",
+      "excerpt": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+      "source": "NYT"
+    },
+    {
       "title": "How Can A.I. Be Moving So Fast and Changing So Little?",
       "link": "https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html",
       "pubDate": "2026-12-20T07:08:58.000Z",
@@ -862,7 +952,7 @@
     {
       "title": "Congress Gives Final Approval to Landmark College Sports Bill",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-      "pubDate": "2026-12-20T06:51:42.000Z",
+      "pubDate": "2026-12-20T06:51:43.000Z",
       "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-collegesports-twvl/00dc-collegesports-twvl-mediumSquareAt3X.jpg",
       "author": "Carl Hulse",
       "excerpt": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
@@ -878,111 +968,12 @@
       "source": "NYT"
     },
     {
-      "title": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-      "link": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-      "pubDate": "2026-12-20T04:07:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/us/00dc-scotus-justice-promo/00dc-scotus-justice-promo-mediumSquareAt3X.jpg",
-      "author": "Michael S. Schmidt and Jodi Kantor",
-      "excerpt": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
-      "source": "NYT"
-    },
-    {
-      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
-      "link": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
-      "pubDate": "2026-12-20T00:59:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19VID-ISRAEL-PROTESTS-COVER-bmjt/19VID-ISRAEL-PROTESTS-COVER-bmjt-mediumSquareAt3X.jpg",
-      "author": "Aaron Boxerman",
-      "excerpt": "At least 20 people were arrested in a melee that included stone throwing and sound grenades, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
-      "source": "NYT"
-    },
-    {
-      "title": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-      "link": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-      "pubDate": "2026-12-20T00:45:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19dc-millers-02-cjft/19dc-millers-02-cjft-mediumSquareAt3X.jpg",
-      "author": "Elisabeth Bumiller",
-      "excerpt": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
-      "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-      "pubDate": "2026-12-19T21:38:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
-      "author": "Brooks Barnes",
-      "excerpt": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
-      "source": "NYT"
-    },
-    {
-      "title": "China Pulls ‘Dune’ After Costume Designer Credits Dalai Lama",
-      "link": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
-      "pubDate": "2026-12-19T21:26:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19cul-dune-china-lgbt/19cul-dune-china-lgbt-mediumSquareAt3X.jpg",
-      "author": "Derrick Bryson Taylor",
-      "excerpt": "“Dune: Part Three” was to premiere in China next week. Its costume designer said one ensemble had been inspired by the Tibetan spiritual leader whom China views as a separatist.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-      "pubDate": "2026-12-19T20:04:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
-      "author": "Michael Schwirtz, Julian E. Barnes and Adam Entous",
-      "excerpt": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
-      "source": "NYT"
-    },
-    {
-      "title": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
-      "link": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
-      "pubDate": "2026-12-19T18:17:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20poland-sabotage-promo-qpcv/20poland-sabotage-promo-qpcv-mediumSquareAt3X.jpg",
-      "author": "Andrew Higgins",
-      "excerpt": "The sudden appearance of provocative graffiti on Polish war monuments is an effort by Russia to drive a wedge between Poland and Ukraine, Polish authorities say.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Randy Villegas Won in California by Defying the Democrats’ Playbook",
-      "link": "https://www.nytimes.com/2026/12/19/us/politics/randy-villegas-central-valley-california.html",
-      "pubDate": "2026-12-19T15:34:18.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19pol-villegas-vftc/19pol-villegas-vftc-mediumSquareAt3X-v2.jpg",
-      "author": "Jennifer Medina",
-      "excerpt": "Randy Villegas ran for Congress in a California district long held by a Republican and won by 36 points. He has some theories about what worked.",
-      "source": "NYT"
-    },
-    {
-      "title": "Andrew Garfield Feels It All. Including in This Interview.",
-      "link": "https://www.nytimes.com/2026/12/19/magazine/andrew-garfield-interview.html",
-      "pubDate": "2026-12-19T10:15:07.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-interview-garfield-04/03mag-interview-garfield-04-mediumSquareAt3X.jpg",
-      "author": "David Marchese",
-      "excerpt": "The actor, who plays Sam Altman in his latest movie, is disgusted, overwhelmed — and flooded with gratitude.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
-      "link": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
-      "pubDate": "2026-12-19T10:02:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19ST-DUNESDAY-01-tcmj/19ST-DUNESDAY-01-tcmj-mediumSquareAt3X.jpg",
-      "author": "Sarah Bahr, Sophia June and Lanna Apisukh",
-      "excerpt": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
-      "source": "NYT"
-    },
-    {
-      "title": "For Trump, the Reckoning Is Almost Here",
-      "link": "https://www.nytimes.com/2026/12/18/opinion/maga-democrats-trump-money-accountability.html",
-      "pubDate": "2026-12-18T20:14:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/opinion/18goldberg/18goldberg-mediumSquareAt3X.jpg",
-      "author": "Michelle Goldberg",
-      "excerpt": "Democrats have to figure out how to redress this administration’s iniquities without getting stuck in a partisan tit-for-tat.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Oddest Decorating Plan? Paint a Granite Landmark White.",
-      "link": "https://www.nytimes.com/2026/12/18/arts/design/trump-eisenhower-building-granite.html",
-      "pubDate": "2026-12-18T19:46:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18cul-kimmelman-eisenhower-wpgb/18cul-kimmelman-eisenhower-wpgb-mediumSquareAt3X.jpg",
-      "author": "Michael Kimmelman",
-      "excerpt": "A fresh lawsuit challenges the president’s plans to remake sites around the capital, including the lesser-known Eisenhower Executive Office Building.",
+      "title": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
+      "link": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+      "pubDate": "2026-12-18T15:35:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/04/climate/00cli-colossal-promo/00cli-colossal-promo-mediumSquareAt3X.jpg",
+      "author": "Claire Brown, Catrin Einhorn and Carl Zimmer",
+      "excerpt": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
       "source": "NYT"
     }
   ]
