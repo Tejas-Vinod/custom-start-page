@@ -1,10 +1,10 @@
 {
   "spaceNews": [
     {
-      "title": "Live coverage: SpaceX attempts full rocket recovery with Starship Flight 16",
+      "title": "Propellant-system leak causes scrub of Starship Flight 16",
       "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
       "pubDate": "2026-12-20T14:24:25.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219_Starship_Flight_16_stack_night.jpeg",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261220_Starship_Flight-16_scrub.jpg",
       "author": "Will Robinson-Smith",
       "excerpt": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 20 at 3:01 p.m. CST (4:01 p.m. EST / 2101 UTC)",
       "source": "Spaceflight Now"
@@ -851,6 +851,51 @@
   ],
   "nytNews": [
     {
+      "title": "John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/mcentee-vance-turning-point-conservatives.html",
+      "pubDate": "2026-12-20T21:08:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-tpusa-far-right-kgtl/20pol-tpusa-far-right-kgtl-mediumSquareAt3X.jpg",
+      "author": "Robert Draper and Emily Davies",
+      "excerpt": "At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.",
+      "source": "NYT"
+    },
+    {
+      "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
+      "pubDate": "2026-12-20T20:14:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-vance-TPUSA-pghk/20pol-vance-TPUSA-pghk-mediumSquareAt3X.jpg",
+      "author": "Emily Davies",
+      "excerpt": "Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
+      "source": "NYT"
+    },
+    {
+      "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
+      "link": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
+      "pubDate": "2026-12-20T19:57:54.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20nat-advent-calendar-01-hmqp/20nat-advent-calendar-01-hmqp-mediumSquareAt3X.jpg",
+      "author": "Ruth Graham",
+      "excerpt": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
+      "source": "NYT"
+    },
+    {
+      "title": "South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’",
+      "link": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
+      "pubDate": "2026-12-20T19:00:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00dc-safrica-ambassador-promo-hzbw/00dc-safrica-ambassador-promo-hzbw-mediumSquareAt3X.jpg",
+      "author": "Zolan Kanno-Youngs and John Eligon",
+      "excerpt": "In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”",
+      "source": "NYT"
+    },
+    {
+      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
+      "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
+      "pubDate": "2026-12-20T18:41:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
+      "author": "Hannah Beech, Sajal Pradhan and Binod Ghimire",
+      "excerpt": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
+      "source": "NYT"
+    },
+    {
       "title": "Cancer Research Has Been Disrupted Under Trump",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/cancer-research-trump.html",
       "pubDate": "2026-12-20T18:38:26.000Z",
@@ -860,21 +905,21 @@
       "source": "NYT"
     },
     {
-      "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
-      "pubDate": "2026-12-20T18:31:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-vance-TPUSA-pghk/20pol-vance-TPUSA-pghk-mediumSquareAt3X.jpg",
-      "author": "Emily Davies",
-      "excerpt": "Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
-      "source": "NYT"
-    },
-    {
       "title": "‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews",
       "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
       "pubDate": "2026-12-20T17:48:15.000Z",
       "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
       "author": "Brooks Barnes",
       "excerpt": "The Marvel movie collected $365 million in North America, probably cannibalizing ticket sales for “Dune: Part Three,” which nonetheless had a sizable $78 million debut.",
+      "source": "NYT"
+    },
+    {
+      "title": "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49",
+      "link": "https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html",
+      "pubDate": "2026-12-20T17:31:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/obituaries/20obit-kovich-promo-meta/20obit-kovich-promo-meta-mediumSquareAt3X.png",
+      "author": "Penelope Green",
+      "excerpt": "Her motto was “I can do hard things,” and she did, working long shifts and making remote home visits. On Oct. 31, she went for a run and didn’t return.",
       "source": "NYT"
     },
     {
@@ -896,15 +941,6 @@
       "source": "NYT"
     },
     {
-      "title": "Eisenkot Vows Not to ‘Surrender’ as Israeli Protests Turn Violent Again",
-      "link": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
-      "pubDate": "2026-12-20T16:34:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-israel-aftermath-01-gzqk/20int-israel-aftermath-01-gzqk-mediumSquareAt3X.jpg",
-      "author": "Aaron Boxerman and Heedo Abu Laban",
-      "excerpt": "Right-wing opponents of Gadi Eisenkot’s government clashed with the police and chanted anti-Arab slogans. Since losing power, Benjamin Netanyahu has urged his supporters onto the streets.",
-      "source": "NYT"
-    },
-    {
       "title": "After Food Stamp Cuts, Everyone Is Asking This Grocer for Help",
       "link": "https://www.nytimes.com/2026/12/20/us/food-stamp-cuts-grocer-nevada.html",
       "pubDate": "2026-12-20T14:15:01.000Z",
@@ -916,28 +952,10 @@
     {
       "title": "As the U.S. Condemns Atrocities in Sudan, It Prepares to Deport Sudanese Immigrants",
       "link": "https://www.nytimes.com/2026/12/20/us/politics/trump-sudan-tps.html",
-      "pubDate": "2026-12-20T13:12:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-immig-qhbt/20dc-immig-qhbt-mediumSquareAt3X.jpg",
+      "pubDate": "2026-12-20T13:12:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-immig-qhbt/20dc-immig-qhbt-mediumSquareAt3X-v2.jpg",
       "author": "Zolan Kanno-Youngs and Hamed Aleaziz",
       "excerpt": "The Trump administration has ended deportation protections for immigrants from Sudan even as other officials have described “the worst types of fighting and violence” there. It is part of a pattern.",
-      "source": "NYT"
-    },
-    {
-      "title": "Dream Jobs",
-      "link": "https://www.nytimes.com/2026/12/20/briefing/dream-jobs.html",
-      "pubDate": "2026-12-20T12:30:38.000Z",
-      "image": null,
-      "author": "Jodi Rudoren",
-      "excerpt": "What’s it like to test products for a living?",
-      "source": "NYT"
-    },
-    {
-      "title": "We Should Treat Divorce Like the Tragedy It Is",
-      "link": "https://www.nytimes.com/2026/12/20/opinion/divorce-parties-marriage.html",
-      "pubDate": "2026-12-20T11:53:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/opinion/20perry/20perry-mediumSquareAt3X.jpg",
-      "author": "Louise Perry",
-      "excerpt": "The case for a solemn breakup.",
       "source": "NYT"
     },
     {
@@ -950,21 +968,12 @@
       "source": "NYT"
     },
     {
-      "title": "How Black Voter Turnout in the Midterm Elections Drove Wins in the South",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/midterm-elections-black-voter-turnout-democrats.html",
-      "pubDate": "2026-12-20T10:00:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-11-30-black-turnout-index/2026-11-30-black-turnout-index-mediumSquareAt3X-v12.png",
-      "author": "Emily Cochrane, Evan Reynolds, Luke Vrotsos and Christine Zhang",
-      "excerpt": "Across the South, Black voters showed up in record numbers, driving Democratic gains in a region dominated by conservatives.",
-      "source": "NYT"
-    },
-    {
-      "title": "Venezuela Gave Trump the Control Over Oil He Has Long Coveted",
-      "link": "https://www.nytimes.com/2026/12/20/business/energy-environment/trump-veneuela-oil-betancourt.html",
-      "pubDate": "2026-12-20T10:00:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-trump-oil--01-vmjg/00biz-trump-oil--01-vmjg-mediumSquareAt3X.jpg",
-      "author": "Rebecca F. Elliott, Tyler Pager and Anatoly Kurmanaev",
-      "excerpt": "President Trump’s highly unorthodox deal with a Venezuelan billionaire put him closer to his long-sought goal of exerting U.S. control over foreign oil.",
+      "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+      "link": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
+      "pubDate": "2026-12-20T05:01:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-safrica-immigration-top-photo-qpjl/20int-safrica-immigration-top-photo-qpjl-mediumSquareAt3X.jpg",
+      "author": "John Eligon",
+      "excerpt": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.",
       "source": "NYT"
     },
     {
@@ -974,6 +983,15 @@
       "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19NAT-SOMALIS-01-pmtk/19NAT-SOMALIS-01-pmtk-mediumSquareAt3X.jpg",
       "author": "Jack Healy, Pooja Salhotra and Jeff Ernst",
       "excerpt": "Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Review: Action-Packed but Tough to Follow",
+      "link": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html",
+      "pubDate": "2026-12-15T23:50:29.000Z",
+      "image": null,
+      "author": "Maya Phillips",
+      "excerpt": "The film is a two-and-a-half-hour-long hodgepodge of collisions: planets colliding, timelines colliding, franchises colliding.",
       "source": "NYT"
     }
   ]
