@@ -1,6 +1,33 @@
 {
   "spaceNews": [
     {
+      "title": "Space Force expands flexible career pathways for Guardians",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4682717/space-force-expands-flexible-career-pathways-for-guardians/",
+      "pubDate": "2026-12-21T14:31:00.000Z",
+      "image": "https://media.defense.gov/2026/Dec/21/2004048951/700/700/0/261208-F-YT028-1095.JPG",
+      "author": "Tech. Sgt. Michael Campbell",
+      "excerpt": "The effort advances a modern talent management model that encourages continued service through varying life and career trajectories.",
+      "source": "Space Force"
+    },
+    {
+      "title": "2026 Wrapped: Orbital Data Centers",
+      "link": "https://payloadspace.com/2026-wrapped-orbital-data-centers/",
+      "pubDate": "2026-12-21T13:30:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/08/HO5q0AEWsAAas_v-200x200.jpeg",
+      "author": "Victoria Woodburn",
+      "excerpt": "Orbital data centers (ODCs) spent 2026 in an \"it's complicated\" relationship with just about everyone. The post 2026 Wrapped: Orbital Data Centers appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "pubDate": "2026-12-21T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professi",
+      "source": "NASA"
+    },
+    {
       "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
       "link": "https://spaceflightnow.com/2026/12/20/live-coverage-arianespace-to-launch-metop-sgb1-following-ground-system-issue/",
       "pubDate": "2026-12-20T23:40:59.000Z",
@@ -115,15 +142,6 @@
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a060000/a060000/a060002/EIC_WaterResources_Image_preview.png?w=150&#038;h=150&#038;fit=clip",
       "author": "",
       "excerpt": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts ",
-      "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-      "pubDate": "2026-12-18T15:42:24.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/2026-niac-ph-ii-web-graphic-banner-montage-final.png?w=2048",
-      "author": "Loura Hall",
-      "excerpt": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase p",
       "source": "NASA"
     },
     {
@@ -404,15 +422,6 @@
       "author": "Astronomy Staff",
       "excerpt": "Is it possible to see meteors on Mars, or is the atmosphere too thin? Allan BurgerPassaic, New Jersey We use the term meteor to refer to the effect produced when material from space enters a planet’s atmosphere. Friction between the air and the fast-moving object creates light. If any part of the object survives to imp",
       "source": "Astronomy Magazine"
-    },
-    {
-      "title": "ILRS Member Kazakhstan Joins the Artemis Accords",
-      "link": "https://payloadspace.com/ilrs-member-kazakhstan-joins-the-artemis-accords/",
-      "pubDate": "2026-12-14T13:00:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/nhq202612130004-14b767-200x200.jpg",
-      "author": "Douglas Gorman",
-      "excerpt": "Kazakhstan became the 79th member of the Artemis Accords on Sunday, making it the fourth nation to sign on to both Artemis and ILRS. The post ILRS Member Kazakhstan Joins the Artemis Accords appeared first on Payload.",
-      "source": "Payload"
     },
     {
       "title": "Will Titan be the first place humans dive in the ocean of another world?",
@@ -746,15 +755,6 @@
       "author": "Pentagon News",
       "excerpt": "The U.S. Space Force will replace its competitive promotion board for sergeant with the Fully Qualified Enlisted Promotion System, effective Jan. 1, 2027, with the first promotions under the new system taking place Feb. 1, 2027.",
       "source": "Space Force"
-    },
-    {
-      "title": "DAF launches Modern Mobile Work initiative",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4662059/daf-launches-modern-mobile-work-initiative/",
-      "pubDate": "2026-12-02T15:00:00.000Z",
-      "image": null,
-      "author": "Pentagon News",
-      "excerpt": "The DAF launched the Modern Mobile Work initiative to provide Airmen, Guardians and civilian employees secure access to Microsoft 365 applications on eligible personal devices.",
-      "source": "Space Force"
     }
   ],
   "industryNews": [
@@ -851,75 +851,165 @@
   ],
   "nytNews": [
     {
-      "title": "Frankie Valli, Sky-High Voice of the Four Seasons, Has Died",
+      "title": "Amy Klobuchar to Appoint Rep. Kelly Morrison as Her Senate Successor in Minnesota",
+      "link": "https://www.nytimes.com/2026/12/21/us/politics/klobuchar-morrison-minnesota-senate.html",
+      "pubDate": "2026-12-21T14:59:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21pol-minnesota-senate-mpjq/21pol-minnesota-senate-mpjq-mediumSquareAt3X.jpg",
+      "author": "Shane Goldmacher",
+      "excerpt": "Amy Klobuchar, whose victory in the Minnesota governor’s race this fall gave her the power to choose her successor, said that she had picked Ms. Morrison, a physician.",
+      "source": "NYT"
+    },
+    {
+      "title": "Mamdani Struggles to Handle the Heat of New York’s Racial Politics",
+      "link": "https://www.nytimes.com/2026/12/21/nyregion/mamdani-jacky-liang-racial-politics.html",
+      "pubDate": "2026-12-21T14:53:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20met-mamdani-racial-politics-01-kcjt/20met-mamdani-racial-politics-01-kcjt-mediumSquareAt3X.jpg",
+      "author": "Jeffery C. Mays and Sally Goldenberg",
+      "excerpt": "Mayor Zohran Mamdani’s critics say he has been unsure in navigating racial and ethnic dynamics in one of the most diverse cities in the world.",
+      "source": "NYT"
+    },
+    {
+      "title": "British Man Sentenced to Life in Prison for Drugging and Raping Wife Along With Others",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+      "pubDate": "2026-12-21T14:52:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-sentencing-1-qpwz/21int-uk-drug-rape-sentencing-1-qpwz-mediumSquareAt3X.jpg",
+      "author": "Michael D. Shear",
+      "excerpt": "Philip Young invited men to sexually assault his unconscious wife, Joanne Young, for over a decade. The case echoed that of Gisèle Pelicot in France.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More",
+      "link": "https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html",
+      "pubDate": "2026-12-21T14:21:12.000Z",
+      "image": null,
+      "author": "The New York Times",
+      "excerpt": "From blockbusters (“The Odyssey” and “Spider-Man: Brand New Day”) to small gems (“The Invite”), these films topped our poll of newsroom experts.",
+      "source": "NYT"
+    },
+    {
+      "title": "Inside the Alumni Campaign to Protect Cornell’s Fraternities",
+      "link": "https://www.nytimes.com/2026/12/21/nyregion/cornell-fraternities-donors-jane-doe.html",
+      "pubDate": "2026-12-21T13:58:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00met-cornell-frat-finances-top-01-tzkm/00met-cornell-frat-finances-top-01-tzkm-mediumSquareAt3X.jpg",
+      "author": "Nicole Hong and Amy Julia Harris",
+      "excerpt": "As administrators rethink the university’s approach to Greek life after gang rape allegations, they face powerful resistance from alumni donors.",
+      "source": "NYT"
+    },
+    {
+      "title": "Something Very Disturbing Happened to My Favorite Movie",
+      "link": "https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html",
+      "pubDate": "2026-12-21T13:44:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/opinion/21cass1/21cass1-mediumSquareAt3X.jpg",
+      "author": "Oren Cass",
+      "excerpt": "It’s about honor.",
+      "source": "NYT"
+    },
+    {
+      "title": "Frankie Valli, Sky-High Voice of the Four Seasons, Dies at 92",
       "link": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
-      "pubDate": "2026-12-21T05:01:17.000Z",
+      "pubDate": "2026-12-21T13:23:19.000Z",
       "image": "https://static01.nyt.com/images/2026/06/01/multimedia/00Valli-ADV-zhml/00Valli-ADV-zhml-mediumSquareAt3X.jpg",
       "author": "Gavin Edwards",
       "excerpt": "His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.",
       "source": "NYT"
     },
     {
+      "title": "Young Conservatives at Turning Point Conference See a ‘Betrayal’ by Trump",
+      "link": "https://www.nytimes.com/2026/12/21/us/politics/young-conservatives-trump-anger-turning-point.html",
+      "pubDate": "2026-12-21T13:11:47.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21pol-tpusa-young-conservatives1-cltm/21pol-tpusa-young-conservatives1-cltm-mediumSquareAt3X-v2.jpg",
+      "author": "John Yoon",
+      "excerpt": "Many blamed the president for sweeping midterm losses and a shift in their demographic away from the G.O.P. Now, they are looking to chart a new course for the party.",
+      "source": "NYT"
+    },
+    {
+      "title": "New Mexico Democrats Use Oil and Gas Wealth to Bankroll Growing Wish List",
+      "link": "https://www.nytimes.com/2026/12/21/us/new-mexico-oil-gas-money-democrats-funding.html",
+      "pubDate": "2026-12-21T13:08:40.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-newmexico-billions-1-ztlc/21nat-newmexico-billions-1-ztlc-mediumSquareAt3X.jpg",
+      "author": "Reis Thebault",
+      "excerpt": "Democrats taking control around the country will confront tight budgets. But in New Mexico, the main question is how to spend $75 billion in wealth from those energy industries.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Eyewitness",
+      "link": "https://www.nytimes.com/2026/12/21/briefing/nyt-anniversary-china.html",
+      "pubDate": "2026-12-21T11:27:25.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/21themorning-nl18PROJECTS-175-KAHN-02-hmjl-copy/18PROJECTS-175-KAHN-02-hmjl-mediumSquareAt3X.jpg",
+      "author": "Sam Sifton",
+      "excerpt": "We take a trip to the past for The Times’s 175th anniversary.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump’s Immigration Push Is ‘Crushing’ U.S. Attorneys’ Offices",
+      "link": "https://www.nytimes.com/2026/12/21/us/trump-immigration-doj-justice-department.html",
+      "pubDate": "2026-12-21T11:13:36.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00nat-immig-usao-01-vkjf/00nat-immig-usao-01-vkjf-mediumSquareAt3X-v2.jpg",
+      "author": "Danny Hakim and Matt Zdun",
+      "excerpt": "An overwhelming caseload. Legal gridlock. A shift from traditional crime-fighting. The cost of President Trump’s mass deportation campaign is now coming into focus.",
+      "source": "NYT"
+    },
+    {
+      "title": "What We Know About Iran’s Military Budget",
+      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-military-budget-oil-takeaways.html",
+      "pubDate": "2026-12-21T10:11:10.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00int-iran-budget-takeaways-kvfp/00int-iran-budget-takeaways-kvfp-mediumSquareAt3X.jpg",
+      "author": "Yeganeh Torbati",
+      "excerpt": "The armed forces have built a self-sustaining system that has allowed them to replenish their arsenal and hold their own in the U.S.-Israeli war, our reporting found.",
+      "source": "NYT"
+    },
+    {
+      "title": "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine",
+      "link": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+      "pubDate": "2026-12-21T10:10:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/11/multimedia/00int-Iran-Budget-mfqz/00int-Iran-Budget-mfqz-mediumSquareAt3X.jpg",
+      "author": "Yeganeh Torbati",
+      "excerpt": "An analysis of years of public spending reveals how generals built an arsenal that could ensure their survival at any cost. Ordinary Iranians paid the price.",
+      "source": "NYT"
+    },
+    {
+      "title": "Five Takeaways From the Times Investigation Into David Ellison’s Megamerger",
+      "link": "https://www.nytimes.com/2026/12/21/magazine/ellisons-skydance-takeaways.html",
+      "pubDate": "2026-12-21T10:02:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/magazine/00mag-Ellisons-Takeaways/00mag-Ellisons-Takeaways-mediumSquareAt3X.jpg",
+      "author": "Jonathan Mahler and Jim Rutenberg",
+      "excerpt": "With help from his billionaire father and the Trump administration, he has created a media empire unlike any other.",
+      "source": "NYT"
+    },
+    {
+      "title": "Data Center Developers Bet Texas Democrats Won’t Derail Them",
+      "link": "https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html",
+      "pubDate": "2026-12-21T10:00:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-texas-datacenters--01-gmjv/00biz-texas-datacenters--01-gmjv-mediumSquareAt3X.jpg",
+      "author": "Rebecca F. Elliott, Jesus Jiménez and Karen Weise",
+      "excerpt": "The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
+      "source": "NYT"
+    },
+    {
+      "title": "David Ellison’s Scorched-Earth Campaign to Forge a Media Empire",
+      "link": "https://www.nytimes.com/2026/12/21/magazine/david-larry-ellison-skydance-warner-bros.html",
+      "pubDate": "2026-12-21T10:00:36.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/magazine/03mag-ellison-top/03mag-ellison-top-mediumSquareAt3X.jpg",
+      "author": "Jonathan Mahler and Jim Rutenberg",
+      "excerpt": "The inside story of the norm-shattering $111 billion deal to form what could be the world’s most powerful media company.",
+      "source": "NYT"
+    },
+    {
       "title": "Trump Administration Pressures E.U. on Migration With Questionnaire",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/with-a-questionnaire-trump-administration-pressures-eu-on-migration.html",
-      "pubDate": "2026-12-21T05:01:15.000Z",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/trump-eu-migration-questionnaire.html",
+      "pubDate": "2026-12-21T08:45:38.000Z",
       "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-europe-us-migrants-photo1-tbhc/21int-europe-us-migrants-photo1-tbhc-mediumSquareAt3X.jpg",
       "author": "Jeanna Smialek",
       "excerpt": "In a document reviewed by The New York Times, the U.S. embassy asked the European Union to explain how it was cracking down on migration.",
       "source": "NYT"
     },
     {
-      "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
-      "pubDate": "2026-12-21T05:01:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-uk-drug-rape-01-wgmf/21int-uk-drug-rape-01-wgmf-mediumSquareAt3X.jpg",
-      "author": "Megan Specia",
-      "excerpt": "The Gisèle Pelicot case was initially viewed by many as an aberration. But the British authorities say drug-facilitated sexual offending is more widespread than previously thought.",
-      "source": "NYT"
-    },
-    {
-      "title": "India’s New Rules Led Meta to Remove 5.4 Million Social Media Posts",
-      "link": "https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html",
-      "pubDate": "2026-12-21T05:01:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-india-censorship-photo2-flpk/21int-india-censorship-photo2-flpk-mediumSquareAt3X.jpg",
-      "author": "Zane Irwin",
-      "excerpt": "New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.",
-      "source": "NYT"
-    },
-    {
-      "title": "Ukraine Launches Fresh Strikes on Key Crimean Bridge",
-      "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
-      "pubDate": "2026-12-21T02:50:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-ukraine-attack-01-qljz/20int-ukraine-attack-01-qljz-mediumSquareAt3X.jpg",
-      "author": "Andrew E. Kramer",
-      "excerpt": "Destroying the structure, the only one connecting Russia to the occupied Crimean Peninsula, has long been one of Ukraine’s main objectives.",
-      "source": "NYT"
-    },
-    {
-      "title": "After Long Standstill, Federal Election Commission Can Resume Its Work",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/federal-election-commission-senate-confirm-nominees.html",
-      "pubDate": "2026-12-21T02:32:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/us/20pol-fec/20pol-fec-mediumSquareAt3X.jpg",
-      "author": "Bayliss Wagner",
-      "excerpt": "The Senate confirmed two new Federal Election Commission members, restoring the agency’s ability to resume its work after nearly 20 months at a standstill. But it could still face gridlock.",
-      "source": "NYT"
-    },
-    {
       "title": "Trump Officials Celebrate Immigrant Exodus With an Eye Toward Accelerating It",
       "link": "https://www.nytimes.com/2026/12/20/us/trump-immigration-economy.html",
-      "pubDate": "2026-12-21T01:10:52.000Z",
+      "pubDate": "2026-12-21T01:10:53.000Z",
       "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20dc-immig-census-fhbp/20dc-immig-census-fhbp-mediumSquareAt3X.jpg",
       "author": "Madeleine Ngo, Zolan Kanno-Youngs and Lydia DePillis",
       "excerpt": "Officials including the White House chief of staff Stephen Miller exulted in news that more people had left the United States than arrived because of the recent immigration crackdown.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Gilded Age is Actually A Black Show",
-      "link": "https://www.nytimes.com/2026/12/20/opinion/gilded-age-phylicia-rashad-black.html",
-      "pubDate": "2026-12-20T22:46:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/opinion/19givhan/19givhan-mediumSquareAt3X.png",
-      "author": "Robin Givhan",
-      "excerpt": "Phylicia Rashad’s presence in this 1880s world foreshadows the arrival of Clair Huxtable a century later.",
       "source": "NYT"
     },
     {
@@ -929,78 +1019,6 @@
       "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-tpusa-far-right-kgtl/20pol-tpusa-far-right-kgtl-mediumSquareAt3X.jpg",
       "author": "Robert Draper and Emily Davies",
       "excerpt": "At Turning Point USA’s annual festival, the former Trump White House aide John McEntee created a stir, and far-right activists heckling the vice president later chanted his name.",
-      "source": "NYT"
-    },
-    {
-      "title": "Vance 2028? At Turning Point Conference, Young Conservatives Aren’t Sold.",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/vance-2028-turning-point-conservatives.html",
-      "pubDate": "2026-12-20T20:14:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20pol-vance-TPUSA-pghk/20pol-vance-TPUSA-pghk-mediumSquareAt3X.jpg",
-      "author": "Emily Davies",
-      "excerpt": "Vice President JD Vance’s appearance at an annual gathering put a spotlight on some of the hurdles he faces as he considers whether to run for president.",
-      "source": "NYT"
-    },
-    {
-      "title": "Sex Toys? Beer? Tinned Fish? There’s an Advent Calendar for That.",
-      "link": "https://www.nytimes.com/2026/12/20/us/advent-gift-calendars-christmas.html",
-      "pubDate": "2026-12-20T19:57:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20nat-advent-calendar-01-hmqp/20nat-advent-calendar-01-hmqp-mediumSquareAt3X.jpg",
-      "author": "Ruth Graham",
-      "excerpt": "A season of spiritual preparation for Christmas has spawned a $2.6 billion industry, with calendars offering every imaginable toy and much more.",
-      "source": "NYT"
-    },
-    {
-      "title": "South Africa’s U.S. Ambassador Dismisses Trump’s White Genocide Claims as ‘Nonsense’",
-      "link": "https://www.nytimes.com/2026/12/20/us/politics/south-africa-us-ambassador-trump.html",
-      "pubDate": "2026-12-20T19:00:26.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00dc-safrica-ambassador-promo-hzbw/00dc-safrica-ambassador-promo-hzbw-mediumSquareAt3X.jpg",
-      "author": "Zolan Kanno-Youngs and John Eligon",
-      "excerpt": "In interviews with The New York Times, Ambassador Roelf Meyer drew on his past to push back against President Trump’s talk of white “genocide.”",
-      "source": "NYT"
-    },
-    {
-      "title": "How Pride and Politics Contributed to Nepal’s Flood Catastrophe",
-      "link": "https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html",
-      "pubDate": "2026-12-20T18:41:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-nepal-floods-accountability-02-vjgl/08int-nepal-floods-accountability-02-vjgl-mediumSquareAt3X.jpg",
-      "author": "Hannah Beech, Sajal Pradhan and Binod Ghimire",
-      "excerpt": "A Times investigation found that Nepal rejected help for days, while China did not respond to a request for information before the flood killed thousands.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews",
-      "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-      "pubDate": "2026-12-20T17:48:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
-      "author": "Brooks Barnes",
-      "excerpt": "The Marvel movie collected $365 million in North America, probably cannibalizing ticket sales for “Dune: Part Three,” which nonetheless had a sizable $78 million debut.",
-      "source": "NYT"
-    },
-    {
-      "title": "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49",
-      "link": "https://www.nytimes.com/2026/12/20/health/heather-kovich-dead.html",
-      "pubDate": "2026-12-20T17:31:37.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/obituaries/20obit-kovich-promo-meta/20obit-kovich-promo-meta-mediumSquareAt3X.png",
-      "author": "Penelope Green",
-      "excerpt": "Her motto was “I can do hard things,” and she did, working long shifts and making remote home visits. On Oct. 31, she went for a run and didn’t return.",
-      "source": "NYT"
-    },
-    {
-      "title": "Somali Refugees Feel Fresh Fear After Rubio Deportation Threat",
-      "link": "https://www.nytimes.com/2026/12/19/us/somali-refugees-fear-deportation.html",
-      "pubDate": "2026-12-20T01:56:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19NAT-SOMALIS-01-pmtk/19NAT-SOMALIS-01-pmtk-mediumSquareAt3X.jpg",
-      "author": "Jack Healy, Pooja Salhotra and Jeff Ernst",
-      "excerpt": "Thousands of Somalis who were admitted to the United States after undergoing rigorous screening have been deemed a threat to the country by the U.S. State Department.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Review: Action-Packed but Tough to Follow",
-      "link": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html",
-      "pubDate": "2026-12-15T23:50:29.000Z",
-      "image": null,
-      "author": "Maya Phillips",
-      "excerpt": "The film is a two-and-a-half-hour-long hodgepodge of collisions: planets colliding, timelines colliding, franchises colliding.",
       "source": "NYT"
     }
   ]
