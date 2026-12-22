@@ -1,6 +1,15 @@
 {
   "spaceNews": [
     {
+      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+      "pubDate": "2026-12-22T05:05:00.000Z",
+      "image": null,
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional ",
+      "source": "NASA"
+    },
+    {
       "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
       "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
       "pubDate": "2026-12-21T23:43:48.000Z",
@@ -98,15 +107,6 @@
       "author": "Victoria Woodburn",
       "excerpt": "Orbital data centers (ODCs) spent 2026 in an \"it's complicated\" relationship with just about everyone. The post 2026 Wrapped: Orbital Data Centers appeared first on Payload.",
       "source": "Payload"
-    },
-    {
-      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
-      "pubDate": "2026-12-21T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/NGC1365_Bayliss.jpg?w=2048&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professi",
-      "source": "NASA"
     },
     {
       "title": "Live coverage: Arianespace to launch Metop-SGB1 following ground system issue",
@@ -851,165 +851,147 @@
   ],
   "nytNews": [
     {
-      "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
-      "link": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
-      "pubDate": "2026-12-22T01:26:43.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21pol-mcentee-trump-01-vgwm/21pol-mcentee-trump-01-vgwm-mediumSquareAt3X.jpg",
-      "author": "Emily Davies",
-      "excerpt": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.",
+      "title": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
+      "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
+      "pubDate": "2026-12-22T10:37:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
+      "author": "Andrew E. Kramer and David Guttenfelder",
+      "excerpt": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a steelworks that has become a target for economic warfare.",
       "source": "NYT"
     },
     {
-      "title": "‘They’re Here’ and the Year the People of Minneapolis Saved America",
-      "link": "https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html",
-      "pubDate": "2026-12-22T01:00:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21goldberg-plqj/21goldberg-plqj-mediumSquareAt3X.jpg",
-      "author": "Michelle Goldberg",
-      "excerpt": "Watching the new documentary ‘They’re Here’ is a reminder of how far America has traveled in 2026, from true dread to the beginnings of hope.",
+      "title": "Why I’m Not an A.I. Doomer",
+      "link": "https://www.nytimes.com/2026/12/22/opinion/ai-jobs-innovation.html",
+      "pubDate": "2026-12-22T10:03:17.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22stephens-mhfl/22stephens-mhfl-mediumSquareAt3X.jpg",
+      "author": "Bret Stephens",
+      "excerpt": "Artificial intelligence will come with difficult disruptions, but it will also open bright possibilities.",
       "source": "NYT"
     },
     {
-      "title": "They Warned Other Immigrants About ICE. Then They Were Detained.",
-      "link": "https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html",
-      "pubDate": "2026-12-22T01:00:22.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00met-ice-social-01-vjgh/00met-ice-social-01-vjgh-mediumSquareAt3X.jpg",
-      "author": "Maria Cramer, Luis Ferré-Sadurní and Hamed Aleaziz",
-      "excerpt": "Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too.",
+      "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "pubDate": "2026-12-22T10:02:40.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-vidcover/22dc-prexy-mvzh-mediumSquareAt3X.jpg",
+      "author": "Katie Rogers",
+      "excerpt": "The face-to-face meeting in at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.",
       "source": "NYT"
     },
     {
-      "title": "In This U.S. Boat Strike, a Rare Case of Survivors",
-      "link": "https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html",
-      "pubDate": "2026-12-21T23:59:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-boat-strike-ltkz/21dc-boat-strike-ltkz-mediumSquareAt3X.jpg",
-      "author": "Eric Schmitt, Genevieve Glatsky and Annie Correal",
-      "excerpt": "Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.",
+      "title": "Santa’s Wonderland: What It Takes for Texas to Build a Christmas Theme Park",
+      "link": "https://www.nytimes.com/2026/12/22/us/santas-wonderland-texas-christmas-park.html",
+      "pubDate": "2026-12-22T10:02:10.000Z",
+      "image": null,
+      "author": "Sasha von Oldershausen and Christopher Lee",
+      "excerpt": "At Santa’s Wonderland in College Station, Texas, snow falls in 75-degree weather and four Santas take great care to look like one.",
       "source": "NYT"
     },
     {
-      "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
-      "link": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
-      "pubDate": "2026-12-21T23:49:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-UNKNOWNS-MOND-02-zklh/21SCI-UNKNOWNS-MOND-03-zklh-mediumSquareAt3X.jpg",
-      "author": "Katrina Miller",
-      "excerpt": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.",
+      "title": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane",
+      "link": "https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html",
+      "pubDate": "2026-12-22T10:01:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00nat-immig-deportations-1-hzbq/00nat-immig-deportations-1-hzbq-mediumSquareAt3X.jpg",
+      "author": "Miriam Jordan",
+      "excerpt": "A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.",
       "source": "NYT"
     },
     {
-      "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
-      "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
-      "pubDate": "2026-12-21T23:38:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-assess-top-zgcl/21dc-assess-top-zgcl-mediumSquareAt3X.jpg",
-      "author": "David E. Sanger",
-      "excerpt": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
+      "title": "A Philosophy of Attention That Is Changing How I Live",
+      "link": "https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
+      "pubDate": "2026-12-22T10:01:42.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/opinion/22eks-ogieblyn-image01/22eks-ogieblyn-image01-mediumSquareAt3X.png",
+      "author": "Ezra Klein and Kristin Lin",
+      "excerpt": "The writer Meghan O’Gieblyn discusses the works of Iris Murdoch and Simone Weil, and how turning our minds toward beauty and “the good” can transform us.",
+      "source": "NYT"
+    },
+    {
+      "title": "Thousands of Legal Immigrants Are Losing U.S. Health Insurance",
+      "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+      "pubDate": "2026-12-22T10:01:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg",
+      "author": "Reed Abelson and Tara Siegel Bernard",
+      "excerpt": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+      "source": "NYT"
+    },
+    {
+      "title": "Have Yourself a Mall-y Christmas",
+      "link": "https://www.nytimes.com/2026/12/22/style/mall-resurgence-holiday-shopping.html",
+      "pubDate": "2026-12-22T10:01:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22MALLY-CHRISTMAS-01-kvgz/22MALLY-CHRISTMAS-01-kvgz-mediumSquareAt3X.jpg",
+      "author": "Steven Kurutz and Lauren Lancaster",
+      "excerpt": "In scenes reminiscent of the 1980s, crowds have returned to the mall this holiday season. “I’m not a fan of buying online,” one shopper said.",
+      "source": "NYT"
+    },
+    {
+      "title": "Latin America’s Oldest Democracy is Facing a Stress Test",
+      "link": "https://www.nytimes.com/2026/12/22/world/americas/costa-rica-democracy.html",
+      "pubDate": "2026-12-22T10:00:39.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00int-costa-rica-democracy-01-htpw/00int-costa-rica-democracy-01-htpw-mediumSquareAt3X-v3.jpg",
+      "author": "Simon Romero",
+      "excerpt": "Right-wing leaders have tried to weaken judges, prosecutors and journalists, straining the checks that have helped make Costa Rica one of Latin America’s stablest and most democratic nations.",
+      "source": "NYT"
+    },
+    {
+      "title": "Amid Pardons for Trump Allies, Rejections for Long-Serving Black Inmates",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-pardons-black-inmates.html",
+      "pubDate": "2026-12-22T10:00:34.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/dc-clemency-rejections-wpcv/dc-clemency-rejections-wpcv-mediumSquareAt3X.jpg",
+      "author": "Kenneth P. Vogel and Andrea Fuller",
+      "excerpt": "The president’s criminal justice policies have helped many inmates. But his clemency decisions have favored the wealthy and well-connected.",
+      "source": "NYT"
+    },
+    {
+      "title": "Ukraine’s Etsy Artisans Make Wedding Keepsakes Under Fire",
+      "link": "https://www.nytimes.com/2026/12/22/style/ukraine-etsy-sellers-wedding-shops.html",
+      "pubDate": "2026-12-22T10:00:27.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/fashion/22ST-UKRAINE-WEDDING-top/22ST-UKRAINE-WEDDING-top-mediumSquareAt3X.png",
+      "author": "Shivani Vora",
+      "excerpt": "In the past few years, thousands of entrepreneurs have taken to the platform to sell bespoke decorations, veils, invites and more.",
+      "source": "NYT"
+    },
+    {
+      "title": "Red Cross Wants White House Meeting Over Sale of D.C. Headquarters",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
+      "pubDate": "2026-12-22T08:50:54.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-RedCross-jbqz/21dc-RedCross-jbqz-mediumSquareAt3X.jpg",
+      "author": "Luke Broadwater and Dan Watson",
+      "excerpt": "The group’s chief executive said the Red Cross had not been consulted before a report that its building would be sold to the Trump library foundation for $25 million.",
+      "source": "NYT"
+    },
+    {
+      "title": "NYT Reporter on Working With Cornell Students Covering Rape Allegations",
+      "link": "https://www.nytimes.com/2026/12/22/insider/cornell-rape-investigation-reporting.html",
+      "pubDate": "2026-12-22T08:00:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22insider-cornell-01-lfhq/22insider-cornell-01-lfhq-mediumSquareAt3X.jpg",
+      "author": "Emma Goldberg",
+      "excerpt": "A New York Times reporter joined student journalists at The Cornell Daily Sun to cover campus reaction to an investigation that drew national attention.",
       "source": "NYT"
     },
     {
       "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
       "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-      "pubDate": "2026-12-21T23:27:12.000Z",
+      "pubDate": "2026-12-22T05:42:29.000Z",
       "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
       "author": "Catie Edmondson and Cecilia Kang",
       "excerpt": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
       "source": "NYT"
     },
     {
-      "title": "Sports Law Seen as Imperfect Solution to College Athletics Problems",
-      "link": "https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html",
-      "pubDate": "2026-12-21T23:05:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-college-sports-wvtm/21nat-college-sports-wvtm-mediumSquareAt3X.jpg",
-      "author": "Vimal Patel and Mark Arsenault",
-      "excerpt": "The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.",
+      "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+      "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+      "pubDate": "2026-12-21T23:38:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-assess-top-zgcl/21dc-assess-top-zgcl-mediumSquareAt3X.jpg",
+      "author": "David E. Sanger",
+      "excerpt": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
       "source": "NYT"
     },
     {
-      "title": "Storm in Seattle Strands Travelers Leaves Nearly 300,000 Without Power",
-      "link": "https://www.nytimes.com/2026/12/21/weather/washington-snow-storm-seattle-tacoma-airport.html",
-      "pubDate": "2026-12-21T21:14:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-northwest-weather-phcq/21xp-northwest-weather-phcq-mediumSquareAt3X.jpg",
-      "author": "Billy Witz and Remy Tumin",
-      "excerpt": "An unexpectedly heavy pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.",
-      "source": "NYT"
-    },
-    {
-      "title": "Students Solve Cold Case, Finding New York Artist Missing Since 2023",
-      "link": "https://www.nytimes.com/2026/12/21/nyregion/suny-delhi-gabrielle-becker-missing-person-solved.html",
-      "pubDate": "2026-12-21T20:03:31.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/podcasts/20xp-missing-03/20xp-missing-03-mediumSquareAt3X.jpg",
-      "author": "Adeel Hassan",
-      "excerpt": "Using dispatch logs, topographical maps and an unexpected cell-tower ping, college students from an unsolved-case class found Gabrielle Becker’s remains in the Catskill Mountains.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘An Insane Gamble’: Google Researcher Quits, Citing Danger of A.I. Race",
-      "link": "https://www.nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
-      "pubDate": "2026-12-21T19:12:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-AI-NANDA-stillpromo/21SCI-AI-NANDA-stillpromo-mediumSquareAt3X.jpg",
-      "author": "Dylan Freedman",
-      "excerpt": "Neel Nanda’s expertise is in “interpretability,” or the science of understanding A.I. behavior. He fears the technology is advancing too fast for the field to keep up.",
-      "source": "NYT"
-    },
-    {
-      "title": "Hampshire College Closes Down After a Final, Emotional Commencement",
-      "link": "https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html",
-      "pubDate": "2026-12-21T18:51:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-hampshire-college-qfzg/21nat-hampshire-college-qfzg-mediumSquareAt3X.jpg",
-      "author": "Jenna Russell",
-      "excerpt": "The cheeky, renegade spirit of the college, created in 1970 as an ambitious experiment in self-directed learning, remained alive and well on Friday, when its last students graduated.",
-      "source": "NYT"
-    },
-    {
-      "title": "A.I. Is Slowing the Hiring of Young Workers",
-      "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
-      "pubDate": "2026-12-21T18:19:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg",
-      "author": "Ben Casselman and Sydney Ember",
-      "excerpt": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-      "source": "NYT"
-    },
-    {
-      "title": "Hegseth’s War on a ‘Godless’ and ‘Toxic’ Culture Is Upending the Military",
-      "link": "https://www.nytimes.com/2026/12/21/us/hegseths-military-religion.html",
-      "pubDate": "2026-12-21T16:58:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00dc-hegseth-faith-hmtg/00dc-hegseth-faith-hmtg-mediumSquareAt3X-v2.jpg",
-      "author": "Greg Jaffe",
-      "excerpt": "Defense Secretary Pete Hegseth’s hypermasculine Christian faith has been central to his campaign to revive the military’s “warrior ethos.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Snow and Rain Could Snarl Christmas Travel for Millions Across the U.S. This Week",
-      "link": "https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html",
-      "pubDate": "2026-12-21T16:45:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21WEA-holidayforecast-gcfq/21WEA-holidayforecast-gcfq-mediumSquareAt3X.jpg",
-      "author": "Judson Jones",
-      "excerpt": "Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.",
-      "source": "NYT"
-    },
-    {
-      "title": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-      "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-      "pubDate": "2026-12-21T16:06:33.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-openai-02-gjkz/21xp-openai-02-gjkz-mediumSquareAt3X.jpg",
-      "author": "Leo Sands and Grace Kay",
-      "excerpt": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-      "source": "NYT"
-    },
-    {
-      "title": "Switched at Birth, They Are Forging an Uneasy Partnership",
-      "link": "https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html",
-      "pubDate": "2026-12-21T14:22:26.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00xp-switched/00xp-switched-mediumSquareAt3X.png",
-      "author": "Mack Liederman",
-      "excerpt": "Kyle Bylin and Jeremy Morrison are suing the North Dakota hospital where they were switched as newborns in 1988 while navigating a delicate relationship with each other and the past.",
-      "source": "NYT"
-    },
-    {
-      "title": "What Came Before the Big Bang? And 10 More Cosmic Mysteries.",
-      "link": "https://www.nytimes.com/2026/12/21/science/astrophysics-universe-mysteries.html",
-      "pubDate": "2026-12-21T10:00:22.000Z",
-      "image": null,
-      "author": "Kenneth Chang, Katrina Miller and K. R. Callaway",
-      "excerpt": "The universe is brimming with unanswered questions. Trying to solve them could reveal profound truths about the nature of reality and our place in it.",
+      "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
+      "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+      "pubDate": "2026-12-21T10:01:18.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-russia-weapons-01-pqzt/15int-russia-weapons-01-pqzt-mediumSquareAt3X.jpg",
+      "author": "Michael Schwirtz and Adam Goldman",
+      "excerpt": "The billionaire Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
       "source": "NYT"
     }
   ]
