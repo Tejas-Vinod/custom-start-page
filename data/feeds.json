@@ -1,6 +1,15 @@
 {
   "spaceNews": [
     {
+      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+      "pubDate": "2026-12-21T23:43:48.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&#038;h=1024&#038;fit=clip",
+      "author": "",
+      "excerpt": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Neverthele",
+      "source": "NASA"
+    },
+    {
       "title": "NASA Awards Contracts to Expand Moon Base Development",
       "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
       "pubDate": "2026-12-21T22:06:50.000Z",
@@ -105,26 +114,17 @@
       "pubDate": "2026-12-20T23:40:59.000Z",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
       "author": "Will Robinson-Smith",
-      "excerpt": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
+      "excerpt": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. Liftoff from Europe’s Spaceport in French Guiana is scheduled for Tuesday, Dec. 22, at 9:36 p.m. local time (7:36 p.m. EST / 0036 UTC).",
       "source": "Spaceflight Now"
     },
     {
-      "title": "Live coverage: SpaceX aims to launch Starship Flight 16 following ‘significant leak’ in propellant loading system",
+      "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
       "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
       "pubDate": "2026-12-20T14:24:25.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261220_Starship_Flight-16_scrub.jpg",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261221_Booster-23_catch.jpg",
       "author": "Will Robinson-Smith",
-      "excerpt": "The mission will follow a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch is scheduled for Dec. 21 at 3:10 p.m. CST (4:10 p.m. EST / 2110 UTC).",
+      "excerpt": "The mission follows a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch on Dec. 21 occurred at 3:13 p.m. CST (4:13 p.m. EST / 2113 UTC).",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
-      "pubDate": "2026-12-20T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SunsetsCal_Wilhelm_2211.jpg?w=2048&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
-      "source": "NASA"
     },
     {
       "title": "SpaceX launches Amazon Leo satellites from Florida",
@@ -851,21 +851,75 @@
   ],
   "nytNews": [
     {
-      "title": "Congress Passes New Export Restrictions on A.I. Chips",
-      "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
-      "pubDate": "2026-12-21T22:15:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
-      "author": "Catie Edmondson and Cecilia Kang",
-      "excerpt": "The House overwhelmingly passed legislation to tighten semiconductor export controls, highlighting growing alarm in Congress over China’s ability to access advanced chips.",
+      "title": "President Trump Watched John McEntee’s Speech At Turning Point. Then He Called Him.",
+      "link": "https://www.nytimes.com/2026/12/21/us/politics/mcentee-trump-vance-rubio-2028.html",
+      "pubDate": "2026-12-22T01:26:43.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21pol-mcentee-trump-01-vgwm/21pol-mcentee-trump-01-vgwm-mediumSquareAt3X.jpg",
+      "author": "Emily Davies",
+      "excerpt": "In his remarks, the former presidential aide said the war in Iran was a “big, fat mistake.” Later, he and Mr. Trump discussed Vice President JD Vance and Secretary of State Marco Rubio.",
       "source": "NYT"
     },
     {
-      "title": "Trump Administration Proposes Paying Married Stay-at-Home Parents",
-      "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
-      "pubDate": "2026-12-21T21:48:36.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/18/multimedia/18dc-childcare-bhwg/18dc-childcare-bhwg-mediumSquareAt3X.jpg",
-      "author": "Coral Davenport",
-      "excerpt": "The rules, a priority for Vice President JD Vance, would use a fund for low-income working parents. They would also cut off American children with immigrant parents from the benefits.",
+      "title": "‘They’re Here’ and the Year the People of Minneapolis Saved America",
+      "link": "https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html",
+      "pubDate": "2026-12-22T01:00:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21goldberg-plqj/21goldberg-plqj-mediumSquareAt3X.jpg",
+      "author": "Michelle Goldberg",
+      "excerpt": "Watching the new documentary ‘They’re Here’ is a reminder of how far America has traveled in 2026, from true dread to the beginnings of hope.",
+      "source": "NYT"
+    },
+    {
+      "title": "They Warned Other Immigrants About ICE. Then They Were Detained.",
+      "link": "https://www.nytimes.com/2026/12/21/nyregion/ice-arrest-immigrants-video-recording.html",
+      "pubDate": "2026-12-22T01:00:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00met-ice-social-01-vjgh/00met-ice-social-01-vjgh-mediumSquareAt3X.jpg",
+      "author": "Maria Cramer, Luis Ferré-Sadurní and Hamed Aleaziz",
+      "excerpt": "Three undocumented immigrants on Long Island used social media to warn others when federal agents were close. It made them targets, too.",
+      "source": "NYT"
+    },
+    {
+      "title": "In This U.S. Boat Strike, a Rare Case of Survivors",
+      "link": "https://www.nytimes.com/2026/12/21/us/us-boat-strike-survivors.html",
+      "pubDate": "2026-12-21T23:59:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-boat-strike-ltkz/21dc-boat-strike-ltkz-mediumSquareAt3X.jpg",
+      "author": "Eric Schmitt, Genevieve Glatsky and Annie Correal",
+      "excerpt": "Three men were pulled out of the sea. But Colombia’s description of the events differs from the U.S. version.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
+      "link": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
+      "pubDate": "2026-12-21T23:49:53.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-UNKNOWNS-MOND-02-zklh/21SCI-UNKNOWNS-MOND-03-zklh-mediumSquareAt3X.jpg",
+      "author": "Katrina Miller",
+      "excerpt": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump’s Year-End Foreign Policy: Iran Stalemate, Unhappy Allies, China Standoffs",
+      "link": "https://www.nytimes.com/2026/12/21/us/politics/trump-china-iran-ukraine-world.html",
+      "pubDate": "2026-12-21T23:38:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-assess-top-zgcl/21dc-assess-top-zgcl-mediumSquareAt3X.jpg",
+      "author": "David E. Sanger",
+      "excerpt": "In Iran, Ukraine and now China, President Trump saw 2026 as the year of flexing American power. As he blew past warning signs, his efforts often backfired.",
+      "source": "NYT"
+    },
+    {
+      "title": "House Unanimously Votes to Tighten Chip Export Restrictions",
+      "link": "https://www.nytimes.com/2026/12/21/us/politics/ai-chips-exports-bill.html",
+      "pubDate": "2026-12-21T23:27:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-chips-tvjf/21dc-chips-tvjf-mediumSquareAt3X.jpg",
+      "author": "Catie Edmondson and Cecilia Kang",
+      "excerpt": "The 331-0 vote reflected mounting concern in Congress about how Chinese firms have circumvented U.S. controls to gain access to the semiconductors they need to train A.I. models.",
+      "source": "NYT"
+    },
+    {
+      "title": "Sports Law Seen as Imperfect Solution to College Athletics Problems",
+      "link": "https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html",
+      "pubDate": "2026-12-21T23:05:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21nat-college-sports-wvtm/21nat-college-sports-wvtm-mediumSquareAt3X.jpg",
+      "author": "Vimal Patel and Mark Arsenault",
+      "excerpt": "The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.",
       "source": "NYT"
     },
     {
@@ -875,15 +929,6 @@
       "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21xp-northwest-weather-phcq/21xp-northwest-weather-phcq-mediumSquareAt3X.jpg",
       "author": "Billy Witz and Remy Tumin",
       "excerpt": "An unexpectedly heavy pre-Christmas snowstorm brought Seattle-Tacoma International Airport to a standstill, forcing hundreds of flight cancellations and delays.",
-      "source": "NYT"
-    },
-    {
-      "title": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
-      "link": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html",
-      "pubDate": "2026-12-21T21:06:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg",
-      "author": "Theodore Schleifer",
-      "excerpt": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
       "source": "NYT"
     },
     {
@@ -905,15 +950,6 @@
       "source": "NYT"
     },
     {
-      "title": "Frankie Valli, Sky-High Voice of the Four Seasons, Dies at 92",
-      "link": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
-      "pubDate": "2026-12-21T19:01:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/06/01/multimedia/00Valli-ADV-zhml/00Valli-ADV-zhml-mediumSquareAt3X.jpg",
-      "author": "Gavin Edwards",
-      "excerpt": "His three-octave range and indelible falsetto were the foundation of the group’s massive success. He was 92.",
-      "source": "NYT"
-    },
-    {
       "title": "Hampshire College Closes Down After a Final, Emotional Commencement",
       "link": "https://www.nytimes.com/2026/12/21/us/hampshire-college-graduation-closes.html",
       "pubDate": "2026-12-21T18:51:54.000Z",
@@ -923,30 +959,12 @@
       "source": "NYT"
     },
     {
-      "title": "The Astronomer Stacy McGaugh Says Dark Matter Isn’t Real. Is He a Visionary?",
-      "link": "https://www.nytimes.com/2026/12/21/science/astronomy-dark-matter-gravity-mcgaugh.html",
-      "pubDate": "2026-12-21T18:23:44.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21SCI-UNKNOWNS-MOND-02-zklh/21SCI-UNKNOWNS-MOND-03-zklh-mediumSquareAt3X.jpg",
-      "author": "Katrina Miller",
-      "excerpt": "Most scientists consider the existence of dark matter an established fact of the cosmos. Reluctantly, Stacy McGaugh has embraced a different idea.",
-      "source": "NYT"
-    },
-    {
       "title": "A.I. Is Slowing the Hiring of Young Workers",
       "link": "https://www.nytimes.com/2026/12/21/business/economy/ai-job-market-young-workers.html",
       "pubDate": "2026-12-21T18:19:04.000Z",
       "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-ai-jobs-03-thfm/21biz-ai-jobs-03-thfm-mediumSquareAt3X.jpg",
       "author": "Ben Casselman and Sydney Ember",
       "excerpt": "Economists once doubted that artificial intelligence was behind the difficult labor market for new graduates. But even skeptics are becoming convinced.",
-      "source": "NYT"
-    },
-    {
-      "title": "Frankie Valli Gave New Jersey Something to Celebrate",
-      "link": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-new-jersey.html",
-      "pubDate": "2026-12-21T18:15:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21cul-valli-appraisal-zcgh/21cul-calli-appraisal-zcgh-mediumSquareAt3X.jpg",
-      "author": "David Browne",
-      "excerpt": "With a piercing falsetto and working-class grit, the Four Seasons frontman gave the East Coast an unmistakable sound of its own.",
       "source": "NYT"
     },
     {
@@ -977,39 +995,12 @@
       "source": "NYT"
     },
     {
-      "title": "Frankie Valli’s 6 Essential Songs, From ‘Sherry’ to ‘Grease’",
-      "link": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-songs.html",
-      "pubDate": "2026-12-21T15:49:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21Frankie-Valli-songs-02-lqfh/21Frankie-Valli-songs-02-lqfh-mediumSquareAt3X.jpg",
-      "author": "Isabella Kwai",
-      "excerpt": "The singer’s soaring falsetto and wide range, with the Four Seasons and as a solo act, made him one of the defining voices of American pop, rock and soul in the 1960s and 1970s.",
-      "source": "NYT"
-    },
-    {
       "title": "Switched at Birth, They Are Forging an Uneasy Partnership",
       "link": "https://www.nytimes.com/2026/12/21/us/north-dakota-hospital-switched-birth-lawsuit.html",
       "pubDate": "2026-12-21T14:22:26.000Z",
       "image": "https://static01.nyt.com/images/2026/12/03/multimedia/00xp-switched/00xp-switched-mediumSquareAt3X.png",
       "author": "Mack Liederman",
       "excerpt": "Kyle Bylin and Jeremy Morrison are suing the North Dakota hospital where they were switched as newborns in 1988 while navigating a delicate relationship with each other and the past.",
-      "source": "NYT"
-    },
-    {
-      "title": "Something Very Disturbing Happened to My Favorite Movie",
-      "link": "https://www.nytimes.com/2026/12/21/opinion/the-new-a-few-good-men-cant-handle-the-truth.html",
-      "pubDate": "2026-12-21T13:44:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/opinion/21cass1/21cass1-mediumSquareAt3X.jpg",
-      "author": "Oren Cass",
-      "excerpt": "It’s about honor.",
-      "source": "NYT"
-    },
-    {
-      "title": "In 2026, Pop’s Hardest Workers Finally Got Their Glow Up",
-      "link": "https://www.nytimes.com/2026/12/21/arts/music/tinashe-slayyyter-zara-larsson-pop-breakout.html",
-      "pubDate": "2026-12-21T10:00:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/arts/21cul-best-pop-women/21cul-best-pop-women-mediumSquareAt3X.jpg",
-      "author": "Lindsay Zoladz",
-      "excerpt": "As Tinashe, Slayyyter and Zara Larsson broke through to the mainstream, their past toiling became a virtue.",
       "source": "NYT"
     },
     {
