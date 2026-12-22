@@ -1,6 +1,24 @@
 {
   "spaceNews": [
     {
+      "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
+      "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
+      "pubDate": "2026-12-22T23:26:38.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Double-Catch.jpg",
+      "author": "Houston Harwood",
+      "excerpt": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both parts of the massive r",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
+      "link": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
+      "pubDate": "2026-12-22T19:58:01.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-2.54.07-PM-200x200.png",
+      "author": "Douglas Gorman",
+      "excerpt": "Move over Odell Beckham Jr., there’s a new contender for catch of the century. The post SpaceX Starship’s First Double Catch Marks Start of Full Reusability appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
       "title": "Italian startup Space Industries maps growth plans for new factory",
       "link": "https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/",
       "pubDate": "2026-12-22T17:24:28.000Z",
@@ -397,15 +415,6 @@
       "source": "Payload"
     },
     {
-      "title": "2026 Wrapped: Space Policy",
-      "link": "https://payloadspace.com/2026-wrapped-space-policy/",
-      "pubDate": "2026-12-15T17:10:26.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/06/49641922286_523082c5a5_k-200x200.jpg",
-      "author": "Jacqueline Feldscher",
-      "excerpt": "From a new NASA moonshot to conflict in orbit to first-of-their-kind regulatory approvals, it’s been a big year for space policy. The post 2026 Wrapped: Space Policy appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "NGC 1792 glows warmly in Columba the Dove",
       "link": "https://www.astronomy.com/science/ngc-1792-glows-warmly-in-columba-the-dove/",
       "pubDate": "2026-12-15T14:00:00.000Z",
@@ -566,15 +575,6 @@
       "author": "Matthew Sparkes",
       "excerpt": "This weekend, the Geminid meteor shower will reach full intensity and the conveniently waxing crescent moon will reduce light pollution and boost visibility",
       "source": "New Scientist"
-    },
-    {
-      "title": "Amazon secures at least 70 launches on Relativity’s unflown Terran R rocket",
-      "link": "https://spaceflightnow.com/2026/12/11/amazon-secures-at-least-70-launches-on-relativitys-unflown-terran-r-rocket/",
-      "pubDate": "2026-12-11T02:11:23.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261210_TerranR_Amazon_Hero_Render.png",
-      "author": "Houston Harwood",
-      "excerpt": "Amazon ordered 28 flights out of the at least 70 reserved for the tech giant. Relativity Space will begin launching Amazon Leo satellites on its Terran R rockets in 2028.",
-      "source": "Spaceflight Now"
     },
     {
       "title": "Tardigrades make the grade on Mars, study says",
@@ -768,6 +768,15 @@
   ],
   "industryNews": [
     {
+      "title": "Navy’s MD-5 Control Station with Skunk Works® MDCX™ Provides Advanced C2 for MQ-25A Ferry Flight",
+      "link": "https://news.lockheedmartin.com/2026-12-22-Navys-MD-5-Control-Station-with-Skunk-Works-MDCX-Provides-Advanced-C2-for-MQ-25A-Ferry-Flight",
+      "pubDate": "2026-12-22T19:42:00.000Z",
+      "image": "https://news.lockheedmartin.com/file.php/184384/MQ-25-Ferry-Flight-1784.jpg?thumbnail=144",
+      "author": "",
+      "excerpt": "",
+      "source": "Lockheed Martin"
+    },
+    {
       "title": "Lockheed Martin Welcomes Peruvian Delegation to Greenville F-16 Production Facility",
       "link": "https://news.lockheedmartin.com/2026-12-21-Lockheed-Martin-Welcomes-Peruvian-Delegation-to-Greenville-F-16-Production-Facility",
       "pubDate": "2026-12-21T15:55:00.000Z",
@@ -822,15 +831,6 @@
       "source": "Boeing"
     },
     {
-      "title": "Lockheed Martin Demonstrates HIMARS Launch of PrSM Increment 4 Offering",
-      "link": "https://news.lockheedmartin.com/Lockheed-Martin-Demonstrates-HIMARS-Launch-of-PrSM-Increment-4-Offering",
-      "pubDate": "2026-12-15T19:00:00.000Z",
-      "image": "https://news.lockheedmartin.com/file.php/184350/PrSM-inc-4-release-900.jpg?thumbnail=144",
-      "author": "",
-      "excerpt": "",
-      "source": "Lockheed Martin"
-    },
-    {
       "title": "Boeing and My Freighter Announce Selection of the 777-8 Freighter",
       "link": "https://boeing.mediaroom.com/2026-12-14-Boeing-and-My-Freighter-Announce-Selection-of-the-777-8-Freighter",
       "pubDate": "2026-12-14T06:00:00.000Z",
@@ -860,12 +860,129 @@
   ],
   "nytNews": [
     {
-      "title": "Roxane Gay Defends The Rumpus Against Accusations of A.I.",
-      "link": "https://www.nytimes.com/2026/12/22/books/roxane-gay-the-rumpus-ai.html",
-      "pubDate": "2026-12-22T18:45:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22TBR-ai-rumpus-zwqh/22TBR-ai-rumpus-zwqh-mediumSquareAt3X.jpg",
-      "author": "Jennifer Schuessler",
-      "excerpt": "The latest episode in a literary world debate about artificial intelligence tools has put a spotlight on questions about racial bias in detecting A.I. use.",
+      "title": "William Kennedy: An Appreciation",
+      "link": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
+      "pubDate": "2026-12-22T23:41:18.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/TBR-KENNEDY-APPRAISAL-mhwz/TBR-KENNEDY-APPRAISAL-mhwz-mediumSquareAt3X-v2.jpg",
+      "author": "Dwight Garner",
+      "excerpt": "With his passing, much of the city’s unofficial barroom and back-street history passes along with him.",
+      "source": "NYT"
+    },
+    {
+      "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
+      "link": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
+      "pubDate": "2026-12-22T23:27:14.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22kennedy-william-hbtv/22kennedy-william-hbtv-mediumSquareAt3X.jpg",
+      "author": "Daniel Lewis",
+      "excerpt": "A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map.",
+      "source": "NYT"
+    },
+    {
+      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+      "pubDate": "2026-12-22T23:21:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
+      "author": "Neil MacFarquhar and Ephrat Livni",
+      "excerpt": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+      "pubDate": "2026-12-22T23:13:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-wh-comms-kvmw/22dc-wh-comms-kvmw-mediumSquareAt3X.jpg",
+      "author": "Adam Sella",
+      "excerpt": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.",
+      "source": "NYT"
+    },
+    {
+      "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
+      "link": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
+      "pubDate": "2026-12-22T22:56:56.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22nat-liberal-jews-kvhf/22nat-liberal-jews-kvhf-mediumSquareAt3X.jpg",
+      "author": "Yair Rosenberg",
+      "excerpt": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.",
+      "source": "NYT"
+    },
+    {
+      "title": "What Medieval Monks Can Teach Us About A.I.",
+      "link": "https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html",
+      "pubDate": "2026-12-22T21:43:49.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/opinion/22harrington-image/22harrington-image-mediumSquareAt3X.jpg",
+      "author": "Mary Harrington",
+      "excerpt": "Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.",
+      "source": "NYT"
+    },
+    {
+      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+      "pubDate": "2026-12-22T21:33:57.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X-v2.jpg",
+      "author": "Eric Schmitt, Tyler Pager, Annie Correal and Carol Rosenberg",
+      "excerpt": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
+      "source": "NYT"
+    },
+    {
+      "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+      "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+      "pubDate": "2026-12-22T21:03:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
+      "author": "Ana Swanson and David McCabe",
+      "excerpt": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+      "source": "NYT"
+    },
+    {
+      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
+      "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+      "pubDate": "2026-12-22T21:00:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/IRAN-CHIPS-1-ljwq/IRAN-CHIPS-1-ljwq-mediumSquareAt3X.jpg",
+      "author": "Sheera Frenkel, Julian E. Barnes and Natan Odenheimer",
+      "excerpt": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
+      "source": "NYT"
+    },
+    {
+      "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
+      "pubDate": "2026-12-22T20:44:01.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-corey-pwfq/22dc-corey-pwfq-mediumSquareAt3X.jpg",
+      "author": "Tyler Pager and Hamed Aleaziz",
+      "excerpt": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.",
+      "source": "NYT"
+    },
+    {
+      "title": "SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster",
+      "link": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
+      "pubDate": "2026-12-22T20:41:27.000Z",
+      "image": null,
+      "author": "Kenneth Chang",
+      "excerpt": "Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft.",
+      "source": "NYT"
+    },
+    {
+      "title": "The 26 Coolest Scientific Achievements of 2026",
+      "link": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
+      "pubDate": "2026-12-22T20:09:39.000Z",
+      "image": null,
+      "author": "The New York Times",
+      "excerpt": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Chaos of Amazon Is Staring Right at Us",
+      "link": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+      "pubDate": "2026-12-22T20:01:47.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-Amazon-chaos-kcpg/22biz-Amazon-chaos-kcpg-mediumSquareAt3X.jpg",
+      "author": "Karen Weise",
+      "excerpt": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
+      "source": "NYT"
+    },
+    {
+      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+      "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+      "pubDate": "2026-12-22T19:28:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-serbia-1-lwhj/21int-serbia-1-lwhj-mediumSquareAt3X.jpg",
+      "author": "Michael Schwirtz and Julian E. Barnes",
+      "excerpt": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
       "source": "NYT"
     },
     {
@@ -887,84 +1004,12 @@
       "source": "NYT"
     },
     {
-      "title": "Eisenkot to Meet Trump Just 12 Days After Becoming Israeli Prime Minister",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-      "pubDate": "2026-12-22T18:18:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-vidcover/22dc-prexy-mvzh-mediumSquareAt3X.jpg",
-      "author": "Katie Rogers",
-      "excerpt": "The face-to-face meeting at Mar-a-Lago in Florida is scheduled as Democrats taking control of Congress in January have signaled that they want to curtail U.S. military aid to Israel.",
-      "source": "NYT"
-    },
-    {
-      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-      "pubDate": "2026-12-22T18:18:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-serbia-1-lwhj/21int-serbia-1-lwhj-mediumSquareAt3X.jpg",
-      "author": "Michael Schwirtz and Julian E. Barnes",
-      "excerpt": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
-      "source": "NYT"
-    },
-    {
-      "title": "Inside a Minnesota Prosecutor’s Push to Charge Jesus Ochoa With Murder of Alex Pretti",
-      "link": "https://www.nytimes.com/2026/12/22/us/alex-pretti-renee-good-federal-agent-immunity.html",
-      "pubDate": "2026-12-22T18:15:59.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20nat-agent-prosecutions-1-mkvw/20nat-agent-prosecutions-1-mkvw-mediumSquareAt3X.jpg",
-      "author": "Ernesto Londoño",
-      "excerpt": "In the city where Renee Good and Alex Pretti were killed, prosecutors are testing the limits of immunity for immigration agents in closely watched cases.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Chaos of Amazon Is Staring Right at Us",
-      "link": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
-      "pubDate": "2026-12-22T18:00:25.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-Amazon-chaos-kcpg/22biz-Amazon-chaos-kcpg-mediumSquareAt3X.jpg",
-      "author": "Karen Weise",
-      "excerpt": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
-      "source": "NYT"
-    },
-    {
       "title": "How a Tiny Chip Became America’s Biggest Weapon",
       "link": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
       "pubDate": "2026-12-22T17:57:07.000Z",
       "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-china-chips-012-hpcg/14daily-china-chips-012-hpcg-mediumSquareAt3X.jpg",
       "author": "Natalie Kitroeff and Paul Mozur",
       "excerpt": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chip makers rely on a global supply chain.",
-      "source": "NYT"
-    },
-    {
-      "title": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport",
-      "link": "https://www.nytimes.com/2026/12/22/us/ice-seattle-airport-arrest-detainee-freed.html",
-      "pubDate": "2026-12-22T17:56:56.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/21/us/21NAT-ICE-ENCOUNTER-02/21NAT-ICE-ENCOUNTER-02-mediumSquareAt3X.jpg",
-      "author": "Pooja Salhotra",
-      "excerpt": "The woman, Sofia Larrondo Hernandez Mejia, had been held since she and her father were arrested on Nov. 21 as they headed to a baptism in California.",
-      "source": "NYT"
-    },
-    {
-      "title": "How an NYT Reporter Pursued the Alex Pretti Story All Year",
-      "link": "https://www.nytimes.com/2026/12/21/insider/minnesota-alex-pretti-news-reporting.html",
-      "pubDate": "2026-12-22T17:49:03.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22insider-minneapolis-mzlq/22insider-minneapolis-mzlq-mediumSquareAt3X-v2.jpg",
-      "author": "Patrick Healy and Ernesto Londoño",
-      "excerpt": "A Times reporter based in the Twin Cities talks about the value of seeing and talking to the same sources frequently.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Announces $25 Million Deal to Sell Red Cross HQ to His Library",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-      "pubDate": "2026-12-22T17:46:18.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg",
-      "author": "Luke Broadwater and Michael Gold",
-      "excerpt": "President Trump said he wants to convert the building into part of the White House complex. But he also said the Red Cross can stay there, as required by law.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-      "pubDate": "2026-12-22T17:45:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X.jpg",
-      "author": "Eric Schmitt, Tyler Pager, Annie Correal and Carol Rosenberg",
-      "excerpt": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
       "source": "NYT"
     },
     {
@@ -977,39 +1022,12 @@
       "source": "NYT"
     },
     {
-      "title": "Stranded on Tarmac, Deportees Overpower Guards and Jump Out of a Plane",
-      "link": "https://www.nytimes.com/2026/12/22/us/trump-deportation-flights-ecuador-colombia.html",
-      "pubDate": "2026-12-22T16:58:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/00nat-immig-deportations-1-hzbq/00nat-immig-deportations-1-hzbq-mediumSquareAt3X.jpg",
-      "author": "Miriam Jordan",
-      "excerpt": "A second attempt to deport a group of South Americans stalled for hours in Ecuador before spiraling into a violent clash between passengers and guards.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-      "link": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-      "pubDate": "2026-12-22T15:54:21.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-chip-response-qtzg/22biz-chip-response-qtzg-mediumSquareAt3X.jpg",
-      "author": "Sui-Lee Wee, Jeanna Smialek and River Akira Davis",
-      "excerpt": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
-      "source": "NYT"
-    },
-    {
-      "title": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
-      "link": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
-      "pubDate": "2026-12-22T15:28:27.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00biz-immigration-qklc/00biz-immigration-qklc-mediumSquareAt3X.jpg",
-      "author": "Reed Abelson and Tara Siegel Bernard",
-      "excerpt": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
-      "source": "NYT"
-    },
-    {
-      "title": "Hegseth Summoned to Testify Before Senate Panel in January",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html",
-      "pubDate": "2026-12-22T14:47:00.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-hegseth-testify-cklw/22dc-hegseth-testify-cklw-mediumSquareAt3X.jpg",
-      "author": "Eric Schmitt",
-      "excerpt": "Senator Jack Reed, the incoming Democratic chairman of the Senate Armed Services Committee, said the hearing would focus on the war with Iran.",
+      "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status",
+      "link": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
+      "pubDate": "2026-12-22T16:09:59.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-measles-plan-bqmj/22dc-measles-plan-bqmj-mediumSquareAt3X.jpg",
+      "author": "Apoorva Mandavilli",
+      "excerpt": "The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.",
       "source": "NYT"
     },
     {
@@ -1037,51 +1055,6 @@
       "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
       "author": "Andrew E. Kramer and David Guttenfelder",
       "excerpt": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
-      "source": "NYT"
-    },
-    {
-      "title": "Americans Splurged While Holiday Shopping, Despite Economic Pressures",
-      "link": "https://www.nytimes.com/2026/12/22/business/americans-splurged-holiday-shopping.html",
-      "pubDate": "2026-12-22T13:00:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-holiday-mastercard-zbwc/00biz-holiday-mastercard-zbwc-mediumSquareAt3X.jpg",
-      "author": "Kim Bhasin",
-      "excerpt": "Mastercard said U.S. retail sales grew more than it expected during the vital holiday shopping season, up 5.7 percent from last year.",
-      "source": "NYT"
-    },
-    {
-      "title": "Storms Threaten to Upend Christmas Travel With Snow and Rain",
-      "link": "https://www.nytimes.com/2026/12/21/weather/christmas-storm-travel-rain-snow.html",
-      "pubDate": "2026-12-22T11:45:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21WEA-holidayforecast-gcfq/21WEA-holidayforecast-gcfq-mediumSquareAt3X.jpg",
-      "author": "Judson Jones",
-      "excerpt": "Christmas week kicks off with snow and rain in the Pacific Northwest. An East Coast storm could cause delays.",
-      "source": "NYT"
-    },
-    {
-      "title": "War Stories",
-      "link": "https://www.nytimes.com/2026/12/22/briefing/trump-hegseth-military.html",
-      "pubDate": "2026-12-22T11:39:51.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/19/multimedia/22themorning-nl-hegseth1/00dc-hegseth-faith-fjqt-mediumSquareAt3X.jpg",
-      "author": "Sam Sifton",
-      "excerpt": "What went wrong with President Trump’s foreign policy?",
-      "source": "NYT"
-    },
-    {
-      "title": "A Philosophy of Attention That Is Changing How I Live",
-      "link": "https://www.nytimes.com/2026/12/22/opinion/ezra-klein-podcast-meghan-ogieblyn.html",
-      "pubDate": "2026-12-22T10:01:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/opinion/22eks-ogieblyn-image01/22eks-ogieblyn-image01-mediumSquareAt3X.png",
-      "author": "Ezra Klein and Kristin Lin",
-      "excerpt": "The writer Meghan O’Gieblyn discusses the works of Iris Murdoch and Simone Weil, and how turning our minds toward beauty and “the good” can transform us.",
-      "source": "NYT"
-    },
-    {
-      "title": "The 26 Coolest Scientific Achievements of 2026",
-      "link": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
-      "pubDate": "2026-12-22T10:01:10.000Z",
-      "image": null,
-      "author": "The New York Times",
-      "excerpt": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
       "source": "NYT"
     }
   ]
