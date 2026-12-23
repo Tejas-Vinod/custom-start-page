@@ -10,6 +10,33 @@
       "source": "Spaceflight Now"
     },
     {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "pubDate": "2026-12-22T22:28:49.000Z",
+      "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+      "author": "Jennifer M. Dooren",
+      "excerpt": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "pubDate": "2026-12-22T21:57:06.000Z",
+      "image": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+      "author": "Jessica Taveau",
+      "excerpt": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "pubDate": "2026-12-22T20:29:55.000Z",
+      "image": "https://www.youtube.com/embed/Yp4uTeQWb1Y",
+      "author": "Jessica Taveau",
+      "excerpt": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roma",
+      "source": "NASA"
+    },
+    {
       "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
       "link": "https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/",
       "pubDate": "2026-12-22T19:58:01.000Z",
@@ -115,33 +142,6 @@
       "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&#038;h=861&#038;fit=clip",
       "author": "",
       "excerpt": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-      "source": "NASA"
-    },
-    {
-      "title": "SpaceX Super Heavy Booster Heads to Launch Pad",
-      "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-      "pubDate": "2026-12-21T19:56:24.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg?w=2048",
-      "author": "HQ Web Team",
-      "excerpt": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will s",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-      "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-      "pubDate": "2026-12-21T16:36:57.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg?w=2048",
-      "author": "Jet Propulsion Laboratory",
-      "excerpt": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was a",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-      "pubDate": "2026-12-21T15:00:28.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&#038;h=1536&#038;fit=clip",
-      "author": "",
-      "excerpt": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
       "source": "NASA"
     },
     {
@@ -658,15 +658,6 @@
       "source": "Space Force"
     },
     {
-      "title": "Finding the gaps in space situational awareness",
-      "link": "https://spacenews.com/finding-the-gaps-in-space-situational-awareness/",
-      "pubDate": "2026-12-09T18:01:26.000Z",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-friedling-scaled.jpg?fit=1024%2C768&amp;ssl=1",
-      "author": "SpaceNews Editor",
-      "excerpt": "In this episode, SpaceNews’ Mike Gruss sits down with Michel Friedling, the CEO of Look Up Space. Friedling explains the demand for space surveillance data, the difference between threats and […] The post Finding the gaps in space situational awareness appeared first on SpaceNews.",
-      "source": "SpaceNews"
-    },
-    {
       "title": "Dr. Hernandez-Baquero highlights acquisition speed, budget urgency at Spacepower Conference",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672197/dr-hernandez-baquero-highlights-acquisition-speed-budget-urgency-at-spacepower/",
       "pubDate": "2026-12-09T16:49:00.000Z",
@@ -860,21 +851,102 @@
   ],
   "nytNews": [
     {
-      "title": "William Kennedy: An Appreciation",
-      "link": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
-      "pubDate": "2026-12-22T23:41:18.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/TBR-KENNEDY-APPRAISAL-mhwz/TBR-KENNEDY-APPRAISAL-mhwz-mediumSquareAt3X-v2.jpg",
-      "author": "Dwight Garner",
-      "excerpt": "With his passing, much of the city’s unofficial barroom and back-street history passes along with him.",
+      "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+      "pubDate": "2026-12-23T05:16:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22eastwood-top-alt-vlth/22eastwood-top-alt-vlth-mediumSquareAt3X.jpg",
+      "author": "Bruce Weber",
+      "excerpt": "The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.",
+      "source": "NYT"
+    },
+    {
+      "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
+      "link": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
+      "pubDate": "2026-12-23T03:58:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/02/us/00nat-oakland-mayor-trial/00nat-oakland-mayor-trial-mediumSquareAt3X.jpg",
+      "author": "Soumya Karlamangla",
+      "excerpt": "Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Announces Deal to Sell Red Cross HQ to His Library Foundation for $25 Million",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+      "pubDate": "2026-12-23T03:39:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg",
+      "author": "Luke Broadwater and Michael Gold",
+      "excerpt": "President Trump wants to make the building part of the White House complex. But he also said the Red Cross could stay there, as required by law. Democrats are looking for ways to block the deal.",
+      "source": "NYT"
+    },
+    {
+      "title": "Clint Eastwood Challenged American Myths and Reality Throughout His Career",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-career-acting-characters.html",
+      "pubDate": "2026-12-23T03:16:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/lens/22cul-eastwood-appraisal/22cul-eastwood-appraisal-mediumSquareAt3X-v2.jpg",
+      "author": "Alissa Wilkinson",
+      "excerpt": "In movies like “High Plains Drifter,” “Flags of Our Fathers” and “Letters From Iwo Jima,” he challenged a Hollywood history filled with mischaracterizations.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "pubDate": "2026-12-23T02:18:56.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-zcvw/22dc-prexy-zcvw-mediumSquareAt3X.jpg",
+      "author": "Katie Rogers",
+      "excerpt": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting, with the president warning that Tehran would face consequences if it did not “behave.”",
       "source": "NYT"
     },
     {
       "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
       "link": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
-      "pubDate": "2026-12-22T23:27:14.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22kennedy-william-hbtv/22kennedy-william-hbtv-mediumSquareAt3X.jpg",
+      "pubDate": "2026-12-23T02:09:37.000Z",
+      "image": "https://static01.nyt.com/images/2023/07/11/multimedia/00Kennedy_William1-czqk/00Kennedy_William1-czqk-mediumSquareAt3X.jpg",
       "author": "Daniel Lewis",
       "excerpt": "A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map.",
+      "source": "NYT"
+    },
+    {
+      "title": "Clint Eastwood Movies to Stream: ‘Dirty Harry,’ ‘Unforgiven’ and Much More",
+      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-streaming.html",
+      "pubDate": "2026-12-23T02:01:33.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22cul-eastwood-streaming-harry-bmkf/22cul-eastwood-streaming-harry-bmkf-mediumSquareAt3X.jpg",
+      "author": "Jason T. Bailey",
+      "excerpt": "Tough guy or tender, killer or cop, Eastwood left us with so many starring roles and evolving directorial approaches as he grew up along with Hollywood.",
+      "source": "NYT"
+    },
+    {
+      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+      "pubDate": "2026-12-23T01:30:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X-v2.jpg",
+      "author": "Eric Schmitt, Tyler Pager, Annie Correal and Carol Rosenberg",
+      "excerpt": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
+      "source": "NYT"
+    },
+    {
+      "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
+      "pubDate": "2026-12-23T01:22:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-corey-pwfq/22dc-corey-pwfq-mediumSquareAt3X.jpg",
+      "author": "Tyler Pager and Hamed Aleaziz",
+      "excerpt": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.",
+      "source": "NYT"
+    },
+    {
+      "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
+      "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
+      "pubDate": "2026-12-23T01:11:17.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
+      "author": "Ana Swanson and David McCabe",
+      "excerpt": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
+      "source": "NYT"
+    },
+    {
+      "title": "William Kennedy: An Appreciation",
+      "link": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
+      "pubDate": "2026-12-23T00:14:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22kennedy-william-hbtv/22kennedy-william-hbtv-mediumSquareAt3X.jpg",
+      "author": "Dwight Garner",
+      "excerpt": "With his passing, much of the city’s unofficial barroom and back-street history passes along with him.",
       "source": "NYT"
     },
     {
@@ -905,6 +977,15 @@
       "source": "NYT"
     },
     {
+      "title": "In Congress, Trump’s Republican Trifecta Limps to the Finish",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html",
+      "pubDate": "2026-12-22T22:24:58.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-cong-lfbj/22dc-cong-lfbj-mediumSquareAt3X.jpg",
+      "author": "Michael Gold",
+      "excerpt": "Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative power to Mr. Trump.",
+      "source": "NYT"
+    },
+    {
       "title": "What Medieval Monks Can Teach Us About A.I.",
       "link": "https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html",
       "pubDate": "2026-12-22T21:43:49.000Z",
@@ -914,39 +995,12 @@
       "source": "NYT"
     },
     {
-      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-      "pubDate": "2026-12-22T21:33:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X-v2.jpg",
-      "author": "Eric Schmitt, Tyler Pager, Annie Correal and Carol Rosenberg",
-      "excerpt": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
-      "source": "NYT"
-    },
-    {
-      "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-      "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-      "pubDate": "2026-12-22T21:03:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
-      "author": "Ana Swanson and David McCabe",
-      "excerpt": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
-      "source": "NYT"
-    },
-    {
       "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
       "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
       "pubDate": "2026-12-22T21:00:05.000Z",
       "image": "https://static01.nyt.com/images/2026/12/23/multimedia/IRAN-CHIPS-1-ljwq/IRAN-CHIPS-1-ljwq-mediumSquareAt3X.jpg",
       "author": "Sheera Frenkel, Julian E. Barnes and Natan Odenheimer",
       "excerpt": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-      "source": "NYT"
-    },
-    {
-      "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
-      "pubDate": "2026-12-22T20:44:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-corey-pwfq/22dc-corey-pwfq-mediumSquareAt3X.jpg",
-      "author": "Tyler Pager and Hamed Aleaziz",
-      "excerpt": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.",
       "source": "NYT"
     },
     {
@@ -965,33 +1019,6 @@
       "image": null,
       "author": "The New York Times",
       "excerpt": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Chaos of Amazon Is Staring Right at Us",
-      "link": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
-      "pubDate": "2026-12-22T20:01:47.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-Amazon-chaos-kcpg/22biz-Amazon-chaos-kcpg-mediumSquareAt3X.jpg",
-      "author": "Karen Weise",
-      "excerpt": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
-      "source": "NYT"
-    },
-    {
-      "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
-      "pubDate": "2026-12-22T19:28:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/21int-serbia-1-lwhj/21int-serbia-1-lwhj-mediumSquareAt3X.jpg",
-      "author": "Michael Schwirtz and Julian E. Barnes",
-      "excerpt": "The Dec. 12 explosions near Belgrade killed at least 20 people and injured over 1,700. Western intelligence officials said they appeared to be part of Moscow’s sabotage campaign in Europe.",
-      "source": "NYT"
-    },
-    {
-      "title": "In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned",
-      "link": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-      "pubDate": "2026-12-22T18:31:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-nepal-orphan-01-btlj/22int-nepal-orphan-01-btlj-mediumSquareAt3X.jpg",
-      "author": "Hannah Beech, Sajal Pradhan and Lam Yik Fei",
-      "excerpt": "“I don’t know why they didn’t run with me,” said Muna Tamang, one of hundreds of children who lost parents in Nepal’s catastrophic floods.",
       "source": "NYT"
     },
     {
@@ -1037,24 +1064,6 @@
       "image": "https://static01.nyt.com/images/2026/12/22/world/22china-virus/22china-virus-mediumSquareAt3X.jpg",
       "author": "Lily Kuo",
       "excerpt": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Billionaire at the Center of Russia’s Weapons Deals With Iran",
-      "link": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
-      "pubDate": "2026-12-22T14:13:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/15/multimedia/15int-russia-weapons-01-pqzt/15int-russia-weapons-01-pqzt-mediumSquareAt3X.jpg",
-      "author": "Michael Schwirtz and Adam Goldman",
-      "excerpt": "Dzhamaldin Pashaev has used his ships to help Moscow acquire weapons and technology from abroad, providing crucial supplies for the war against Ukraine.",
-      "source": "NYT"
-    },
-    {
-      "title": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-      "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-      "pubDate": "2026-12-22T13:04:17.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22ukraine-steel-01-jczq/22ukraine-steel-01-jczq-mediumSquareAt3X.jpg",
-      "author": "Andrew E. Kramer and David Guttenfelder",
-      "excerpt": "The hometown of President Volodymyr Zelensky is preparing for the potential loss of thousands of jobs at a plant that has become a target for Russia’s economic warfare.",
       "source": "NYT"
     }
   ]
