@@ -1,6 +1,33 @@
 {
   "spaceNews": [
     {
+      "title": "2026 Wrapped: Funding Boom",
+      "link": "https://payloadspace.com/2026-wrapped-funding-boom/",
+      "pubDate": "2026-12-23T13:30:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/art002e000191large-200x200.jpg",
+      "author": "Douglas Gorman",
+      "excerpt": "We did the math: If you were to stack up all the money raised by space companies in 2026, you’d get a 67-mile-high pile of Benjamins (cue the Payload team juggling invisible balls). The post 2026 Wrapped: Funding Boom appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "A long-standing myth about giant planets may finally be proved wrong",
+      "link": "https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2026-12-23T12:00:00.000Z",
+      "image": null,
+      "author": "Leah Crane",
+      "excerpt": "It has long been thought that as giant planets form, they may make it difficult or impossible for smaller worlds to grow in the same planetary system – but it seems the opposite is true",
+      "source": "New Scientist"
+    },
+    {
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "pubDate": "2026-12-23T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professio",
+      "source": "NASA"
+    },
+    {
       "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
       "link": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/",
       "pubDate": "2026-12-22T23:26:38.000Z",
@@ -133,15 +160,6 @@
       "image": "https://www.youtube.com/embed/CkgYbtpew7E",
       "author": "Briana R. Zamora",
       "excerpt": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
-      "source": "NASA"
-    },
-    {
-      "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-      "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-      "pubDate": "2026-12-21T20:28:21.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&#038;h=861&#038;fit=clip",
-      "author": "",
-      "excerpt": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
       "source": "NASA"
     },
     {
@@ -406,15 +424,6 @@
       "source": "Spaceflight Now"
     },
     {
-      "title": "Building at the Extremes: Manufacturing for a New Era of Spaceflight",
-      "link": "https://payloadspace.com/building-at-the-extremes-manufacturing-for-a-new-era-of-spaceflight/",
-      "pubDate": "2026-12-15T22:18:49.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/Applied-Aerospace-banner-885x543-1-200x200.png",
-      "author": "Applied Aerospace (Payload Partner)",
-      "excerpt": "The growth of the space industry is reshaping its manufacturing base. As launch cadence and satellite production volumes rise, manufacturers must scale production without compromising the precision and reliability essential to spaceflight. Doing so requires specialized expertise and the ability to translate complex eng",
-      "source": "Payload"
-    },
-    {
       "title": "NGC 1792 glows warmly in Columba the Dove",
       "link": "https://www.astronomy.com/science/ngc-1792-glows-warmly-in-columba-the-dove/",
       "pubDate": "2026-12-15T14:00:00.000Z",
@@ -640,15 +649,6 @@
       "source": "SpaceNews"
     },
     {
-      "title": "Astronomers have found something weird at the edge of our solar system",
-      "link": "https://www.newscientist.com/article/2603644-astronomers-have-found-something-weird-at-the-edge-of-our-solar-system/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-12-10T13:00:00.000Z",
-      "image": null,
-      "author": "Leah Crane",
-      "excerpt": "NASA’s IMAP satellite has been mapping the edge of our solar system for only six months, and it’s already found odd, wispy structures there that we’ve never spotted before",
-      "source": "New Scientist"
-    },
-    {
       "title": "Department of the Air Force declares Initial Capability for Space PAEs ",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672367/department-of-the-air-force-declares-initial-capability-for-space-paes/",
       "pubDate": "2026-12-09T18:40:00.000Z",
@@ -851,21 +851,174 @@
   ],
   "nytNews": [
     {
+      "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+      "pubDate": "2026-12-23T13:32:55.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-zcvw/22dc-prexy-zcvw-mediumSquareAt3X.jpg",
+      "author": "Katie Rogers",
+      "excerpt": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting, with the president warning that Tehran would face consequences if it did not “behave.”",
+      "source": "NYT"
+    },
+    {
+      "title": "Police Use of Force on Students Surges in Houston School District",
+      "link": "https://www.nytimes.com/2026/12/23/us/police-physical-force-houston-schools.html",
+      "pubDate": "2026-12-23T13:27:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23life-houston-records-promo-mbct/23life-houston-records-promo-mbct-mediumSquareAt3X.jpg",
+      "author": "Asher Lehrer-Small and Daniella Jiménez",
+      "excerpt": "The largest school district police agency in the state has robust rules on physical force, but officers have not always followed them, records show.",
+      "source": "NYT"
+    },
+    {
+      "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+      "pubDate": "2026-12-23T13:18:18.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg",
+      "author": "Andrew E. Kramer",
+      "excerpt": "The attack, which hit Kyiv and other cities, killed a number of people and knocked out electricity in the capital.",
+      "source": "NYT"
+    },
+    {
+      "title": "What to Know About the Anti-Government Protests in Israel",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+      "pubDate": "2026-12-23T12:39:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-protests-wwk-01-zmtw/22int-israel-protests-wwk-01-zmtw-mediumSquareAt3X.jpg",
+      "author": "Natan Odenheimer and Leo Sands",
+      "excerpt": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+      "source": "NYT"
+    },
+    {
+      "title": "Steven Spielberg, Morgan Freeman and Others Remember Clint Eastwood",
+      "link": "https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-reactions.html",
+      "pubDate": "2026-12-23T12:15:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23xp-eastwood-reax-lfqw/23xp-eastwood-reax-lfqw-mediumSquareAt3X.jpg",
+      "author": "Claire Moses",
+      "excerpt": "Some of Hollywood’s biggest stars praised the actor, who died on Tuesday at 96, for his long and varied career as well as for his friendship.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Subtle Choreography of the Vigilant Subway Rider",
+      "link": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-after-jacky-liang-killing.html",
+      "pubDate": "2026-12-23T11:57:31.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22met-subway-mood-top-001-qkzw/22met-subway-mood-top-001-qkzw-mediumSquareAt3X.jpg",
+      "author": "Christopher Maag and Davaughnia Wilson",
+      "excerpt": "The fatal beating of Liang Jiecai on a New York subway platform has prompted some commuters to take new precautions in order to feel safe.",
+      "source": "NYT"
+    },
+    {
+      "title": "Sales Report",
+      "link": "https://www.nytimes.com/2026/12/23/briefing/holiday-shopping.html",
+      "pubDate": "2026-12-23T11:38:40.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23themorning-amazon-hjgl/23themorning-amazon-hjgl-mediumSquareAt3X-v2.jpg",
+      "author": "Sam Sifton",
+      "excerpt": "We look at how much Americans are spending this holiday season.",
+      "source": "NYT"
+    },
+    {
+      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+      "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
+      "pubDate": "2026-12-23T11:23:55.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-zfcg/23wea-holidayweather-zfcg-mediumSquareAt3X.jpg",
+      "author": "Judson Jones",
+      "excerpt": "It will probably be a damp holiday for many, especially on the East Coast, forecasters said.",
+      "source": "NYT"
+    },
+    {
+      "title": "Russian Intelligence Troops Creep Toward a City in the Kremlin’s Sights",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-zaporizhzhia-russia.html",
+      "pubDate": "2026-12-23T11:21:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23ukraine-zaporizhzhia-01-wvfh/23ukraine-zaporizhzhia-01-wvfh-mediumSquareAt3X.jpg",
+      "author": "Carlotta Gall and Oleksandr Chubko",
+      "excerpt": "The capture of members of Russia’s military intelligence signals that Russia is turning its attention to Zaporizhzhia.",
+      "source": "NYT"
+    },
+    {
+      "title": "The U.S. Takeover of Venezuela: Backroom Deals and Democracy Deferred",
+      "link": "https://www.nytimes.com/2026/12/23/us/politics/venezuela-trump-maduro-rodriguez-oil.html",
+      "pubDate": "2026-12-23T11:00:21.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00dc-venezuela-TOP1-hjcw/00dc-venezuela-TOP1-hjcw-mediumSquareAt3X.jpg",
+      "author": "Tyler Pager and Anatoly Kurmanaev",
+      "excerpt": "One year after the U.S. ousted Nicolás Maduro, Venezuela’s political future is being shaped in Washington. President Trump has sidelined the country’s democratic opposition in favor of an unelected leader willing to meet his demands.",
+      "source": "NYT"
+    },
+    {
+      "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+      "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+      "pubDate": "2026-12-23T10:50:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-eisenkot-us-trip-01-cqkt/23int-eisenkot-us-trip-01-cqkt-mediumSquareAt3X.jpg",
+      "author": "Aaron Boxerman",
+      "excerpt": "Prime Minister Gadi Eisenkot’s first face-to-face meeting with President Trump showcased a different approach from that of his predecessor, Benjamin Netanyahu.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Clint Eastwood Navigated Hollywood as a Conservative",
+      "link": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-politics-conservative-hollywood.html",
+      "pubDate": "2026-12-23T10:04:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/EASTWOOD-CONSERVATIVE-cfbk/EASTWOOD-CONSERVATIVE-cfbk-mediumSquareAt3X.jpg",
+      "author": "Marc Tracy",
+      "excerpt": "The actor and director was, by his own admission, something of a rarity in the industry in which he saw sustained success like few others.",
+      "source": "NYT"
+    },
+    {
+      "title": "Regrets, Republicans Have a Few",
+      "link": "https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html",
+      "pubDate": "2026-12-23T10:03:31.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/opinion/23regrets-editorial/23regrets-editorial-mediumSquareAt3X-v3.jpg",
+      "author": "The Editorial Board",
+      "excerpt": "For their fealty to Mr. Trump, they gained nothing.",
+      "source": "NYT"
+    },
+    {
+      "title": "Napa 84-Year-Old Could Lose His ‘Christmas Tree House’",
+      "link": "https://www.nytimes.com/2026/12/23/us/california-napa-christmas-tree-house.html",
+      "pubDate": "2026-12-23T10:02:21.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23nat-xmas-house-napa-clmv/23nat-xmas-house-napa-clmv-mediumSquareAt3X.jpg",
+      "author": "Corina Knoll",
+      "excerpt": "Charlie Rossi has lived his entire life in a home known for its holiday décor. Now he faces the prospect of demolition at the hands of the Northern California city.",
+      "source": "NYT"
+    },
+    {
+      "title": "That Name-Brand Jewelry Under the Christmas Tree Might Be Pawnshop Gold",
+      "link": "https://www.nytimes.com/2026/12/23/world/europe/illicit-gold-jewelry-supply-chains.html",
+      "pubDate": "2026-12-23T10:02:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00intgold-jewelry-jzlt/00intgold-jewelry-jzlt-mediumSquareAt3X.jpg",
+      "author": "Rebecca R. Ruiz",
+      "excerpt": "An industry watchdog has strong rules on paper. But customers have no way of knowing where gold, even from the priciest brands, really originates.",
+      "source": "NYT"
+    },
+    {
+      "title": "Season’s Greetings! With an Assist From A.I.",
+      "link": "https://www.nytimes.com/2026/12/23/style/holiday-cards-artificial-intelligence.html",
+      "pubDate": "2026-12-23T10:01:55.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/23AI-HOLIDAY-CARD-pwql/23AI-HOLIDAY-CARD-pwql-mediumSquareAt3X.jpg",
+      "author": "Scott Cacciola",
+      "excerpt": "This year, many people turned to chatbots for help with an annual holiday ritual.",
+      "source": "NYT"
+    },
+    {
+      "title": "Don’t Use Your Phone Speakers in Public",
+      "link": "https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html",
+      "pubDate": "2026-12-23T10:00:27.000Z",
+      "image": null,
+      "author": "Shaan Sachdev",
+      "excerpt": "Americans once banded together to attack secondhand smoke. Now, we must do the same to those who blast noise from their phones without headphones.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Safe Is the Subway? Here’s What the Data Shows.",
+      "link": "https://www.nytimes.com/2026/12/23/nyregion/nyc-subway-crime-safety-data.html",
+      "pubDate": "2026-12-23T08:00:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/2026-12-15-subway-crime-index/2026-12-15-subway-crime-index-mediumSquareAt3X-v11.png",
+      "author": "Stefanos Chen and C.J. Robinson",
+      "excerpt": "Murders and felony assaults in the New York subway system are up this year and continue to unsettle riders. Overall, major crimes on the subway have been trending down since 2018.",
+      "source": "NYT"
+    },
+    {
       "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
       "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
       "pubDate": "2026-12-23T05:16:05.000Z",
       "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22eastwood-top-alt-vlth/22eastwood-top-alt-vlth-mediumSquareAt3X.jpg",
       "author": "Bruce Weber",
       "excerpt": "The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.",
-      "source": "NYT"
-    },
-    {
-      "title": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
-      "link": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
-      "pubDate": "2026-12-23T03:58:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/02/us/00nat-oakland-mayor-trial/00nat-oakland-mayor-trial-mediumSquareAt3X.jpg",
-      "author": "Soumya Karlamangla",
-      "excerpt": "Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.",
       "source": "NYT"
     },
     {
@@ -887,183 +1040,12 @@
       "source": "NYT"
     },
     {
-      "title": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-      "pubDate": "2026-12-23T02:18:56.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-prexy-zcvw/22dc-prexy-zcvw-mediumSquareAt3X.jpg",
-      "author": "Katie Rogers",
-      "excerpt": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting, with the president warning that Tehran would face consequences if it did not “behave.”",
-      "source": "NYT"
-    },
-    {
-      "title": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
-      "link": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
-      "pubDate": "2026-12-23T02:09:37.000Z",
-      "image": "https://static01.nyt.com/images/2023/07/11/multimedia/00Kennedy_William1-czqk/00Kennedy_William1-czqk-mediumSquareAt3X.jpg",
-      "author": "Daniel Lewis",
-      "excerpt": "A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map.",
-      "source": "NYT"
-    },
-    {
-      "title": "Clint Eastwood Movies to Stream: ‘Dirty Harry,’ ‘Unforgiven’ and Much More",
-      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-streaming.html",
-      "pubDate": "2026-12-23T02:01:33.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22cul-eastwood-streaming-harry-bmkf/22cul-eastwood-streaming-harry-bmkf-mediumSquareAt3X.jpg",
-      "author": "Jason T. Bailey",
-      "excerpt": "Tough guy or tender, killer or cop, Eastwood left us with so many starring roles and evolving directorial approaches as he grew up along with Hollywood.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-      "pubDate": "2026-12-23T01:30:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-military-cuba-top-hwkm/22dc-military-cuba-top-hwkm-mediumSquareAt3X-v2.jpg",
-      "author": "Eric Schmitt, Tyler Pager, Annie Correal and Carol Rosenberg",
-      "excerpt": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
-      "source": "NYT"
-    },
-    {
-      "title": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
-      "pubDate": "2026-12-23T01:22:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-corey-pwfq/22dc-corey-pwfq-mediumSquareAt3X.jpg",
-      "author": "Tyler Pager and Hamed Aleaziz",
-      "excerpt": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.",
-      "source": "NYT"
-    },
-    {
-      "title": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
-      "link": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-      "pubDate": "2026-12-23T01:11:17.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
-      "author": "Ana Swanson and David McCabe",
-      "excerpt": "Congressional approval of A.I. chip controls sent global semiconductor stocks sliding and drew criticism from China and some allies.",
-      "source": "NYT"
-    },
-    {
-      "title": "William Kennedy: An Appreciation",
-      "link": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
-      "pubDate": "2026-12-23T00:14:22.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22kennedy-william-hbtv/22kennedy-william-hbtv-mediumSquareAt3X.jpg",
-      "author": "Dwight Garner",
-      "excerpt": "With his passing, much of the city’s unofficial barroom and back-street history passes along with him.",
-      "source": "NYT"
-    },
-    {
-      "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
-      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-      "pubDate": "2026-12-22T23:21:32.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22int-israel-netanyahu-01-ftqp/22int-israel-netanyahu-01-ftqp-mediumSquareAt3X.jpg",
-      "author": "Neil MacFarquhar and Ephrat Livni",
-      "excerpt": "The former prime minister took his campaign to the American airwaves shortly before his successor, Gadi Eisenkot, was set to meet President Trump.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
-      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
-      "pubDate": "2026-12-22T23:13:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-wh-comms-kvmw/22dc-wh-comms-kvmw-mediumSquareAt3X.jpg",
-      "author": "Adam Sella",
-      "excerpt": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.",
-      "source": "NYT"
-    },
-    {
-      "title": "Many American Jews Hope to See Their Values Reflected in Israel’s New Government",
-      "link": "https://www.nytimes.com/2026/12/22/us/american-jews-israel-government-eisenkot.html",
-      "pubDate": "2026-12-22T22:56:56.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22nat-liberal-jews-kvhf/22nat-liberal-jews-kvhf-mediumSquareAt3X.jpg",
-      "author": "Yair Rosenberg",
-      "excerpt": "Caught for years between an Israeli government that did not reflect their values and an ascendant anti-Zionist left, many liberal American Jews are yearning for a fresh start.",
-      "source": "NYT"
-    },
-    {
       "title": "In Congress, Trump’s Republican Trifecta Limps to the Finish",
       "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-congress-republicans-trifecta.html",
       "pubDate": "2026-12-22T22:24:58.000Z",
       "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-cong-lfbj/22dc-cong-lfbj-mediumSquareAt3X.jpg",
       "author": "Michael Gold",
       "excerpt": "Congress departed this week chastened by a midterm rebuke from voters that cost Republicans their majorities, after two years spent ceding legislative power to Mr. Trump.",
-      "source": "NYT"
-    },
-    {
-      "title": "What Medieval Monks Can Teach Us About A.I.",
-      "link": "https://www.nytimes.com/2026/12/22/opinion/ai-memory-monks.html",
-      "pubDate": "2026-12-22T21:43:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/opinion/22harrington-image/22harrington-image-mediumSquareAt3X.jpg",
-      "author": "Mary Harrington",
-      "excerpt": "Medieval wisdom can help us make thoughtful choices about what we allow to fill our inner lives.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Chips Powered Iranian Drones That Attacked American Forces",
-      "link": "https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
-      "pubDate": "2026-12-22T21:00:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/IRAN-CHIPS-1-ljwq/IRAN-CHIPS-1-ljwq-mediumSquareAt3X.jpg",
-      "author": "Sheera Frenkel, Julian E. Barnes and Natan Odenheimer",
-      "excerpt": "Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces in the Middle East, as concerns over chip smuggling rise.",
-      "source": "NYT"
-    },
-    {
-      "title": "SpaceX Completes First ‘Double Catch’ of Starship and Super Heavy Booster",
-      "link": "https://www.nytimes.com/2026/12/22/science/spacex-starship-double-catch.html",
-      "pubDate": "2026-12-22T20:41:27.000Z",
-      "image": null,
-      "author": "Kenneth Chang",
-      "excerpt": "Both parts of the giant rocket returned to the launchpad in Texas, a significant step in the company’s quest for fully reusable spacecraft.",
-      "source": "NYT"
-    },
-    {
-      "title": "The 26 Coolest Scientific Achievements of 2026",
-      "link": "https://www.nytimes.com/2026/12/22/science/scientific-achievements-2026.html",
-      "pubDate": "2026-12-22T20:09:39.000Z",
-      "image": null,
-      "author": "The New York Times",
-      "excerpt": "A mind-blowing record in space. A cancer vaccine. A new cat. These are the moments in science that wowed us this year.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Tripledemic’ of Flu, Covid and R.S.V. Threatens Americans This Winter",
-      "link": "https://www.nytimes.com/2026/12/22/health/tripledemic-flu-covid-rsv-cdc.html",
-      "pubDate": "2026-12-22T18:22:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00dc-tripledemic-ftch/00dc-tripledemic-ftch-mediumSquareAt3X.jpg",
-      "author": "Apoorva Mandavilli",
-      "excerpt": "The three respiratory threats are circulating simultaneously, but C.D.C. public service campaigns are focusing on testing and treatment and barely mention vaccines.",
-      "source": "NYT"
-    },
-    {
-      "title": "How a Tiny Chip Became America’s Biggest Weapon",
-      "link": "https://www.nytimes.com/2026/12/14/podcasts/the-daily/nvidia-chip-america-china-ai.html",
-      "pubDate": "2026-12-22T17:57:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/14daily-china-chips-012-hpcg/14daily-china-chips-012-hpcg-mediumSquareAt3X.jpg",
-      "author": "Natalie Kitroeff and Paul Mozur",
-      "excerpt": "China’s struggle to produce advanced computer chips may stem from building everything at home, while U.S. chip makers rely on a global supply chain.",
-      "source": "NYT"
-    },
-    {
-      "title": "Sometimes Trump Tells the Truth",
-      "link": "https://www.nytimes.com/2026/12/22/opinion/trump-crypto-corruption.html",
-      "pubDate": "2026-12-22T17:35:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22edsall-qtpc/22edsall-qtpc-mediumSquareAt3X.jpg",
-      "author": "Thomas B. Edsall",
-      "excerpt": "The president “likes deals where he can’t lose.”",
-      "source": "NYT"
-    },
-    {
-      "title": "C.D.C. Announces Strategy for U.S. to Regain Measles-Elimination Status",
-      "link": "https://www.nytimes.com/2026/12/22/health/cdc-measles-elimination-plan.html",
-      "pubDate": "2026-12-22T16:09:59.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-measles-plan-bqmj/22dc-measles-plan-bqmj-mediumSquareAt3X.jpg",
-      "author": "Apoorva Mandavilli",
-      "excerpt": "The plan, which could take years to achieve, includes boosting vaccination rates and restoring trust in public health.",
-      "source": "NYT"
-    },
-    {
-      "title": "What to Know About the Mysterious New MERS Cases in China",
-      "link": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
-      "pubDate": "2026-12-22T14:28:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/world/22china-virus/22china-virus-mediumSquareAt3X.jpg",
-      "author": "Lily Kuo",
-      "excerpt": "Officials are investigating how three cases of the Middle East Respiratory Syndrome emerged in the country’s northwest, killing one person and sickening two others.",
       "source": "NYT"
     }
   ]
