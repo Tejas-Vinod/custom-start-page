@@ -1,6 +1,24 @@
 {
   "spaceNews": [
     {
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "pubDate": "2026-12-24T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&#038;h=1282&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professiona",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+      "link": "https://spaceflightnow.com/2026/12/24/nasa-orders-emergency-spacewalks-to-replace-space-station-cooling-system-pump/",
+      "pubDate": "2026-12-24T01:34:58.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/iss075e0011109large.jpg",
+      "author": "William Harwood",
+      "excerpt": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday ordered a quick-response Christmas Eve spacewalk to begin a complex pump replacement.",
+      "source": "Spaceflight Now"
+    },
+    {
       "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
       "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
       "pubDate": "2026-12-23T22:42:08.000Z",
@@ -152,15 +170,6 @@
       "author": "Jacqueline Feldscher",
       "excerpt": "When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on Payload.",
       "source": "Payload"
-    },
-    {
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "pubDate": "2026-12-22T05:05:00.000Z",
-      "image": null,
-      "author": "",
-      "excerpt": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. ",
-      "source": "NASA"
     },
     {
       "title": "Space Force expands flexible career pathways for Guardians",
@@ -494,15 +503,6 @@
       "author": "Jason Kelly",
       "excerpt": "The first ever Guardian Week came to a close Saturday Dec. 12. The eight day gathering merged multiple preexisting Space Force events and brought together Guardians, families and mission partners.",
       "source": "Space Force"
-    },
-    {
-      "title": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
-      "link": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/",
-      "pubDate": "2026-12-13T12:59:40.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/Superheavy.png",
-      "author": "Houston Harwood",
-      "excerpt": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
-      "source": "Spaceflight Now"
     },
     {
       "title": "CMSSF highlights Guardian integration across joint, allied, industry partners at Spacepower 2026",
@@ -851,6 +851,42 @@
   ],
   "nytNews": [
     {
+      "title": "The Biggest Problem for Israel’s New Prime Minister? Democracy.",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html",
+      "pubDate": "2026-12-24T06:00:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24scheidlin-kwvg/24scheidlin-kwvg-mediumSquareAt3X.jpg",
+      "author": "Dahlia Scheindlin",
+      "excerpt": "From the founding of the state of Israel, several basic tenets of democracy were delayed.",
+      "source": "NYT"
+    },
+    {
+      "title": "Brits Put Apple Crumble in a Sandwich and Call It Christmas. Why?",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html",
+      "pubDate": "2026-12-24T06:00:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/24tait-vqkm/24tait-vqkm-mediumSquareAt3X.jpg",
+      "author": "Amelia Tait",
+      "excerpt": "While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.",
+      "source": "NYT"
+    },
+    {
+      "title": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
+      "link": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html",
+      "pubDate": "2026-12-24T02:34:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23nat-eastwood-carmel-01-fkhc/23nat-eastwood-carmel-01-fkhc-mediumSquareAt3X.jpg",
+      "author": "Orlando Mayorquín and Thomas Fuller",
+      "excerpt": "Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint.",
+      "source": "NYT"
+    },
+    {
+      "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+      "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
+      "pubDate": "2026-12-24T01:57:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg",
+      "author": "Farah Stockman",
+      "excerpt": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
+      "source": "NYT"
+    },
+    {
       "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
       "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
       "pubDate": "2026-12-24T00:10:13.000Z",
@@ -880,19 +916,10 @@
     {
       "title": "Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’",
       "link": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html",
-      "pubDate": "2026-12-23T22:21:28.000Z",
+      "pubDate": "2026-12-23T22:21:29.000Z",
       "image": null,
       "author": "Manohla Dargis",
       "excerpt": "In one of his finest films as a director, the actor shifts between emotional opacity and transparency as he plays that most American type: the killer.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Education Is Better Than Eating’",
-      "link": "https://www.nytimes.com/2026/12/23/opinion/luminos-education-south-sudan.html",
-      "pubDate": "2026-12-23T22:00:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/opinion/23kristof-education/23kristof-education-mediumSquareAt3X-v2.jpg",
-      "author": "Nicholas Kristof",
-      "excerpt": "American kids may complain about school, but the value of learning is appreciated by children who have no chance to go.",
       "source": "NYT"
     },
     {
@@ -907,7 +934,7 @@
     {
       "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
       "link": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-      "pubDate": "2026-12-23T21:07:45.000Z",
+      "pubDate": "2026-12-23T21:07:46.000Z",
       "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg",
       "author": "Humza Jilani, Ben Protess and Matthew Goldstein",
       "excerpt": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.",
@@ -941,15 +968,6 @@
       "source": "NYT"
     },
     {
-      "title": "I Saw the Financial Crisis Coming. Here’s What I Make of This Moment.",
-      "link": "https://www.nytimes.com/2026/12/23/opinion/ai-safety-financial-crisis.html",
-      "pubDate": "2026-12-23T16:07:31.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/opinion/23bookstaber/23bookstaber-mediumSquareAt3X.jpg",
-      "author": "Richard Bookstaber",
-      "excerpt": "The 2008 financial crisis reveals a lot about the risks of artificial intelligence and also shows how to lessen them.",
-      "source": "NYT"
-    },
-    {
       "title": "Storms, Sticker Shock and a ‘Tripledemic’? An Anxious Holiday Travel Season.",
       "link": "https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html",
       "pubDate": "2026-12-23T15:48:00.000Z",
@@ -977,21 +995,12 @@
       "source": "NYT"
     },
     {
-      "title": "Clint Eastwood, Hollywood’s Tough Guy Titan and Oscar-Winning Director, Dies at 96",
-      "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-      "pubDate": "2026-12-23T14:11:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22eastwood-top-alt-vlth/22eastwood-top-alt-vlth-mediumSquareAt3X.jpg",
-      "author": "Bruce Weber",
-      "excerpt": "The star of “Dirty Harry” and “Unforgiven” and an Oscar-winning director and producer, he reigned for decades as a signature figure in moviemaking.",
-      "source": "NYT"
-    },
-    {
-      "title": "How a Taste of Very Sweet Yogurt Led to a Rash of Lawsuits",
-      "link": "https://www.nytimes.com/2026/12/23/business/chobani-zero-sugar-allulose-lawsuit.html",
-      "pubDate": "2026-12-23T13:48:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/23bizsun-alt-sugar-01-wqzb/23bizsun-alt-sugar-01-wqzb-mediumSquareAt3X.jpg",
-      "author": "David Segal",
-      "excerpt": "Yates French tried his wife’s yogurt with “zero sugar” on the label. It seemed too sweet to be believed. Now the courts are hearing about it.",
+      "title": "Inside Elon Musk’s Relationship With Jensen Huang",
+      "link": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+      "pubDate": "2026-12-23T10:02:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22biz-jensen-elon-02-qlhk/22biz-jensen-elon-02-qlhk-mediumSquareAt3X.jpg",
+      "author": "Grace Kay and Kalley Huang",
+      "excerpt": "The two tech titans have fostered a mutually beneficial friendship, but tensions have surfaced in private.",
       "source": "NYT"
     },
     {
