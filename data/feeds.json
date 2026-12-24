@@ -1,7 +1,7 @@
 {
   "spaceNews": [
     {
-      "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+      "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
       "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
       "pubDate": "2026-12-24T13:35:32.000Z",
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg",
@@ -103,7 +103,7 @@
       "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
       "pubDate": "2026-12-23T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/SNR_G1562_57.png?w=1500&#038;h=2048&#038;fit=clip",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/snr_g1562_57_original.png?w=2048&#038;h=1737&#038;fit=clip",
       "author": "",
       "excerpt": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronom",
       "source": "NASA"
@@ -851,36 +851,108 @@
   ],
   "nytNews": [
     {
-      "title": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
+      "title": "Wet, Soggy Christmas Eve Makes Canceled Events Pile Up",
+      "link": "https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html",
+      "pubDate": "2026-12-24T19:34:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24xp-wet-phgl/24xp-wet-phgl-mediumSquareAt3X.jpg",
+      "author": "Johnny Diaz and Remy Tumin",
+      "excerpt": "A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.",
+      "source": "NYT"
+    },
+    {
+      "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
+      "link": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
+      "pubDate": "2026-12-24T18:57:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-West-Coast-Storms-pvbf/23wea-West-Coast-Storms-pvbf-mediumSquareAt3X.jpg",
+      "author": "Amy Graff",
+      "excerpt": "Simultaneous king tides could cause coastal flooding.",
+      "source": "NYT"
+    },
+    {
+      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+      "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
+      "pubDate": "2026-12-24T18:53:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-lczg/23wea-holidayweather-lczg-mediumSquareAt3X.jpg",
+      "author": "Judson Jones and Amy Graff",
+      "excerpt": "High winds briefly halted flights at airports in the New York City area on Thursday.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+      "pubDate": "2026-12-24T18:49:25.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/11/multimedia/24dc-immig/11nat-immig-somalis-window-kvcw-mediumSquareAt3X-v2.jpg",
+      "author": "Zolan Kanno-Youngs and Hamed Aleaziz",
+      "excerpt": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
+      "source": "NYT"
+    },
+    {
+      "title": "A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist",
+      "link": "https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html",
+      "pubDate": "2026-12-24T18:45:56.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00cul-moby-dick-01-zhmc/00cul-moby-dick-01-zhmc-mediumSquareAt3X.jpg",
+      "author": "Julia Jacobs",
+      "excerpt": "A Long Island couple stumbled upon a long-lost first edition of the Melville classic. The New York Public Library wants it back.",
+      "source": "NYT"
+    },
+    {
+      "title": "Christmas Truce in Ukraine Mostly Holds, So Far",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
+      "pubDate": "2026-12-24T18:10:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/world/24int-ukraine-front-vid-cover/24int-ukraine-front-vid-cover-mediumSquareAt3X.jpg",
+      "author": "Andrew E. Kramer",
+      "excerpt": "The first of three brief holiday cease-fires brokered by President Trump brought a respite, despite many small-scale violations, but did not change the overall outlook in Russia’s war against Ukraine.",
+      "source": "NYT"
+    },
+    {
+      "title": "Singapore to Bring Criminal Charges Against Megaspeed",
+      "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+      "pubDate": "2026-12-24T16:45:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg",
+      "author": "Sui-Lee Wee",
+      "excerpt": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
+      "source": "NYT"
+    },
+    {
+      "title": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
       "link": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
-      "pubDate": "2026-12-24T13:22:03.000Z",
+      "pubDate": "2026-12-24T16:07:20.000Z",
       "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-jane-doe-qklc/00nat-jane-doe-qklc-mediumSquareAt3X.jpg",
       "author": "Katie J.M. Baker and Georgia Gee",
       "excerpt": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
       "source": "NYT"
     },
     {
-      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
-      "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
-      "pubDate": "2026-12-24T13:01:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-lczg/23wea-holidayweather-lczg-mediumSquareAt3X.jpg",
-      "author": "Judson Jones and Amy Graff",
-      "excerpt": "Forecasters say more rain, howling winds and wild temperature swings — but not a lot of snow — are likely in the next few days.",
+      "title": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
+      "pubDate": "2026-12-24T15:31:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-cyber01-photo-jtvp/24dc-cyber01-photo-jtvp-mediumSquareAt3X.jpg",
+      "author": "Dustin Volz",
+      "excerpt": "A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.",
       "source": "NYT"
     },
     {
-      "title": "Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve",
-      "link": "https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html",
-      "pubDate": "2026-12-24T12:30:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/cohen-cooper-promo-02-pbhz/cohen-cooper-promo-02-pbhz-mediumSquareAt3X.jpg",
-      "author": "Debra Kamin",
-      "excerpt": "For the 10th year, Anderson Cooper and Andy Cohen will report live from Times Square, a tradition rooted in their friendship and the realization that they make a great team.",
+      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+      "pubDate": "2026-12-24T14:43:45.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg",
+      "author": "Neil MacFarquhar",
+      "excerpt": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+      "source": "NYT"
+    },
+    {
+      "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
+      "link": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
+      "pubDate": "2026-12-24T14:02:37.000Z",
+      "image": null,
+      "author": "Dylan Freedman",
+      "excerpt": "These blocky puzzle games look like pure fun — but they show off the remarkable mix of new cognitive skills that artificial intelligence gained this year.",
       "source": "NYT"
     },
     {
       "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
       "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-      "pubDate": "2026-12-24T12:27:23.000Z",
+      "pubDate": "2026-12-24T12:27:24.000Z",
       "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
       "author": "Adam Satariano, Selam Gebrekidan and Ana Swanson",
       "excerpt": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
@@ -896,15 +968,6 @@
       "source": "NYT"
     },
     {
-      "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-      "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
-      "pubDate": "2026-12-24T11:17:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg",
-      "author": "Sui-Lee Wee",
-      "excerpt": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
-      "source": "NYT"
-    },
-    {
       "title": "Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
       "link": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
       "pubDate": "2026-12-24T11:00:12.000Z",
@@ -914,30 +977,30 @@
       "source": "NYT"
     },
     {
-      "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
-      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
-      "pubDate": "2026-12-24T10:27:31.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-ukraine-christmas-ballet-promo/24int-ukraine-christmas-ballet-001-jphg-mediumSquareAt3X.jpg",
-      "author": "Siobhán O’Grady and Yurii Shyvala",
-      "excerpt": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
+      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
+      "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "pubDate": "2026-12-24T10:03:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24sci-ai-apollo-nuke-01-lgfm/24sci-ai-apollo-nuke-01-lgfm-mediumSquareAt3X.jpg",
+      "author": "Zeyi Yang",
+      "excerpt": "As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.",
       "source": "NYT"
     },
     {
-      "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
-      "link": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
-      "pubDate": "2026-12-24T10:03:37.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-West-Coast-Storms-pvbf/23wea-West-Coast-Storms-pvbf-mediumSquareAt3X.jpg",
-      "author": "Amy Graff",
-      "excerpt": "Simultaneous king tides could cause coastal flooding.",
+      "title": "Mario Lanza Institute and Museum Closes in Philadelphia",
+      "link": "https://www.nytimes.com/2026/12/24/nyregion/mario-lanza-museum-philadelphia-opera.html",
+      "pubDate": "2026-12-24T10:03:25.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24lanza-01-cjlk/24lanza-01-cjlk-mediumSquareAt3X.jpg",
+      "author": "Dan Barry",
+      "excerpt": "A museum dedicated to the singer Mario Lanza, beloved for his Christmas music, has closed permanently, a casualty of time and a bakery expansion. But its devoted members will always have Mario.",
       "source": "NYT"
     },
     {
-      "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
-      "link": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
-      "pubDate": "2026-12-24T10:01:46.000Z",
-      "image": null,
-      "author": "Dylan Freedman",
-      "excerpt": "The games were designed to measure the progress of artificial intelligence. In just months, the top scores went from 0.5 percent to 100 percent. We break down how.",
+      "title": "250 Years Ago, Washington Crossed the Delaware — With a Lot of Help",
+      "link": "https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html",
+      "pubDate": "2026-12-24T10:02:53.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24CUL-WASHINGTON-CROSSING-zbvc/24CUL-WASHINGTON-CROSSING-zbvc-mediumSquareAt3X.jpg",
+      "author": "Jennifer Schuessler and Alexander Coggin",
+      "excerpt": "As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.",
       "source": "NYT"
     },
     {
@@ -968,42 +1031,6 @@
       "source": "NYT"
     },
     {
-      "title": "U.S. and China Extend Trade Truce to July",
-      "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-      "pubDate": "2026-12-24T06:37:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg",
-      "author": "Ana Swanson and Sui-Lee Wee",
-      "excerpt": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-      "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-      "pubDate": "2026-12-24T00:10:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23evening-nl-farm-bill-pgvh/23evening-nl-farm-bill-pgvh-mediumSquareAt3X.jpg",
-      "author": "Minho Kim, Katie Rogers, Olivia Diaz and Kevin Draper",
-      "excerpt": "To pass the spending measure, lawmakers agreed to delay Republican-led cuts to food stamp programs. The president also signed an executive order aimed at rooting out fraud.",
-      "source": "NYT"
-    },
-    {
-      "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
-      "link": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
-      "pubDate": "2026-12-23T21:56:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/us/23pol-rubio-vance/23pol-rubio-vance-mediumSquareAt3X.png",
-      "author": "Theodore Schleifer and Emily Davies",
-      "excerpt": "Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco Rubio anew to run for president.",
-      "source": "NYT"
-    },
-    {
-      "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
-      "link": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
-      "pubDate": "2026-12-23T15:45:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/27/business/00bizsun-middle-managers-illo/00bizsun-middle-managers-illo-mediumSquareAt3X.png",
-      "author": "Jordyn Holman",
-      "excerpt": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
-      "source": "NYT"
-    },
-    {
       "title": "Inside Elon Musk’s Relationship With Jensen Huang",
       "link": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
       "pubDate": "2026-12-23T10:02:41.000Z",
@@ -1013,12 +1040,12 @@
       "source": "NYT"
     },
     {
-      "title": "Are We Starting to Talk Like Chatbots?",
-      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
-      "pubDate": "2026-12-23T10:02:16.000Z",
-      "image": null,
-      "author": "Juliana Castro Varón and Dylan Freedman",
-      "excerpt": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.",
+      "title": "Artists We Lost in 2026, in Their Words",
+      "link": "https://www.nytimes.com/2026/12/23/arts/artists-who-died-in-2026.html",
+      "pubDate": "2026-12-23T10:01:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23cul-artists-we-lost-2026-parton-mhzc/23cul-artists-we-lost-2026-parton-mhzc-mediumSquareAt3X.jpg",
+      "author": "Gabe Cohn",
+      "excerpt": "Yayoi Kusama, Michael Caine and Annie Dillard are among the cultural luminaries who died this year.",
       "source": "NYT"
     }
   ]
