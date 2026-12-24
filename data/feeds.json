@@ -1,6 +1,33 @@
 {
   "spaceNews": [
     {
+      "title": "Emergency spacewalk begins to replace failed space station coolant pump",
+      "link": "https://spaceflightnow.com/2026/12/24/emergency-spacewalk-begins-to-replace-failed-space-station-coolant-pump/",
+      "pubDate": "2026-12-24T13:35:32.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261224-spacewalkers.jpg",
+      "author": "William Harwood",
+      "excerpt": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk, the first of at least two needed to replace an ammonia pump that failed Monday, shutting down one of two coolant loops that are used to keep the lab's electronics from overheating.",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "Top 5 of 2026: National Security",
+      "link": "https://payloadspace.com/top-5-of-2026-national-security/",
+      "pubDate": "2026-12-24T13:30:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-12.51.00-PM-1024x643-0F8XxV-200x200.png",
+      "author": "Jacqueline Feldscher",
+      "excerpt": "From Golden Dome to dogfighting in space to international actors ensuring they’re protected in orbit, here are some of our top national security stories of the year. The post Top 5 of 2026: National Security appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "pubDate": "2026-12-24T10:00:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+      "source": "NASA"
+    },
+    {
       "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
       "pubDate": "2026-12-24T05:05:00.000Z",
@@ -134,15 +161,6 @@
       "author": "Caleb Henry",
       "excerpt": "ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The […] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews.",
       "source": "SpaceNews"
-    },
-    {
-      "title": "Space Out in the Large Magellanic Cloud",
-      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "pubDate": "2026-12-22T15:57:10.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg?w=2048",
-      "author": "HQ Web Team",
-      "excerpt": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
-      "source": "NASA"
     },
     {
       "title": "Sparkwing is ready for GEO:  First geostationary flight wing completed for SWISSto12’s HummingSat",
@@ -415,15 +433,6 @@
       "source": "Payload"
     },
     {
-      "title": "iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites",
-      "link": "https://payloadspace.com/isee-raises-e11m-seed-to-build-radar-led-bodyguard-satellites/",
-      "pubDate": "2026-12-16T03:48:06.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/1767271832745-200x200.jpeg",
-      "author": "Victoria Woodburn",
-      "excerpt": "Impact Space Expedition and Exploration raised €11M ($11.9M) for its space-situational-and-domain-awareness tech in a seed round announced Tuesday. The post iSEE Raises €11M Seed to Build Radar-Led Bodyguard Satellites appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
       "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
       "pubDate": "2026-12-16T00:39:49.000Z",
@@ -484,15 +493,6 @@
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg",
       "author": "Houston Harwood",
       "excerpt": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "SpaceX launches satellites for the Space Force to aid tracking airborne targets",
-      "link": "https://spaceflightnow.com/2026/12/14/live-coverage-spacex-to-launch-satellites-for-the-space-force-to-aid-tracking-airborne-targets/",
-      "pubDate": "2026-12-14T01:15:02.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213_USSF_321_Southwest_Hill.jpg",
-      "author": "Will Robinson-Smith",
-      "excerpt": "The mission was the fourth in support of the U.S. Space Force’s Space-Based Airborne Moving Target Indicator (SB-AMTI) program. Liftoff from pad 4E at Vandenberg Space Force Base happened at 6:10 p.m. PST (9:10 p.m. EST / 0210 UTC).",
       "source": "Spaceflight Now"
     },
     {
@@ -851,39 +851,129 @@
   ],
   "nytNews": [
     {
-      "title": "The Biggest Problem for Israel’s New Prime Minister? Democracy.",
-      "link": "https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html",
-      "pubDate": "2026-12-24T06:00:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24scheidlin-kwvg/24scheidlin-kwvg-mediumSquareAt3X.jpg",
-      "author": "Dahlia Scheindlin",
-      "excerpt": "From the founding of the state of Israel, several basic tenets of democracy were delayed.",
+      "title": "Decades Apart, Dozens of Jane Does Tell the Same Fraternity Rape Stories",
+      "link": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
+      "pubDate": "2026-12-24T13:22:03.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-jane-doe-qklc/00nat-jane-doe-qklc-mediumSquareAt3X.jpg",
+      "author": "Katie J.M. Baker and Georgia Gee",
+      "excerpt": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
       "source": "NYT"
     },
     {
-      "title": "Brits Put Apple Crumble in a Sandwich and Call It Christmas. Why?",
+      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+      "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
+      "pubDate": "2026-12-24T13:01:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-lczg/23wea-holidayweather-lczg-mediumSquareAt3X.jpg",
+      "author": "Judson Jones and Amy Graff",
+      "excerpt": "Forecasters say more rain, howling winds and wild temperature swings — but not a lot of snow — are likely in the next few days.",
+      "source": "NYT"
+    },
+    {
+      "title": "Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve",
+      "link": "https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html",
+      "pubDate": "2026-12-24T12:30:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/cohen-cooper-promo-02-pbhz/cohen-cooper-promo-02-pbhz-mediumSquareAt3X.jpg",
+      "author": "Debra Kamin",
+      "excerpt": "For the 10th year, Anderson Cooper and Andy Cohen will report live from Times Square, a tradition rooted in their friendship and the realization that they make a great team.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+      "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+      "pubDate": "2026-12-24T12:27:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
+      "author": "Adam Satariano, Selam Gebrekidan and Ana Swanson",
+      "excerpt": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
+      "source": "NYT"
+    },
+    {
+      "title": "Stormy Weather",
+      "link": "https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html",
+      "pubDate": "2026-12-24T11:28:34.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24themorning-nl-snow-hbtf/24themorning-nl-snow-hbtf-mediumSquareAt3X.jpg",
+      "author": "Sam Sifton",
+      "excerpt": "We look at the forecast for the holidays.",
+      "source": "NYT"
+    },
+    {
+      "title": "Singapore to Bring Criminal Charges Against Megaspeed",
+      "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+      "pubDate": "2026-12-24T11:17:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg",
+      "author": "Sui-Lee Wee",
+      "excerpt": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
+      "source": "NYT"
+    },
+    {
+      "title": "Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
+      "pubDate": "2026-12-24T11:00:12.000Z",
+      "image": null,
+      "author": "Thomas L. Friedman, Havovi Cooper and Mehron Abdi",
+      "excerpt": "What a columnist learned on a recent trip to the region.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Theater Was Bombed, but Ukraine’s Christmas Show Will Go On",
+      "link": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-opera-theater-bomb-russia.html",
+      "pubDate": "2026-12-24T10:27:31.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24int-ukraine-christmas-ballet-promo/24int-ukraine-christmas-ballet-001-jphg-mediumSquareAt3X.jpg",
+      "author": "Siobhán O’Grady and Yurii Shyvala",
+      "excerpt": "A ballet based on the life of Mykola Leontovych, the composer of Ukraine’s most famous song, will premiere weeks after a Russian attack damaged Kyiv’s opera house and killed a member of the orchestra.",
+      "source": "NYT"
+    },
+    {
+      "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
+      "link": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
+      "pubDate": "2026-12-24T10:03:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-West-Coast-Storms-pvbf/23wea-West-Coast-Storms-pvbf-mediumSquareAt3X.jpg",
+      "author": "Amy Graff",
+      "excerpt": "Simultaneous king tides could cause coastal flooding.",
+      "source": "NYT"
+    },
+    {
+      "title": "To Understand A.I.’s Leap Forward in 2026, Watch It Play These Games",
+      "link": "https://www.nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
+      "pubDate": "2026-12-24T10:01:46.000Z",
+      "image": null,
+      "author": "Dylan Freedman",
+      "excerpt": "The games were designed to measure the progress of artificial intelligence. In just months, the top scores went from 0.5 percent to 100 percent. We break down how.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
+      "pubDate": "2026-12-24T10:00:58.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-mississippi-voting-chzl/24nat-mississippi-voting-chzl-mediumSquareAt3X.jpg",
+      "author": "Emily Cochrane, Richard Fausset, Luke Vrotsos and Evan Reynolds",
+      "excerpt": "Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "pubDate": "2026-12-24T10:00:51.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg",
+      "author": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega",
+      "excerpt": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+      "source": "NYT"
+    },
+    {
+      "title": "My Investigation Into This Strange British Christmas Sandwich",
       "link": "https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html",
-      "pubDate": "2026-12-24T06:00:05.000Z",
+      "pubDate": "2026-12-24T06:48:29.000Z",
       "image": "https://static01.nyt.com/images/2026/12/25/multimedia/24tait-vqkm/24tait-vqkm-mediumSquareAt3X.jpg",
       "author": "Amelia Tait",
       "excerpt": "While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.",
       "source": "NYT"
     },
     {
-      "title": "Clint Eastwood Found Paradise in Carmel, a Town Far From Hollywood",
-      "link": "https://www.nytimes.com/2026/12/23/us/clint-eastwood-carmel-california.html",
-      "pubDate": "2026-12-24T02:34:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23nat-eastwood-carmel-01-fkhc/23nat-eastwood-carmel-01-fkhc-mediumSquareAt3X.jpg",
-      "author": "Orlando Mayorquín and Thomas Fuller",
-      "excerpt": "Mr. Eastwood, who died on Tuesday at 96, took refuge in Carmel, Calif., where he became mayor and was known to the locals simply as Clint.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
-      "link": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html",
-      "pubDate": "2026-12-24T01:57:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00biz-rare-earths-01-jgbh/00biz-rare-earths-01-jgbh-mediumSquareAt3X.jpg",
-      "author": "Farah Stockman",
-      "excerpt": "Mining firms and manufacturers are racing to develop domestic sources of critical minerals to avoid getting entangled in U.S.-China trade disputes.",
+      "title": "U.S. and China Extend Trade Truce to July",
+      "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+      "pubDate": "2026-12-24T06:37:53.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg",
+      "author": "Ana Swanson and Sui-Lee Wee",
+      "excerpt": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
       "source": "NYT"
     },
     {
@@ -896,33 +986,6 @@
       "source": "NYT"
     },
     {
-      "title": "Judge Pauses Trump Administration Effort to Deport Somali Refugees",
-      "link": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
-      "pubDate": "2026-12-24T00:05:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-somalis-photo-hqjg/23dc-somalis-photo-hqjg-mediumSquareAt3X.jpg",
-      "author": "Zach Montague",
-      "excerpt": "The temporary ruling by Judge Myong J. Joun barred the Trump administration from removing at least 4,400 people until the court could consider a legal challenge.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. and China Extend Trade Truce to July",
-      "link": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-      "pubDate": "2026-12-23T22:40:21.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-trade-gbht/23dc-trade-gbht-mediumSquareAt3X.jpg",
-      "author": "Ana Swanson",
-      "excerpt": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
-      "source": "NYT"
-    },
-    {
-      "title": "Clint Eastwood’s Complicated Legacy Culminated in ‘Unforgiven’",
-      "link": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html",
-      "pubDate": "2026-12-23T22:21:29.000Z",
-      "image": null,
-      "author": "Manohla Dargis",
-      "excerpt": "In one of his finest films as a director, the actor shifts between emotional opacity and transparency as he plays that most American type: the killer.",
-      "source": "NYT"
-    },
-    {
       "title": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
       "link": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
       "pubDate": "2026-12-23T21:56:41.000Z",
@@ -932,66 +995,12 @@
       "source": "NYT"
     },
     {
-      "title": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-      "link": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-      "pubDate": "2026-12-23T21:07:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23biz-uae-trump-gkbc/23biz-uae-trump-gkbc-mediumSquareAt3X.jpg",
-      "author": "Humza Jilani, Ben Protess and Matthew Goldstein",
-      "excerpt": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.",
-      "source": "NYT"
-    },
-    {
-      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
-      "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
-      "pubDate": "2026-12-23T20:55:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-zfcg/23wea-holidayweather-zfcg-mediumSquareAt3X.jpg",
-      "author": "Judson Jones",
-      "excerpt": "It will probably be a damp holiday for many, especially on the East Coast, forecasters said.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Hunt for Immigrant Voter Fraud Slows After Election",
-      "link": "https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html",
-      "pubDate": "2026-12-23T19:16:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23dc-noncitizen-voters-kpqb/23dc-noncitizen-voters-kpqb-mediumSquareAt3X.jpg",
-      "author": "Madeleine Ngo and Seamus Hughes",
-      "excerpt": "The Department of Justice has charged 12 people for voting fraud-related offenses since Nov. 3, compared to nearly 200 noncitizens in the nine weeks leading up to the midterm elections.",
-      "source": "NYT"
-    },
-    {
-      "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
-      "link": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
-      "pubDate": "2026-12-23T17:22:47.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-iran-oil-03-zcpq/00biz-iran-oil-03-zcpq-mediumSquareAt3X.jpg",
-      "author": "Jenny Gross, Yeganeh Torbati, Peter Eavis and Lisa Friedman",
-      "excerpt": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
-      "source": "NYT"
-    },
-    {
-      "title": "Storms, Sticker Shock and a ‘Tripledemic’? An Anxious Holiday Travel Season.",
-      "link": "https://www.nytimes.com/2026/12/22/travel/holiday-travel-anxiety-cost.html",
-      "pubDate": "2026-12-23T15:48:00.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22trav-holiday-anxiety-vpbk/22trav-holiday-anxiety-vpbk-mediumSquareAt3X.jpg",
-      "author": "Christine Chung and Ryley Ober",
-      "excerpt": "Several potential disrupters are causing headaches — and forcing Americans to make hard choices — during one of the year’s busiest travel weeks.",
-      "source": "NYT"
-    },
-    {
-      "title": "What to Know About Cyberattacks Fueled by A.I. Tools Like Artex",
-      "link": "https://www.nytimes.com/article/ai-cyberattacks-hackers-artex.html",
-      "pubDate": "2026-12-23T15:26:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00dc-artex-top-wqfc/00dc-artex-top-wqfc-mediumSquareAt3X.jpg",
-      "author": "Chris Cameron and Dustin Volz",
-      "excerpt": "A spree of cyberattacks on government agencies and businesses around the world have been linked to Artex, an A.I. tool originally built to help defenders.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Senate Confirmed a Slew of Trump Nominees. They May Be His Last.",
-      "link": "https://www.nytimes.com/2026/12/23/us/politics/senate-trump-executive-judicial-nominees.html",
-      "pubDate": "2026-12-23T15:09:16.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23DC-CONFIRM-jqcf/23DC-CONFIRM-jqcf-mediumSquareAt3X-v2.jpg",
-      "author": "Carl Hulse",
-      "excerpt": "With Democrats taking power on Jan. 3, it will be difficult for the president’s picks for top administration posts and the judiciary to win approval in his final two years.",
+      "title": "AI Is Coming for the Corporate Org Chart, and Middle Managers",
+      "link": "https://www.nytimes.com/2026/12/23/business/ai-middle-managers.html",
+      "pubDate": "2026-12-23T15:45:40.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/27/business/00bizsun-middle-managers-illo/00bizsun-middle-managers-illo-mediumSquareAt3X.png",
+      "author": "Jordyn Holman",
+      "excerpt": "Chief executives are looking anew at the structure of their corporations. Middle managers, beware.",
       "source": "NYT"
     },
     {
@@ -1004,30 +1013,12 @@
       "source": "NYT"
     },
     {
-      "title": "Have We Reached the End of Normal?",
-      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-hacking-infrastructure-swarms.html",
-      "pubDate": "2026-12-23T10:01:49.000Z",
+      "title": "Are We Starting to Talk Like Chatbots?",
+      "link": "https://www.nytimes.com/2026/12/23/magazine/ai-talking-chatbots-language.html",
+      "pubDate": "2026-12-23T10:02:16.000Z",
       "image": null,
-      "author": "Christopher Cox",
-      "excerpt": "It’s never been easier for A.I.-enabled hackers to attack the daily infrastructure we take for granted.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Russo Brothers on ‘Avengers: Doomsday’",
-      "link": "https://www.nytimes.com/2026/12/23/movies/russo-brothers-avengers-doomsday-robert-downey-jr.html",
-      "pubDate": "2026-12-23T10:01:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/23cul-russos-avengers-ckml/23cul-russos-avengers-ckml-mediumSquareAt3X.jpg",
-      "author": "Emmanuel Morgan",
-      "excerpt": "In a spoiler-filled discussion, they explain the reasoning behind key character deaths and what we can expect in the follow-up next year.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Avengers: Doomsday’ Rakes In $975 Million Globally Despite Poor Reviews",
-      "link": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
-      "pubDate": "2026-12-20T17:48:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
-      "author": "Brooks Barnes",
-      "excerpt": "The Marvel movie collected $365 million in North America, probably cannibalizing ticket sales for “Dune: Part Three,” which nonetheless had a sizable $78 million debut.",
+      "author": "Juliana Castro Varón and Dylan Freedman",
+      "excerpt": "We’re saturated in A.I.-generated language. Research suggests that it may be planting words in our heads.",
       "source": "NYT"
     }
   ]
