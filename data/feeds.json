@@ -1,6 +1,24 @@
 {
   "spaceNews": [
     {
+      "title": "Top 5 of 2026: Lunar",
+      "link": "https://payloadspace.com/top-5-of-2026-lunar/",
+      "pubDate": "2026-12-25T13:30:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2025/02/Moon-over-earth-200x200.jpeg",
+      "author": "Jacqueline Feldscher",
+      "excerpt": "2026 was an exciting year for lunar lovers, with April’s round-the-Moon Artemis II mission providing a daily dose of “Moon joy”—and enough high-def photos and videos to satisfy even the biggest space nerds. The post Top 5 of 2026: Lunar appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "The Sky This Week from December 25 to January 1: Christmastime brings long, dark nights",
+      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-25-2026-to-january-1-2027/",
+      "pubDate": "2026-12-25T06:00:00.000Z",
+      "image": null,
+      "author": "Alison Klesman",
+      "excerpt": "Friday, December 25Some 45° high in the southeastern sky late this evening is the festive Christmas Tree Cluster in Monoceros: a bright grouping of stars within NGC 2264, which also contains the Cone Nebula. Part of a larger star-forming region, this group of young suns is arrayed in a distinctive triangular fir-tree-l",
+      "source": "Astronomy Magazine"
+    },
+    {
       "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
       "pubDate": "2026-12-25T05:05:00.000Z",
@@ -424,15 +442,6 @@
       "source": "SpaceNews"
     },
     {
-      "title": "Skynopy and Airbus Partner to Expand Ground Network",
-      "link": "https://payloadspace.com/skynopy-and-airbus-partner-to-expand-ground-network/",
-      "pubDate": "2026-12-16T13:00:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/HEpxrzNXIAAG7Tp-200x200.jpeg",
-      "author": "Douglas Gorman",
-      "excerpt": "The number of satellites in orbit is expected to balloon in the coming years, and the ground networks managing the connections to these fleets are growing to keep pace. The post Skynopy and Airbus Partner to Expand Ground Network appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "SpaceX Falcon launches data satellites for the U.S. Space Force",
       "link": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/",
       "pubDate": "2026-12-16T00:39:49.000Z",
@@ -703,15 +712,6 @@
       "source": "Astronomy Magazine"
     },
     {
-      "title": "NASA releases first images from Nancy Grace Roman Space Telescope",
-      "link": "https://www.astronomy.com/science/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "pubDate": "2026-12-07T21:12:11.000Z",
-      "image": null,
-      "author": "Brooks Mendenhall",
-      "excerpt": "Seven stunning images show what NASA's newest flagship can do even before science begins. The post NASA releases first images from Nancy Grace Roman Space Telescope appeared first on Astronomy Magazine.",
-      "source": "Astronomy Magazine"
-    },
-    {
       "title": "DAF Civilian Annual Employee Survey now open",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4670095/daf-civilian-annual-employee-survey-now-open/",
       "pubDate": "2026-12-07T17:30:00.000Z",
@@ -851,12 +851,111 @@
   ],
   "nytNews": [
     {
-      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
-      "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
-      "pubDate": "2026-12-25T05:38:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-lczg/23wea-holidayweather-lczg-mediumSquareAt3X.jpg",
-      "author": "Judson Jones, Amy Graff and Ryley Ober",
-      "excerpt": "High winds briefly halted flights at airports in the New York City area, with some travelers experiencing delays of over two hours.",
+      "title": "Clint Eastwood: Protean Artist, Oscar Whisperer and Fashion Influencer",
+      "link": "https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html",
+      "pubDate": "2026-12-25T12:56:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/EASTWOOD-ROUNDTABLE-01-wvkc/EASTWOOD-ROUNDTABLE-01-wvkc-mediumSquareAt3X.jpg",
+      "author": "Melena Ryzik, Brooks Barnes, A.O. Scott, Guy Trebay and Alissa Wilkinson",
+      "excerpt": "Critics and reporters for The New York Times talk about what Eastwood meant to them beyond the catchphrases and the squint.",
+      "source": "NYT"
+    },
+    {
+      "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+      "pubDate": "2026-12-25T11:54:42.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg",
+      "author": "Elisabetta Povoledo",
+      "excerpt": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
+      "source": "NYT"
+    },
+    {
+      "title": "Christmas Wishes",
+      "link": "https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html",
+      "pubDate": "2026-12-25T11:34:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25themorning-nl-xmas-top/25themorning-nl-xmas-top-mediumSquareAt3X-v2.jpg",
+      "author": "Sam Sifton",
+      "excerpt": "A message for the holiday.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Is Helping Exactly One Type of Struggling American",
+      "link": "https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html",
+      "pubDate": "2026-12-25T11:00:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/opinion/25grunwald-George/25grunwald-George-mediumSquareAt3X.jpg",
+      "author": "Michael Grunwald",
+      "excerpt": "The farm safety net has become a bottomless cookie jar.",
+      "source": "NYT"
+    },
+    {
+      "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
+      "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
+      "pubDate": "2026-12-25T10:01:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
+      "author": "Vjosa Isai",
+      "excerpt": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.",
+      "link": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
+      "pubDate": "2026-12-25T10:01:21.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/opinion/24friedlander-promo/24friedlander-promo-mediumSquareAt3X.jpg",
+      "author": "Whitney Friedlander",
+      "excerpt": "The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?",
+      "source": "NYT"
+    },
+    {
+      "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
+      "link": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
+      "pubDate": "2026-12-25T10:01:01.000Z",
+      "image": null,
+      "author": "James Wagner and Luis Antonio Rojas",
+      "excerpt": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
+      "source": "NYT"
+    },
+    {
+      "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
+      "link": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
+      "pubDate": "2026-12-25T10:00:54.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00biz-companies-drones-bfqg/00biz-companies-drones-bfqg-mediumSquareAt3X.jpg",
+      "author": "James Paton",
+      "excerpt": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Harry Potter’ as a Period Drama? HBO Leans on ’90s Nostalgia.",
+      "link": "https://www.nytimes.com/2026/12/25/arts/television/harry-potter-and-the-philosophers-stone-hbo.html",
+      "pubDate": "2026-12-25T10:00:31.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/25cul-harry-potter-tv-cvzg/25cul-harry-potter-tv-cvzg-mediumSquareAt3X.jpg",
+      "author": "Claire Moses",
+      "excerpt": "An eight-episode TV adaptation of “Harry Potter and the Philosopher’s Stone” aims to be a “coming home” for existing and hoped-for new fans of the franchise.",
+      "source": "NYT"
+    },
+    {
+      "title": "In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries",
+      "link": "https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html",
+      "pubDate": "2026-12-25T10:00:17.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00nat-grocery-tax-vthk/00nat-grocery-tax-vthk-mediumSquareAt3X.jpg",
+      "author": "Eduardo Medina",
+      "excerpt": "Residents in these states say taxes on groceries hurt. Now, eager for policy wins on affordability, both Republicans and Democrats are ready to get rid of them.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Priest Who Became a D.J.",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
+      "pubDate": "2026-12-25T10:00:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-Portugal-DJ-01-fpgw/00int-Portugal-DJ-01-fpgw-mediumSquareAt3X.jpg",
+      "author": "Jason Horowitz and Ana Brigida",
+      "excerpt": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
+      "source": "NYT"
+    },
+    {
+      "title": "Photos: Christmas Celebrations Around the World",
+      "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+      "pubDate": "2026-12-25T08:48:49.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg",
+      "author": "Keith Bedford",
+      "excerpt": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
       "source": "NYT"
     },
     {
@@ -872,117 +971,54 @@
       "title": "China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips",
       "link": "https://www.nytimes.com/2026/12/25/world/asia/taiwan-chips-spies-smuggling-china-nvidia.html",
       "pubDate": "2026-12-25T05:01:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg",
       "author": "Chris Buckley",
       "excerpt": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
       "source": "NYT"
     },
     {
-      "title": "Lee Stringer, Who Wrote a Celebrated Memoir About Being Homeless, Has Died",
-      "link": "https://www.nytimes.com/2026/12/24/nyregion/caverly-lee-stringer-dead.html",
-      "pubDate": "2026-12-25T01:25:47.000Z",
+      "title": "Clint Eastwood’s Parallel Career as a Real Estate Developer",
+      "link": "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html",
+      "pubDate": "2026-12-24T23:31:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25re-eastwood-realestate-wzbl/25re-eastwood-realestate-wzbl-mediumSquareAt3X.jpg",
+      "author": "Rukmini Callimachi",
+      "excerpt": "Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
+      "source": "NYT"
+    },
+    {
+      "title": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
+      "pubDate": "2026-12-24T10:01:36.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00pol-draft-2028-02-zjvp/00pol-draft-2028-02-zjvp-mediumSquareAt3X.jpg",
+      "author": "Reid J. Epstein and Taylor Robinson",
+      "excerpt": "Groups with names like Draft Beshear and Run Ro! are urging potential Democratic presidential candidates to enter the race. Why anyone needs this is up for debate.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Harry Potter’ TV Series: What to Know",
+      "link": "https://www.nytimes.com/2026/12/24/arts/television/harry-potter-tv-show.html",
+      "pubDate": "2026-12-24T10:00:08.000Z",
       "image": null,
-      "author": "Sam Roberts",
-      "excerpt": "He found a pencil while searching for a tool to clean his crack pipe and felt an impulse to write. That impulse would change the course of his life.",
+      "author": "Tess Felder",
+      "excerpt": "With fresh faces, deeper book lore and upgraded animatronics, here’s how a new HBO adaptation sets itself apart in a crowded world of wizardry.",
       "source": "NYT"
     },
     {
-      "title": "Clint Eastwood Was the Original Embattled White Man",
-      "link": "https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html",
-      "pubDate": "2026-12-24T23:39:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/opinion/24handy/24handy-mediumSquareAt3X.jpg",
-      "author": "Bruce Handy",
-      "excerpt": "Many of his films featured lone white male protagonists who faced down hippies, radicals, feminists, minorities, gays and overly ambitious career women.",
+      "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
+      "link": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
+      "pubDate": "2026-12-23T10:02:34.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23cli-surfing-stillpromo-mvgz/23cli-surfing-stillpromo-mvgz-mediumSquareAt3X.jpg",
+      "author": "Raymond Zhong and Gabriella Angotti-Jones",
+      "excerpt": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
       "source": "NYT"
     },
     {
-      "title": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
-      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
-      "pubDate": "2026-12-24T23:34:00.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-chips-kmgv/24dc-chips-kmgv-mediumSquareAt3X.jpg",
-      "author": "Minho Kim and Katie Rogers",
-      "excerpt": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.",
-      "source": "NYT"
-    },
-    {
-      "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
-      "link": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
-      "pubDate": "2026-12-24T23:17:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-detainee-locator-fpvq/24dc-detainee-locator-fpvq-mediumSquareAt3X.jpg",
-      "author": "Mattathias Schwartz",
-      "excerpt": "Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.",
-      "source": "NYT"
-    },
-    {
-      "title": "Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
-      "link": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
-      "pubDate": "2026-12-24T20:09:50.000Z",
-      "image": null,
-      "author": "Thomas L. Friedman, Havovi Cooper and Mehron Abdi",
-      "excerpt": "What a columnist learned on a recent trip to the region.",
-      "source": "NYT"
-    },
-    {
-      "title": "Police Say Man Was Fatally Attacked on Subway in Late November",
-      "link": "https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html",
-      "pubDate": "2026-12-24T19:35:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24met-subway-homicide-kqgp/24met-subway-homicide-kqgp-mediumSquareAt3X.jpg",
-      "author": "Andrea Barnes",
-      "excerpt": "Arnulfo Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.",
-      "source": "NYT"
-    },
-    {
-      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-      "link": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-      "pubDate": "2026-12-24T19:09:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/business/24biz-openai-agents-wedding/24biz-openai-agents-wedding-mediumSquareAt3X.png",
-      "author": "Stuart A. Thompson and Grace Kay",
-      "excerpt": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
-      "source": "NYT"
-    },
-    {
-      "title": "More Storms Set to Bring Rain and Snow to Washington, Oregon and California",
-      "link": "https://www.nytimes.com/2026/12/24/weather/snow-storm-forecast-christmas-weather.html",
-      "pubDate": "2026-12-24T18:57:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-West-Coast-Storms-pvbf/23wea-West-Coast-Storms-pvbf-mediumSquareAt3X.jpg",
-      "author": "Amy Graff",
-      "excerpt": "Simultaneous king tides could cause coastal flooding.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
-      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
-      "pubDate": "2026-12-24T18:49:25.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/11/multimedia/24dc-immig/11nat-immig-somalis-window-kvcw-mediumSquareAt3X-v2.jpg",
-      "author": "Zolan Kanno-Youngs and Hamed Aleaziz",
-      "excerpt": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
-      "source": "NYT"
-    },
-    {
-      "title": "A Rare ‘Moby-Dick’ Emerges Nearly a Century After a Library Heist",
-      "link": "https://www.nytimes.com/2026/12/24/arts/moby-dick-first-edition-new-york-public-library-heist.html",
-      "pubDate": "2026-12-24T18:45:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00cul-moby-dick-01-zhmc/00cul-moby-dick-01-zhmc-mediumSquareAt3X.jpg",
-      "author": "Julia Jacobs",
-      "excerpt": "A Long Island couple stumbled upon a long-lost first edition of the Melville classic. The New York Public Library wants it back.",
-      "source": "NYT"
-    },
-    {
-      "title": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
-      "link": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
-      "pubDate": "2026-12-24T13:41:22.000Z",
-      "image": null,
-      "author": "Jacey Fortin",
-      "excerpt": "Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.",
-      "source": "NYT"
-    },
-    {
-      "title": "A New A.I. Find in a 1968 Photo from Space: The Flash of a Nuclear Test",
-      "link": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "pubDate": "2026-12-24T10:03:38.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24sci-ai-apollo-nuke-01-lgfm/24sci-ai-apollo-nuke-01-lgfm-mediumSquareAt3X.jpg",
-      "author": "Zeyi Yang",
-      "excerpt": "As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test — a remarkable convergence that had gone unnoticed for nearly 60 years.",
+      "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
+      "link": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
+      "pubDate": "2026-12-22T12:36:42.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/22/business/22db-dealbook-charts-2026/22db-dealbook-charts-2026-mediumSquareAt3X.jpg",
+      "author": "Christine Zhang",
+      "excerpt": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
       "source": "NYT"
     }
   ]
