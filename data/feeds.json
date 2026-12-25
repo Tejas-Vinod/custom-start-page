@@ -851,21 +851,120 @@
   ],
   "nytNews": [
     {
+      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+      "pubDate": "2026-12-25T19:26:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg",
+      "author": "Michael D. Shear",
+      "excerpt": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
+      "source": "NYT"
+    },
+    {
+      "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+      "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+      "pubDate": "2026-12-25T19:21:28.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
+      "author": "Katie Rogers",
+      "excerpt": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+      "source": "NYT"
+    },
+    {
+      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "pubDate": "2026-12-25T17:47:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X.jpg",
+      "author": "Cassandra Vinograd",
+      "excerpt": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.",
+      "link": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
+      "pubDate": "2026-12-25T17:30:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/opinion/24friedlander-promo/24friedlander-promo-mediumSquareAt3X.jpg",
+      "author": "Whitney Friedlander",
+      "excerpt": "The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?",
+      "source": "NYT"
+    },
+    {
+      "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+      "pubDate": "2026-12-25T15:50:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg",
+      "author": "Elisabetta Povoledo",
+      "excerpt": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
+      "source": "NYT"
+    },
+    {
+      "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+      "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+      "pubDate": "2026-12-25T15:49:03.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg",
+      "author": "Julian E. Barnes and Dustin Volz",
+      "excerpt": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
+      "source": "NYT"
+    },
+    {
+      "title": "Clint Eastwood’s Parallel Career as a Real Estate Developer",
+      "link": "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html",
+      "pubDate": "2026-12-25T15:44:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25re-eastwood-realestate-wzbl/25re-eastwood-realestate-wzbl-mediumSquareAt3X.jpg",
+      "author": "Rukmini Callimachi",
+      "excerpt": "Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
+      "source": "NYT"
+    },
+    {
+      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+      "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "pubDate": "2026-12-25T15:34:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X.jpg",
+      "author": "Humza Jilani",
+      "excerpt": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+      "source": "NYT"
+    },
+    {
+      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+      "link": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+      "pubDate": "2026-12-25T15:24:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
+      "author": "Gregory Schmidt and Ryan David Brown",
+      "excerpt": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+      "source": "NYT"
+    },
+    {
+      "title": "Photos: Christmas Celebrations Around the World",
+      "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+      "pubDate": "2026-12-25T15:09:59.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg",
+      "author": "Keith Bedford",
+      "excerpt": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Is Helping Exactly One Type of Struggling American",
+      "link": "https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html",
+      "pubDate": "2026-12-25T14:32:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/opinion/25grunwald-George/25grunwald-George-mediumSquareAt3X.jpg",
+      "author": "Michael Grunwald",
+      "excerpt": "The farm safety net has become a bottomless cookie jar.",
+      "source": "NYT"
+    },
+    {
+      "title": "Sifting Through Other People’s Stuff, He’s Getting a Degree in Real Life",
+      "link": "https://www.nytimes.com/2026/12/25/style/sifting-through-other-peoples-stuff-hes-getting-a-degree-in-real-life.html",
+      "pubDate": "2026-12-25T13:15:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25st-storage-teen-update-01-blfq/25st-storage-teen-update-01-blfq-mediumSquareAt3X.jpg",
+      "author": "Alex Vadukul",
+      "excerpt": "In high school, Michael Haskell made $7,000 a month flipping the contents of storage units. He is now in college in Atlanta, where he keeps uncovering cryptic personal stories.",
+      "source": "NYT"
+    },
+    {
       "title": "Clint Eastwood: Protean Artist, Oscar Whisperer and Fashion Influencer",
       "link": "https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html",
       "pubDate": "2026-12-25T12:56:24.000Z",
       "image": "https://static01.nyt.com/images/2026/12/26/multimedia/EASTWOOD-ROUNDTABLE-01-wvkc/EASTWOOD-ROUNDTABLE-01-wvkc-mediumSquareAt3X.jpg",
       "author": "Melena Ryzik, Brooks Barnes, A.O. Scott, Guy Trebay and Alissa Wilkinson",
       "excerpt": "Critics and reporters for The New York Times talk about what Eastwood meant to them beyond the catchphrases and the squint.",
-      "source": "NYT"
-    },
-    {
-      "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
-      "pubDate": "2026-12-25T11:54:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-pope-xmas-qhbv/25int-pope-xmas-qhbv-mediumSquareAt3X.jpg",
-      "author": "Elisabetta Povoledo",
-      "excerpt": "During and after the Vatican’s Christmas Day Mass, Leo XIV highlighted the plight of children in war zones and warned about artificial intelligence.",
       "source": "NYT"
     },
     {
@@ -878,39 +977,12 @@
       "source": "NYT"
     },
     {
-      "title": "Trump Is Helping Exactly One Type of Struggling American",
-      "link": "https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html",
-      "pubDate": "2026-12-25T11:00:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/opinion/25grunwald-George/25grunwald-George-mediumSquareAt3X.jpg",
-      "author": "Michael Grunwald",
-      "excerpt": "The farm safety net has become a bottomless cookie jar.",
-      "source": "NYT"
-    },
-    {
       "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
       "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
       "pubDate": "2026-12-25T10:01:22.000Z",
       "image": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
       "author": "Vjosa Isai",
       "excerpt": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.",
-      "link": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
-      "pubDate": "2026-12-25T10:01:21.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/opinion/24friedlander-promo/24friedlander-promo-mediumSquareAt3X.jpg",
-      "author": "Whitney Friedlander",
-      "excerpt": "The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?",
-      "source": "NYT"
-    },
-    {
-      "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
-      "link": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
-      "pubDate": "2026-12-25T10:01:01.000Z",
-      "image": null,
-      "author": "James Wagner and Luis Antonio Rojas",
-      "excerpt": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
       "source": "NYT"
     },
     {
@@ -923,39 +995,12 @@
       "source": "NYT"
     },
     {
-      "title": "‘Harry Potter’ as a Period Drama? HBO Leans on ’90s Nostalgia.",
-      "link": "https://www.nytimes.com/2026/12/25/arts/television/harry-potter-and-the-philosophers-stone-hbo.html",
-      "pubDate": "2026-12-25T10:00:31.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/25cul-harry-potter-tv-cvzg/25cul-harry-potter-tv-cvzg-mediumSquareAt3X.jpg",
-      "author": "Claire Moses",
-      "excerpt": "An eight-episode TV adaptation of “Harry Potter and the Philosopher’s Stone” aims to be a “coming home” for existing and hoped-for new fans of the franchise.",
-      "source": "NYT"
-    },
-    {
-      "title": "In the South, Lawmakers of Both Parties Target Hated Taxes on Groceries",
-      "link": "https://www.nytimes.com/2026/12/25/us/tennessee-alabama-mississippi-georgia-grocery-taxes.html",
-      "pubDate": "2026-12-25T10:00:17.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00nat-grocery-tax-vthk/00nat-grocery-tax-vthk-mediumSquareAt3X.jpg",
-      "author": "Eduardo Medina",
-      "excerpt": "Residents in these states say taxes on groceries hurt. Now, eager for policy wins on affordability, both Republicans and Democrats are ready to get rid of them.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Priest Who Became a D.J.",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
-      "pubDate": "2026-12-25T10:00:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-Portugal-DJ-01-fpgw/00int-Portugal-DJ-01-fpgw-mediumSquareAt3X.jpg",
-      "author": "Jason Horowitz and Ana Brigida",
-      "excerpt": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
-      "source": "NYT"
-    },
-    {
-      "title": "Photos: Christmas Celebrations Around the World",
-      "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-      "pubDate": "2026-12-25T08:48:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg",
-      "author": "Keith Bedford",
-      "excerpt": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+      "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+      "pubDate": "2026-12-25T10:00:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg",
+      "author": "Lisa Friedman",
+      "excerpt": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
       "source": "NYT"
     },
     {
@@ -977,48 +1022,21 @@
       "source": "NYT"
     },
     {
-      "title": "Clint Eastwood’s Parallel Career as a Real Estate Developer",
-      "link": "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html",
-      "pubDate": "2026-12-24T23:31:38.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25re-eastwood-realestate-wzbl/25re-eastwood-realestate-wzbl-mediumSquareAt3X.jpg",
-      "author": "Rukmini Callimachi",
-      "excerpt": "Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
-      "source": "NYT"
-    },
-    {
-      "title": "Supporters Launch ‘Draft’ Campaigns Urging Likely 2028 Contenders to Run",
-      "link": "https://www.nytimes.com/2026/12/24/us/politics/democratic-candidates-2028-draft-campaigns.html",
-      "pubDate": "2026-12-24T10:01:36.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00pol-draft-2028-02-zjvp/00pol-draft-2028-02-zjvp-mediumSquareAt3X.jpg",
-      "author": "Reid J. Epstein and Taylor Robinson",
-      "excerpt": "Groups with names like Draft Beshear and Run Ro! are urging potential Democratic presidential candidates to enter the race. Why anyone needs this is up for debate.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Harry Potter’ TV Series: What to Know",
-      "link": "https://www.nytimes.com/2026/12/24/arts/television/harry-potter-tv-show.html",
-      "pubDate": "2026-12-24T10:00:08.000Z",
-      "image": null,
-      "author": "Tess Felder",
-      "excerpt": "With fresh faces, deeper book lore and upgraded animatronics, here’s how a new HBO adaptation sets itself apart in a crowded world of wizardry.",
-      "source": "NYT"
-    },
-    {
-      "title": "At San Onofre Surf Beach, El Niño Is a Glimpse of a Gnarlier Future",
-      "link": "https://www.nytimes.com/2026/12/23/climate/california-surfing-san-onofre-el-nino.html",
-      "pubDate": "2026-12-23T10:02:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23cli-surfing-stillpromo-mvgz/23cli-surfing-stillpromo-mvgz-mediumSquareAt3X.jpg",
-      "author": "Raymond Zhong and Gabriella Angotti-Jones",
-      "excerpt": "Juiced-up tides swept away the beach at San Onofre faster than anyone can remember. As the seas rise, the question is how, and whether, to rebuild.",
-      "source": "NYT"
-    },
-    {
       "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
       "link": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
       "pubDate": "2026-12-22T12:36:42.000Z",
       "image": "https://static01.nyt.com/images/2026/12/22/business/22db-dealbook-charts-2026/22db-dealbook-charts-2026-mediumSquareAt3X.jpg",
       "author": "Christine Zhang",
       "excerpt": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
+      "source": "NYT"
+    },
+    {
+      "title": "A New Jersey Teen Finds Treasure, and More, in Abandoned Storage Units",
+      "link": "https://www.nytimes.com/2026/03/31/style/new-jersey-teen-storage-units.html",
+      "pubDate": "2026-03-31T20:19:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/04/02/multimedia/ST-STORAGE-TEEN-stills-01-gjfl/ST-STORAGE-TEEN-stills-01-gjfl-mediumSquareAt3X-v2.jpg",
+      "author": "Alex Vadukul and Vincent Alban",
+      "excerpt": "Michael Haskell, 17, set out to make some money from his locker dives. He ended up learning about life.",
       "source": "NYT"
     }
   ]
