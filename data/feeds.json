@@ -851,39 +851,66 @@
   ],
   "nytNews": [
     {
-      "title": "King Charles Warns of A.I. Dangers in Christmas Address",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
-      "pubDate": "2026-12-25T19:26:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-uk-king-message-tlkh/25int-uk-king-message-tlkh-mediumSquareAt3X.jpg",
-      "author": "Michael D. Shear",
-      "excerpt": "The British monarch, in an eight-minute speech, said that technology should never “eclipse the brightest flame of all, that light of humanity within us.”",
-      "source": "NYT"
-    },
-    {
       "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
       "link": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-      "pubDate": "2026-12-25T19:21:28.000Z",
+      "pubDate": "2026-12-25T22:59:39.000Z",
       "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-florida-man-top-tkfp/25dc-florida-man-top-tkfp-mediumSquareAt3X.jpg",
       "author": "Katie Rogers",
       "excerpt": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
       "source": "NYT"
     },
     {
-      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-      "pubDate": "2026-12-25T17:47:16.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X.jpg",
-      "author": "Cassandra Vinograd",
-      "excerpt": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
+      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
+      "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
+      "pubDate": "2026-12-25T22:56:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg",
+      "author": "Lisa Friedman",
+      "excerpt": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
       "source": "NYT"
     },
     {
-      "title": "‘Harry Potter’ Used to Be Magic. Now It’s a Dilemma.",
-      "link": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
-      "pubDate": "2026-12-25T17:30:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/opinion/24friedlander-promo/24friedlander-promo-mediumSquareAt3X.jpg",
-      "author": "Whitney Friedlander",
-      "excerpt": "The ‘Harry Potter’ author has alienated many Potterphiles. Many of those fans now have kids. What’s a parent to do?",
+      "title": "Socialism Is Bad. Young Americans Need to Be Told Why.",
+      "link": "https://www.nytimes.com/2026/12/25/opinion/democratic-socialism-america-youth-politics.html",
+      "pubDate": "2026-12-25T22:26:36.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/25chong-lpbf/25chong-lpbf-mediumSquareAt3X.jpg",
+      "author": "Dennis Chong and Morris Levy",
+      "excerpt": "The generational shift in Americans’ attitudes about capitalism is real.",
+      "source": "NYT"
+    },
+    {
+      "title": "Photos: Christmas Celebrations Around the World",
+      "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
+      "pubDate": "2026-12-25T22:14:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-02-vltk/25xp-christmas-in-photos-02-vltk-mediumSquareAt3X.jpg",
+      "author": "Keith Bedford",
+      "excerpt": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+      "source": "NYT"
+    },
+    {
+      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+      "link": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+      "pubDate": "2026-12-25T21:05:57.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
+      "author": "Gregory Schmidt and Ryan David Brown",
+      "excerpt": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+      "source": "NYT"
+    },
+    {
+      "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+      "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+      "pubDate": "2026-12-25T20:18:49.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg",
+      "author": "Julian E. Barnes and Dustin Volz",
+      "excerpt": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
+      "source": "NYT"
+    },
+    {
+      "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
+      "pubDate": "2026-12-25T17:47:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg",
+      "author": "Cassandra Vinograd",
+      "excerpt": "President Alexander Stubb said this did not seem to be a deliberate attack. It was not the first time the Russia-Ukraine war has spilled over into other countries.",
       "source": "NYT"
     },
     {
@@ -896,57 +923,12 @@
       "source": "NYT"
     },
     {
-      "title": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
-      "link": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-      "pubDate": "2026-12-25T15:49:03.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25dc-chips-cfzp/25dc-chips-cfzp-mediumSquareAt3X.jpg",
-      "author": "Julian E. Barnes and Dustin Volz",
-      "excerpt": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
-      "source": "NYT"
-    },
-    {
-      "title": "Clint Eastwood’s Parallel Career as a Real Estate Developer",
-      "link": "https://www.nytimes.com/2026/12/24/realestate/clint-eastwood-real-estate-developer.html",
-      "pubDate": "2026-12-25T15:44:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25re-eastwood-realestate-wzbl/25re-eastwood-realestate-wzbl-mediumSquareAt3X.jpg",
-      "author": "Rukmini Callimachi",
-      "excerpt": "Away from Hollywood, the filmmaker amassed vast landholdings along the California coast, leaving his mark in part by keeping large swaths of it untouched.",
-      "source": "NYT"
-    },
-    {
       "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
       "link": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
       "pubDate": "2026-12-25T15:34:32.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg",
       "author": "Humza Jilani",
       "excerpt": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
-      "source": "NYT"
-    },
-    {
-      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
-      "link": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-      "pubDate": "2026-12-25T15:24:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25biz-multigen-housing-cvlb/25biz-multigen-housing-cvlb-mediumSquareAt3X.jpg",
-      "author": "Gregory Schmidt and Ryan David Brown",
-      "excerpt": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
-      "source": "NYT"
-    },
-    {
-      "title": "Photos: Christmas Celebrations Around the World",
-      "link": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-      "pubDate": "2026-12-25T15:09:59.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25xp-christmas-in-photos-hlqc/25xp-christmas-in-photos-hlqc-mediumSquareAt3X.jpg",
-      "author": "Keith Bedford",
-      "excerpt": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Is Helping Exactly One Type of Struggling American",
-      "link": "https://www.nytimes.com/2026/12/25/opinion/farm-bill-fuel-prices.html",
-      "pubDate": "2026-12-25T14:32:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/opinion/25grunwald-George/25grunwald-George-mediumSquareAt3X.jpg",
-      "author": "Michael Grunwald",
-      "excerpt": "The farm safety net has become a bottomless cookie jar.",
       "source": "NYT"
     },
     {
@@ -959,48 +941,12 @@
       "source": "NYT"
     },
     {
-      "title": "Clint Eastwood: Protean Artist, Oscar Whisperer and Fashion Influencer",
-      "link": "https://www.nytimes.com/2026/12/25/arts/clint-eastwood-movies-oscars.html",
-      "pubDate": "2026-12-25T12:56:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/EASTWOOD-ROUNDTABLE-01-wvkc/EASTWOOD-ROUNDTABLE-01-wvkc-mediumSquareAt3X.jpg",
-      "author": "Melena Ryzik, Brooks Barnes, A.O. Scott, Guy Trebay and Alissa Wilkinson",
-      "excerpt": "Critics and reporters for The New York Times talk about what Eastwood meant to them beyond the catchphrases and the squint.",
-      "source": "NYT"
-    },
-    {
-      "title": "Christmas Wishes",
-      "link": "https://www.nytimes.com/2026/12/25/briefing/christmas-wishes.html",
-      "pubDate": "2026-12-25T11:34:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25themorning-nl-xmas-top/25themorning-nl-xmas-top-mediumSquareAt3X-v2.jpg",
-      "author": "Sam Sifton",
-      "excerpt": "A message for the holiday.",
-      "source": "NYT"
-    },
-    {
       "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
       "link": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
       "pubDate": "2026-12-25T10:01:22.000Z",
       "image": "https://static01.nyt.com/images/2026/12/25/world/25int-canada-mccain/25int-canada-mccain-mediumSquareAt3X.jpg",
       "author": "Vjosa Isai",
       "excerpt": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-      "source": "NYT"
-    },
-    {
-      "title": "Russian Threats in Europe Are Rising. Companies Want to Defend Themselves.",
-      "link": "https://www.nytimes.com/2026/12/25/business/russia-drones-europe-companies-defense.html",
-      "pubDate": "2026-12-25T10:00:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/00biz-companies-drones-bfqg/00biz-companies-drones-bfqg-mediumSquareAt3X.jpg",
-      "author": "James Paton",
-      "excerpt": "Worries about energy, defense and transport infrastructure are mounting after a failed attack in Germany and a deadly blast in Serbia.",
-      "source": "NYT"
-    },
-    {
-      "title": "Qatar, Sitting on Its Own Massive Reservoir of Gas, Is Buying From America",
-      "link": "https://www.nytimes.com/2026/12/25/business/qatar-lng-us-iran-war.html",
-      "pubDate": "2026-12-25T10:00:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00biz-Qatar-LNG-ghfv/00biz-Qatar-LNG-ghfv-mediumSquareAt3X.jpg",
-      "author": "Lisa Friedman",
-      "excerpt": "Before the war, Qatar shipped virtually all its seaborne natural gas through the Strait of Hormuz. It has been forced into a different strategy.",
       "source": "NYT"
     },
     {
@@ -1019,15 +965,6 @@
       "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-china-taiwan-chips-01-kczm/25int-china-taiwan-chips-01-kczm-mediumSquareAt3X-v2.jpg",
       "author": "Chris Buckley",
       "excerpt": "To lure Taiwan’s engineers and steal its chips, China uses a playbook of poaching, smuggling and spying.",
-      "source": "NYT"
-    },
-    {
-      "title": "From Falling Wages to Mega-I.P.O.s, 9 Charts That Explain 2026",
-      "link": "https://www.nytimes.com/2026/12/22/business/dealbook/ipo-a-9-charts-2026.html",
-      "pubDate": "2026-12-22T12:36:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/22/business/22db-dealbook-charts-2026/22db-dealbook-charts-2026-mediumSquareAt3X.jpg",
-      "author": "Christine Zhang",
-      "excerpt": "Inflation, A.I. anxiety and record corporate profits are among the biggest forces that shaped business and the economy this year.",
       "source": "NYT"
     },
     {
