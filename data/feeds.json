@@ -851,12 +851,84 @@
   ],
   "nytNews": [
     {
-      "title": "Wet, Soggy Christmas Eve Makes Canceled Events Pile Up",
+      "title": "Clint Eastwood Was the Original Embattled White Man",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/clint-eastwood-bro-culture-white-man.html",
+      "pubDate": "2026-12-24T23:39:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/opinion/24handy/24handy-mediumSquareAt3X.jpg",
+      "author": "Bruce Handy",
+      "excerpt": "Many of his films featured lone white male protagonists who faced down hippies, radicals, feminists, minorities, gays and overly ambitious career women.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
+      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+      "pubDate": "2026-12-24T23:34:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-chips-kmgv/24dc-chips-kmgv-mediumSquareAt3X.jpg",
+      "author": "Minho Kim and Katie Rogers",
+      "excerpt": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.",
+      "source": "NYT"
+    },
+    {
+      "title": "Judge Orders ICE to Stop Hiding Detainees’ Locations",
+      "link": "https://www.nytimes.com/2026/12/24/us/ice-detainees-locations-trump.html",
+      "pubDate": "2026-12-24T23:17:53.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-detainee-locator-fpvq/24dc-detainee-locator-fpvq-mediumSquareAt3X.jpg",
+      "author": "Mattathias Schwartz",
+      "excerpt": "Lawyers for the detainees said the Trump administration’s practice made it difficult for them to find their clients and bring their cases to court.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
+      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+      "pubDate": "2026-12-24T23:06:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg",
+      "author": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega",
+      "excerpt": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
+      "source": "NYT"
+    },
+    {
+      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
+      "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
+      "pubDate": "2026-12-24T22:29:44.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-lczg/23wea-holidayweather-lczg-mediumSquareAt3X.jpg",
+      "author": "Judson Jones, Amy Graff and Ryley Ober",
+      "excerpt": "High winds briefly halted flights at airports in the New York City area on Thursday.",
+      "source": "NYT"
+    },
+    {
+      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
+      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
+      "pubDate": "2026-12-24T22:27:55.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg",
+      "author": "Neil MacFarquhar",
+      "excerpt": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
+      "source": "NYT"
+    },
+    {
+      "title": "Christmas Eve Storm on the East Coast Makes Canceled Plans Pile Up",
       "link": "https://www.nytimes.com/2026/12/24/weather/christmas-storm-rain-flood-weather-cancellations.html",
-      "pubDate": "2026-12-24T19:34:06.000Z",
+      "pubDate": "2026-12-24T22:14:35.000Z",
       "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24xp-wet-phgl/24xp-wet-phgl-mediumSquareAt3X.jpg",
       "author": "Johnny Diaz and Remy Tumin",
       "excerpt": "A messy storm along the East Coast dampened plans, including church services, parades and a Revolutionary War re-enactment.",
+      "source": "NYT"
+    },
+    {
+      "title": "Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
+      "pubDate": "2026-12-24T20:09:50.000Z",
+      "image": null,
+      "author": "Thomas L. Friedman, Havovi Cooper and Mehron Abdi",
+      "excerpt": "What a columnist learned on a recent trip to the region.",
+      "source": "NYT"
+    },
+    {
+      "title": "Police Say Man Was Fatally Attacked on Subway in Late November",
+      "link": "https://www.nytimes.com/2026/12/24/nyregion/nyc-subway-death-police.html",
+      "pubDate": "2026-12-24T19:35:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24met-subway-homicide-kqgp/24met-subway-homicide-kqgp-mediumSquareAt3X.jpg",
+      "author": "Andrea Barnes",
+      "excerpt": "Arnulfo Felipe Suchite’s death was declared a homicide this week after the police said they discovered evidence that he had been punched before collapsing.",
       "source": "NYT"
     },
     {
@@ -866,15 +938,6 @@
       "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-West-Coast-Storms-pvbf/23wea-West-Coast-Storms-pvbf-mediumSquareAt3X.jpg",
       "author": "Amy Graff",
       "excerpt": "Simultaneous king tides could cause coastal flooding.",
-      "source": "NYT"
-    },
-    {
-      "title": "Weather Maps and Snow Tracker: Storms Make for a Messy Christmas Travel Week",
-      "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
-      "pubDate": "2026-12-24T18:53:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23wea-holidayweather-lczg/23wea-holidayweather-lczg-mediumSquareAt3X.jpg",
-      "author": "Judson Jones and Amy Graff",
-      "excerpt": "High winds briefly halted flights at airports in the New York City area on Thursday.",
       "source": "NYT"
     },
     {
@@ -905,39 +968,12 @@
       "source": "NYT"
     },
     {
-      "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-      "link": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
-      "pubDate": "2026-12-24T16:45:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg",
-      "author": "Sui-Lee Wee",
-      "excerpt": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
-      "source": "NYT"
-    },
-    {
       "title": "Decades Apart, Jane Does Who Fought Fraternities Tell the Same Story",
       "link": "https://www.nytimes.com/2026/12/24/us/fraternities-jane-doe-sexual-assault.html",
       "pubDate": "2026-12-24T16:07:20.000Z",
       "image": "https://static01.nyt.com/images/2026/12/17/multimedia/00nat-jane-doe-qklc/00nat-jane-doe-qklc-mediumSquareAt3X.jpg",
       "author": "Katie J.M. Baker and Georgia Gee",
       "excerpt": "The Times analyzed 15 years of lawsuits against fraternities and universities across the country, many filed by women named only as Jane Doe.",
-      "source": "NYT"
-    },
-    {
-      "title": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
-      "link": "https://www.nytimes.com/2026/12/24/us/politics/pentagon-cyberattacks-military-war.html",
-      "pubDate": "2026-12-24T15:31:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-cyber01-photo-jtvp/24dc-cyber01-photo-jtvp-mediumSquareAt3X.jpg",
-      "author": "Dustin Volz",
-      "excerpt": "A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.",
-      "source": "NYT"
-    },
-    {
-      "title": "In Today’s Wars, Prohibition on Striking Civilians Targets is Eroding",
-      "link": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-      "pubDate": "2026-12-24T14:43:45.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/00IRAN-DUALUSETARGETS-01-wgzj/00IRAN-DUALUSETARGETS-01-wgzj-mediumSquareAt3X.jpg",
-      "author": "Neil MacFarquhar",
-      "excerpt": "Decades-old laws to protect civilian life are circumvented as belligerents widen the definition of “dual use” targets, which might also have a military role.",
       "source": "NYT"
     },
     {
@@ -950,30 +986,21 @@
       "source": "NYT"
     },
     {
+      "title": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
+      "link": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
+      "pubDate": "2026-12-24T13:41:22.000Z",
+      "image": null,
+      "author": "Jacey Fortin",
+      "excerpt": "Andrew Mahn, who skirted federal supervision by renting a plane and fleeing to Canada and then overseas, said in an interview he had no plans to return. His new country put him on TV.",
+      "source": "NYT"
+    },
+    {
       "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
       "link": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
       "pubDate": "2026-12-24T12:27:24.000Z",
       "image": "https://static01.nyt.com/images/2026/12/23/business/00biz-supermicro-SUB/00biz-supermicro-SUB-mediumSquareAt3X.jpg",
       "author": "Adam Satariano, Selam Gebrekidan and Ana Swanson",
       "excerpt": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-      "source": "NYT"
-    },
-    {
-      "title": "Stormy Weather",
-      "link": "https://www.nytimes.com/2026/12/24/briefing/holiday-weather-travel.html",
-      "pubDate": "2026-12-24T11:28:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24themorning-nl-snow-hbtf/24themorning-nl-snow-hbtf-mediumSquareAt3X.jpg",
-      "author": "Sam Sifton",
-      "excerpt": "We look at the forecast for the holidays.",
-      "source": "NYT"
-    },
-    {
-      "title": "Thomas L. Friedman on the ‘Shock and Dread’ Gripping the Gulf",
-      "link": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
-      "pubDate": "2026-12-24T11:00:12.000Z",
-      "image": null,
-      "author": "Thomas L. Friedman, Havovi Cooper and Mehron Abdi",
-      "excerpt": "What a columnist learned on a recent trip to the region.",
       "source": "NYT"
     },
     {
@@ -995,42 +1022,6 @@
       "source": "NYT"
     },
     {
-      "title": "250 Years Ago, Washington Crossed the Delaware — With a Lot of Help",
-      "link": "https://www.nytimes.com/2026/12/24/arts/washington-crossing-delaware-250-semiquincentennial.html",
-      "pubDate": "2026-12-24T10:02:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24CUL-WASHINGTON-CROSSING-zbvc/24CUL-WASHINGTON-CROSSING-zbvc-mediumSquareAt3X.jpg",
-      "author": "Jennifer Schuessler and Alexander Coggin",
-      "excerpt": "As America’s 250th birthday year draws to a close, the annual re-enactment of the crossing is highlighting the full range of people who helped win independence.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
-      "link": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
-      "pubDate": "2026-12-24T10:00:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-mississippi-voting-chzl/24nat-mississippi-voting-chzl-mediumSquareAt3X.jpg",
-      "author": "Emily Cochrane, Richard Fausset, Luke Vrotsos and Evan Reynolds",
-      "excerpt": "Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Trump Found a U.N. Partner for His Deportation Campaign",
-      "link": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
-      "pubDate": "2026-12-24T10:00:51.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/14/multimedia/00int-deportations-01-pvtj/00int-deportations-01-pvtj-mediumSquareAt3X.jpg",
-      "author": "Megha Rajagopalan, Edward Wong and Emiliano Rodríguez Mega",
-      "excerpt": "Immigrants deported from the United States say the United Nations migration agency pressured them to return to the very countries they had fled.",
-      "source": "NYT"
-    },
-    {
-      "title": "My Investigation Into This Strange British Christmas Sandwich",
-      "link": "https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html",
-      "pubDate": "2026-12-24T06:48:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/24tait-vqkm/24tait-vqkm-mediumSquareAt3X.jpg",
-      "author": "Amelia Tait",
-      "excerpt": "While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.",
-      "source": "NYT"
-    },
-    {
       "title": "Inside Elon Musk’s Relationship With Jensen Huang",
       "link": "https://www.nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
       "pubDate": "2026-12-23T10:02:41.000Z",
@@ -1043,7 +1034,7 @@
       "title": "Artists We Lost in 2026, in Their Words",
       "link": "https://www.nytimes.com/2026/12/23/arts/artists-who-died-in-2026.html",
       "pubDate": "2026-12-23T10:01:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23cul-artists-we-lost-2026-parton-mhzc/23cul-artists-we-lost-2026-parton-mhzc-mediumSquareAt3X.jpg",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/23cul-artists-we-lost-2026-parton-mhzc/23cul-artists-we-lost-2026-parton-mhzc-mediumSquareAt3X-v2.jpg",
       "author": "Gabe Cohn",
       "excerpt": "Yayoi Kusama, Michael Caine and Annie Dillard are among the cultural luminaries who died this year.",
       "source": "NYT"
