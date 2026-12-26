@@ -1,6 +1,15 @@
 {
   "spaceNews": [
     {
+      "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+      "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+      "pubDate": "2026-12-26T16:07:23.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+      "author": "Steven Young",
+      "excerpt": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 12:07 p.m. PST (3:07 p.m. EST / 2007 UTC).",
+      "source": "Spaceflight Now"
+    },
+    {
       "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
       "pubDate": "2026-12-26T05:05:00.000Z",
@@ -496,15 +505,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing",
-      "link": "https://spaceflightnow.com/2026/12/14/spacexs-starship-super-heavy-booster-arrives-in-florida-for-pre-launch-testing/",
-      "pubDate": "2026-12-14T03:15:41.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261213-DSC_2885_20261213-Booster-Offload_JOHN-PISANI-2026-John-Pisani.jpg",
-      "author": "Houston Harwood",
-      "excerpt": "SpaceX crews transported the Starship Super Heavy booster targeted for a Florida launch in early 2027 to the company's new Gigabay facility at Kennedy Space Center Sunday morning after rolling the more than 200-foot-tall partially assembled rocket off its transport barge.",
-      "source": "Spaceflight Now"
-    },
-    {
       "title": "Inaugural Guardian Week strengthens ties across a growing Space Force ",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674471/inaugural-guardian-week-strengthens-ties-across-a-growing-space-force/",
       "pubDate": "2026-12-13T16:38:00.000Z",
@@ -851,39 +851,84 @@
   ],
   "nytNews": [
     {
-      "title": "The Original ‘Sex and the City’ Book Was No Fairy Tale",
-      "link": "https://www.nytimes.com/2026/12/26/opinion/sex-and-the-city-candace-bushnell-book-observer.html",
-      "pubDate": "2026-12-26T12:00:17.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/opinion/26MacNicol/26MacNicol-mediumSquareAt3X.jpg",
-      "author": "Glynnis MacNicol",
-      "excerpt": "Candace Bushnell’s New York Observer columns gave us a different picture of the 1990s.",
-      "source": "NYT"
-    },
-    {
-      "title": "Why Politicians Stopped Talking About Future Generations",
-      "link": "https://www.nytimes.com/2026/12/26/opinion/politicians-children-future-generations.html",
-      "pubDate": "2026-12-26T12:00:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/opinion/26Litt/26Litt-mediumSquareAt3X.jpg",
-      "author": "David Litt",
-      "excerpt": "Our leaders used to talk about our children all the time. Now they almost never do.",
+      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+      "pubDate": "2026-12-26T17:51:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
+      "author": "Andrew E. Kramer and Lars Dolder",
+      "excerpt": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
       "source": "NYT"
     },
     {
       "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
       "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "pubDate": "2026-12-26T11:49:48.000Z",
+      "pubDate": "2026-12-26T15:37:45.000Z",
       "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
       "author": "Aaron Boxerman",
       "excerpt": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
       "source": "NYT"
     },
     {
-      "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
-      "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
-      "pubDate": "2026-12-26T11:36:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-ukraine-strike-hmlg/25int-ukraine-strike-hmlg-mediumSquareAt3X.jpg",
-      "author": "Lars Dolder",
-      "excerpt": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+      "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+      "pubDate": "2026-12-26T15:33:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
+      "author": "Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir",
+      "excerpt": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
+      "source": "NYT"
+    },
+    {
+      "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
+      "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
+      "pubDate": "2026-12-26T15:00:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00dc-petitions-zkbg/00dc-petitions-zkbg-mediumSquareAt3X.jpg",
+      "author": "Michael Gold",
+      "excerpt": "Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.",
+      "source": "NYT"
+    },
+    {
+      "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
+      "link": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
+      "pubDate": "2026-12-26T14:58:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26pol-gop-econ-01-gwcq/26pol-gop-econ-01-gwcq-mediumSquareAt3X.jpg",
+      "author": "Bayliss Wagner",
+      "excerpt": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.",
+      "source": "NYT"
+    },
+    {
+      "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+      "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+      "pubDate": "2026-12-26T14:20:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg",
+      "author": "Steven Lee Myers and Nanna Heitmann",
+      "excerpt": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+      "source": "NYT"
+    },
+    {
+      "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
+      "link": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
+      "pubDate": "2026-12-26T13:04:49.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-cornell-schuck-top-mtlj/26met-cornell-schuck-top-mtlj-mediumSquareAt3X.jpg",
+      "author": "Debra Kamin",
+      "excerpt": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
+      "source": "NYT"
+    },
+    {
+      "title": "Social Security Showers Money on Our Wealthiest Generation",
+      "link": "https://www.nytimes.com/2026/12/26/opinion/social-security-medicare-inequality-taxes-wealthy.html",
+      "pubDate": "2026-12-26T12:00:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/opinion/26riedl/26riedl-mediumSquareAt3X.png",
+      "author": "Jessica Riedl",
+      "excerpt": "We must fix Social Security because it is increasingly showering our tax dollars on our richest Americans.",
+      "source": "NYT"
+    },
+    {
+      "title": "What I Hate Most About A.I.",
+      "link": "https://www.nytimes.com/2026/12/26/opinion/ai-human-beings.html",
+      "pubDate": "2026-12-26T12:00:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/opinion/26keizer/26keizer-mediumSquareAt3X.jpg",
+      "author": "Garret Keizer",
+      "excerpt": "There are so many things to choose from.",
       "source": "NYT"
     },
     {
@@ -896,45 +941,9 @@
       "source": "NYT"
     },
     {
-      "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-      "pubDate": "2026-12-26T10:01:56.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
-      "author": "Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir",
-      "excerpt": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
-      "source": "NYT"
-    },
-    {
-      "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
-      "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-      "pubDate": "2026-12-26T10:01:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00dc-petitions-zkbg/00dc-petitions-zkbg-mediumSquareAt3X.jpg",
-      "author": "Michael Gold",
-      "excerpt": "Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.",
-      "source": "NYT"
-    },
-    {
-      "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-      "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-      "pubDate": "2026-12-26T10:01:33.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg",
-      "author": "Steven Lee Myers and Nanna Heitmann",
-      "excerpt": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
-      "source": "NYT"
-    },
-    {
-      "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
-      "link": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-      "pubDate": "2026-12-26T10:01:28.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26pol-gop-econ-01-gwcq/26pol-gop-econ-01-gwcq-mediumSquareAt3X.jpg",
-      "author": "Bayliss Wagner",
-      "excerpt": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.",
-      "source": "NYT"
-    },
-    {
       "title": "Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’",
       "link": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
-      "pubDate": "2026-12-26T10:00:57.000Z",
+      "pubDate": "2026-12-26T10:00:58.000Z",
       "image": "https://static01.nyt.com/images/2026/12/27/multimedia/26ST-JOHNNY-FLYNN-promo-tvkj/26ST-JOHNNY-FLYNN-promo-tvkj-mediumSquareAt3X.jpg",
       "author": "Maureen Dowd",
       "excerpt": "He’s gentle in real life. But Johnny Flynn is making a name for himself by playing villains on “MobLand” and the new “Harry Potter” series.",
@@ -965,15 +974,6 @@
       "image": "https://static01.nyt.com/images/2026/12/26/nyregion/26met-ice-tents1/26met-ice-tents1-mediumSquareAt3X.jpg",
       "author": "Mark Sommer",
       "excerpt": "The temporary structure near Buffalo has been compared to a tent and has 100 beds for women. Immigration and Customs Enforcement has defended its push for more space.",
-      "source": "NYT"
-    },
-    {
-      "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
-      "link": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
-      "pubDate": "2026-12-26T08:00:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-cornell-schuck-top-mtlj/26met-cornell-schuck-top-mtlj-mediumSquareAt3X.jpg",
-      "author": "Debra Kamin",
-      "excerpt": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
       "source": "NYT"
     }
   ]
