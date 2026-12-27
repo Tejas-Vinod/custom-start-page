@@ -1,6 +1,15 @@
 {
   "spaceNews": [
     {
+      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
+      "pubDate": "2026-12-27T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&#038;h=3840&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional a",
+      "source": "NASA"
+    },
+    {
       "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
       "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
       "pubDate": "2026-12-26T16:07:23.000Z",
@@ -161,15 +170,6 @@
       "author": "Houston Harwood",
       "excerpt": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles (275 kilometers) above the Earth's surface, marking the first time the company has recovered both parts of the massive r",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "pubDate": "2026-12-22T22:28:49.000Z",
-      "image": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
-      "author": "Jennifer M. Dooren",
-      "excerpt": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile [",
-      "source": "NASA"
     },
     {
       "title": "SpaceX Starship’s First Double Catch Marks Start of Full Reusability",
@@ -851,30 +851,48 @@
   ],
   "nytNews": [
     {
-      "title": "Pepper Spray Is Now Easier to Buy in New York",
-      "link": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
-      "pubDate": "2026-12-27T00:47:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-pepper-spray-ny-hfqt/26met-pepper-spray-ny-hfqt-mediumSquareAt3X.jpg",
-      "author": "Miles G. Cohen",
-      "excerpt": "Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.",
-      "source": "NYT"
-    },
-    {
       "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
       "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "pubDate": "2026-12-27T00:02:46.000Z",
+      "pubDate": "2026-12-27T07:17:21.000Z",
       "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
       "author": "Aaron Boxerman and Natan Odenheimer",
       "excerpt": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
       "source": "NYT"
     },
     {
-      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
-      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
-      "pubDate": "2026-12-26T22:26:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg",
-      "author": "Alan Yuhas and Abdi Latif Dahir",
-      "excerpt": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
+      "title": "The Year 2026, in 10 Charts",
+      "link": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html",
+      "pubDate": "2026-12-27T06:00:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/27/opinion/27rattner-still/27rattner-still-mediumSquareAt3X-v4.png",
+      "author": "Steven Rattner",
+      "excerpt": "The year’s biggest political and economic trends.",
+      "source": "NYT"
+    },
+    {
+      "title": "Will Serbia’s New Government Take On Russia?",
+      "link": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
+      "pubDate": "2026-12-27T05:01:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-serbia-blast-1-fjhc/27int-serbia-blast-1-fjhc-mediumSquareAt3X.jpg",
+      "author": "Andrew Higgins",
+      "excerpt": "A Sunday election is likely to usher in Serbia’s new political order. Accusations that Moscow bombed a Serbian factory will pose one of its first challenges.",
+      "source": "NYT"
+    },
+    {
+      "title": "Pepper Spray Is Now Easier to Buy in New York",
+      "link": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
+      "pubDate": "2026-12-27T02:12:18.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-pepper-spray-ny-hfqt/26met-pepper-spray-ny-hfqt-mediumSquareAt3X.jpg",
+      "author": "Miles G. Cohen",
+      "excerpt": "Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.",
+      "source": "NYT"
+    },
+    {
+      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+      "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "pubDate": "2026-12-26T20:18:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/01/multimedia/01dc-rubio-history-czqp/01dc-rubio-history-czqp-mediumSquareAt3X.jpg",
+      "author": "Edward Wong",
+      "excerpt": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
       "source": "NYT"
     },
     {
@@ -896,24 +914,6 @@
       "source": "NYT"
     },
     {
-      "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
-      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
-      "pubDate": "2026-12-26T15:33:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-gaza-christians01-photo-khjc/26int-gaza-christians01-photo-khjc-mediumSquareAt3X.jpg",
-      "author": "Adam Rasgon, Iyad Abuheweila and Abu Bakr Bashir",
-      "excerpt": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
-      "source": "NYT"
-    },
-    {
-      "title": "Here’s How Lawmakers Forced Votes the G.O.P. Tried to Avoid",
-      "link": "https://www.nytimes.com/2026/12/26/us/politics/heres-how-lawmakers-forced-votes-the-gop-tried-to-avoid.html",
-      "pubDate": "2026-12-26T15:00:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00dc-petitions-zkbg/00dc-petitions-zkbg-mediumSquareAt3X.jpg",
-      "author": "Michael Gold",
-      "excerpt": "Using a tactic that had previously yielded little success, rogue Republicans and determined Democrats commandeered the House floor a record number of times this Congress.",
-      "source": "NYT"
-    },
-    {
       "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
       "link": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
       "pubDate": "2026-12-26T14:58:09.000Z",
@@ -923,39 +923,12 @@
       "source": "NYT"
     },
     {
-      "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
-      "link": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-      "pubDate": "2026-12-26T14:20:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-russia-toll-01-bqvp/26int-russia-toll-01-bqvp-mediumSquareAt3X-v2.jpg",
-      "author": "Steven Lee Myers and Nanna Heitmann",
-      "excerpt": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
-      "source": "NYT"
-    },
-    {
       "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
       "link": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
       "pubDate": "2026-12-26T13:04:49.000Z",
       "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-cornell-schuck-top-mtlj/26met-cornell-schuck-top-mtlj-mediumSquareAt3X.jpg",
       "author": "Debra Kamin",
       "excerpt": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
-      "source": "NYT"
-    },
-    {
-      "title": "Neighborhood Restaurants Are Being Starved",
-      "link": "https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-independent.html",
-      "pubDate": "2026-12-26T12:00:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25harvey-sidewalk-still-bgmt/25harvey-sidewalk-still-bgmt-mediumSquareAt3X.jpg",
-      "author": "Nelson A. Harvey",
-      "excerpt": "Indie restaurants are being hurt by industry consolidation among their suppliers.",
-      "source": "NYT"
-    },
-    {
-      "title": "For the Israeli Left, Netanyahu’s Ouster Means a Reckoning Can Begin",
-      "link": "https://www.nytimes.com/2026/12/26/magazine/israel-eisenkot-liberal-democratic-intellectuals.html",
-      "pubDate": "2026-12-26T10:00:31.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-israeli-4/10mag-israeli-4-mediumSquareAt3X.jpg",
-      "author": "Joshua Leifer",
-      "excerpt": "Marginalized for years, Israel’s intelligentsia sees in Eisenkot’s victory an opportunity — maybe their last — for change.",
       "source": "NYT"
     }
   ]
