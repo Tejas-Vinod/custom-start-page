@@ -1,12 +1,12 @@
 {
   "spaceNews": [
     {
-      "title": "Live coverage: Falcon 9 to launch 27 Starlink satellites from the West Coast after delays",
+      "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
       "link": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
       "pubDate": "2026-12-26T16:07:23.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261223-Falcon-9-scrub.jpg",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261226_TP_G1521.jpg",
       "author": "Steven Young",
-      "excerpt": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX hopes to launch a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftof is scheduled for 2:28 p.m. PST (5:28 p.m. EST / 2228 UTC).",
+      "excerpt": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftoff occurred at 2:28 p.m. PST (5:28 p.m. EST / 2228 UTC).",
       "source": "Spaceflight Now"
     },
     {
@@ -851,12 +851,30 @@
   ],
   "nytNews": [
     {
-      "title": "Thousands Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
+      "title": "Pepper Spray Is Now Easier to Buy in New York",
+      "link": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
+      "pubDate": "2026-12-27T00:47:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-pepper-spray-ny-hfqt/26met-pepper-spray-ny-hfqt-mediumSquareAt3X.jpg",
+      "author": "Miles G. Cohen",
+      "excerpt": "Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.",
+      "source": "NYT"
+    },
+    {
+      "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
       "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "pubDate": "2026-12-26T20:26:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-top-photo-SUB-kzvl/26int-israel-protests-top-photo-SUB-kzvl-mediumSquareAt3X.jpg",
+      "pubDate": "2026-12-27T00:02:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-new-top-bqgc/26int-israel-protests-new-top-bqgc-mediumSquareAt3X.jpg",
       "author": "Aaron Boxerman and Natan Odenheimer",
-      "excerpt": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, protested in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
+      "excerpt": "Large crowds of right-wing protesters clashed with the police, with some chanting anti-Arab slogans. Benjamin Netanyahu, the former prime minister, has called on supporters to resist his rivals’ government.",
+      "source": "NYT"
+    },
+    {
+      "title": "Israel Targets Senior Hezbollah Leader in Lebanon",
+      "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-hezbollah-lebanon.html",
+      "pubDate": "2026-12-26T22:26:50.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-hezbollah-photo-kpmj/26int-israel-hezbollah-photo-kpmj-mediumSquareAt3X.jpg",
+      "author": "Alan Yuhas and Abdi Latif Dahir",
+      "excerpt": "The Israeli military said it had carried out a strike against Bilal Abu Issa, Hezbollah’s chief of staff. The militant group did not immediately comment.",
       "source": "NYT"
     },
     {
@@ -923,21 +941,12 @@
       "source": "NYT"
     },
     {
-      "title": "Fixing American Education, One Child at a Time",
-      "link": "https://www.nytimes.com/2026/12/26/opinion/poverty-education-math.html",
-      "pubDate": "2026-12-26T12:00:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26kristof-zgmt/26kristof-zgmt-mediumSquareAt3X-v2.jpg",
-      "author": "Nicholas Kristof",
-      "excerpt": "If you want to help struggling kids bewildered by math, here’s your chance.",
-      "source": "NYT"
-    },
-    {
-      "title": "Kilauea Eruption, Running for 2 Years, Dazzles Lava Lovers",
-      "link": "https://www.nytimes.com/2026/12/26/us/kilauea-hawaii-volcano-eruption-lava.html",
-      "pubDate": "2026-12-26T10:01:45.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26xp-volcano/26xp-volcano-mediumSquareAt3X.jpg",
-      "author": "Jennifer Sinco Kelleher",
-      "excerpt": "The eruption of Kilauea, which began on Dec. 23, 2024, isn’t threatening any communities. It periodically shoots lava into the sky, creating a breathtaking show in a national park.",
+      "title": "Neighborhood Restaurants Are Being Starved",
+      "link": "https://www.nytimes.com/2026/12/26/opinion/restaurants-big-food-suppliers-independent.html",
+      "pubDate": "2026-12-26T12:00:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25harvey-sidewalk-still-bgmt/25harvey-sidewalk-still-bgmt-mediumSquareAt3X.jpg",
+      "author": "Nelson A. Harvey",
+      "excerpt": "Indie restaurants are being hurt by industry consolidation among their suppliers.",
       "source": "NYT"
     },
     {
