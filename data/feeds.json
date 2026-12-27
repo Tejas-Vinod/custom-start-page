@@ -851,6 +851,96 @@
   ],
   "nytNews": [
     {
+      "title": "‘No End in Sight.’ Nancy Guthrie’s Family Grieves Under a Withering Spotlight.",
+      "link": "https://www.nytimes.com/2026/12/27/us/nancy-guthrie-kidnapped.html",
+      "pubDate": "2026-12-27T15:59:21.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00nat-guthrie-01-zbkt/00nat-guthrie-01-zbkt-mediumSquareAt3X.jpg",
+      "author": "Nicholas Bogel-Burroughs",
+      "excerpt": "In their first interview, Annie Guthrie and her husband talk of their frustration with the lack of answers, and their fear of the online mobs that have turned on them.",
+      "source": "NYT"
+    },
+    {
+      "title": "Secret Report Found Air Force Was Unprepared for Iran War",
+      "link": "https://www.nytimes.com/2026/12/27/us/politics/air-force-iran-war-china.html",
+      "pubDate": "2026-12-27T15:53:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26dc-iran-study-top-mgvw/26dc-iran-study-top-mgvw-mediumSquareAt3X.jpg",
+      "author": "Jonathan Swan, Adam Entous, Greg Jaffe and Maggie Haberman",
+      "excerpt": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.",
+      "source": "NYT"
+    },
+    {
+      "title": "Netanyahu-Led Unrest Poses Early Test for Israel’s New Government",
+      "link": "https://www.nytimes.com/2026/12/27/world/middleeast/eisenkot-netanyahu-protests-israel.html",
+      "pubDate": "2026-12-27T15:36:35.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-israel-assess-01-fkvt/27int-israel-assess-01-fkvt-mediumSquareAt3X.jpg",
+      "author": "Aaron Boxerman",
+      "excerpt": "Gadi Eisenkot became Israel’s new leader two weeks ago, vowing to usher in stability after years of war. His rival, now in the opposition, says he will fight at every turn.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+      "link": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+      "pubDate": "2026-12-27T13:25:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/07/multimedia/00SCI-XLABS-1-bplk/00SCI-XLABS-1-bplk-mediumSquareAt3X-v2.jpg",
+      "author": "Eric Boodman and Adam Sella",
+      "excerpt": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+      "source": "NYT"
+    },
+    {
+      "title": "News in Motion",
+      "link": "https://www.nytimes.com/2026/12/27/briefing/year-in-video.html",
+      "pubDate": "2026-12-27T12:37:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/27themorning-nl-TOP/27themorning-nl-TOP-mediumSquareAt3X.gif",
+      "author": "Lara McCoy",
+      "excerpt": "We look back on the year in video reporting.",
+      "source": "NYT"
+    },
+    {
+      "title": "An Ode to Jell-O",
+      "link": "https://www.nytimes.com/2026/12/27/opinion/jello-food-processed-america-history.html",
+      "pubDate": "2026-12-27T12:00:14.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27cushing-bhlp/27cushing-bhlp-mediumSquareAt3X.jpg",
+      "author": "Ellen Cushing and Claire Rosen",
+      "excerpt": "As food products go, Jell-O is exceptionally good at responding to the anxieties and ambitions of the moment.",
+      "source": "NYT"
+    },
+    {
+      "title": "An Arrest Is Made 56 Years After the Killing of a Colorado Cheerleader",
+      "link": "https://www.nytimes.com/2026/12/27/us/colorado-cold-case-cheerleader.html",
+      "pubDate": "2026-12-27T11:28:51.000Z",
+      "image": null,
+      "author": "Tiffany May",
+      "excerpt": "The 15-year-old girl’s body was found in a canyon the day after she disappeared in 1970. Last week, a 75-year-old man was arrested in connection with her death.",
+      "source": "NYT"
+    },
+    {
+      "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+      "link": "https://www.nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+      "pubDate": "2026-12-27T10:01:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24nat-altman-house-01-lhtf/24nat-altman-house-01-lhtf-mediumSquareAt3X.jpg",
+      "author": "Soumya Karlamangla and Cade Metz",
+      "excerpt": "The OpenAI chief executive previously warned that A.I. could threaten humanity if left unchecked. His company said assumptions about his home construction were speculation.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Ukraine Is Fighting Russia Around the World",
+      "link": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+      "pubDate": "2026-12-27T10:01:00.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/27int-ukraine-drone-diplomacy-phlz/27int-ukraine-drone-diplomacy-phlz-mediumSquareAt3X.jpg",
+      "author": "Carlotta Gall, Oleksandr Chubko and Hussam Hammoud",
+      "excerpt": "Dispatching special forces, drone teams and technology, Ukraine has opened multiple fronts against Russia from Africa to the Middle East.",
+      "source": "NYT"
+    },
+    {
+      "title": "Have We Been Thinking About Dementia Care All Wrong?",
+      "link": "https://www.nytimes.com/2026/12/27/magazine/dementia-care-village-netherlands.html",
+      "pubDate": "2026-12-27T10:00:33.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/magazine/24mag-alzheimers-06/24mag-alzheimers-06-mediumSquareAt3X.jpg",
+      "author": "Francesca Mari",
+      "excerpt": "The world’s first “dementia village” helps residents embrace the “dignity of risk.”",
+      "source": "NYT"
+    },
+    {
       "title": "Clashes Erupt at Major Pro-Netanyahu Rally Against Israel’s New Government",
       "link": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
       "pubDate": "2026-12-27T07:17:21.000Z",
@@ -862,7 +952,7 @@
     {
       "title": "The Year 2026, in 10 Charts",
       "link": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html",
-      "pubDate": "2026-12-27T06:00:11.000Z",
+      "pubDate": "2026-12-27T06:00:12.000Z",
       "image": "https://static01.nyt.com/images/2026/12/27/opinion/27rattner-still/27rattner-still-mediumSquareAt3X-v4.png",
       "author": "Steven Rattner",
       "excerpt": "The year’s biggest political and economic trends.",
@@ -878,57 +968,12 @@
       "source": "NYT"
     },
     {
-      "title": "Pepper Spray Is Now Easier to Buy in New York",
-      "link": "https://www.nytimes.com/2026/12/26/nyregion/pepper-spray-law-new-york-safety.html",
-      "pubDate": "2026-12-27T02:12:18.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-pepper-spray-ny-hfqt/26met-pepper-spray-ny-hfqt-mediumSquareAt3X.jpg",
-      "author": "Miles G. Cohen",
-      "excerpt": "Gov. Kathy Hochul signed legislation on Dec. 19 allowing mass retailers to sell the self-defense tool, updating a previous law that had restricted sales.",
-      "source": "NYT"
-    },
-    {
-      "title": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
-      "link": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-      "pubDate": "2026-12-26T20:18:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/01/multimedia/01dc-rubio-history-czqp/01dc-rubio-history-czqp-mediumSquareAt3X.jpg",
-      "author": "Edward Wong",
-      "excerpt": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
-      "source": "NYT"
-    },
-    {
-      "title": "Johnny Flynn, a Shy Actor, Plays Villains on ‘MobLand’ and ‘Harry Potter’",
-      "link": "https://www.nytimes.com/2026/12/26/style/johnny-flynn-mobland-harry-potter-actor-villain.html",
-      "pubDate": "2026-12-26T20:07:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/27/multimedia/26ST-JOHNNY-FLYNN-promo-tvkj/26ST-JOHNNY-FLYNN-promo-tvkj-mediumSquareAt3X.jpg",
-      "author": "Maureen Dowd",
-      "excerpt": "He’s gentle in real life. But Johnny Flynn is making a name for himself by playing villains on “MobLand” and the new “Harry Potter” series.",
-      "source": "NYT"
-    },
-    {
-      "title": "At Least 80 Subpoenas Issued in Sweeping Ilhan Omar Immigration Investigation",
-      "link": "https://www.nytimes.com/2026/12/26/us/ilhan-omar-investigation-subpoena.html",
-      "pubDate": "2026-12-26T20:06:22.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26nat-omar-aunt-cjzh/26nat-omar-aunt-cjzh-mediumSquareAt3X.jpg",
-      "author": "Ernesto Londoño",
-      "excerpt": "A grand jury subpoena issued to a Virginia woman is one of at least 80 connected to a sprawling criminal investigation of Ms. Omar’s immigration history.",
-      "source": "NYT"
-    },
-    {
-      "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push",
-      "link": "https://www.nytimes.com/2026/12/26/us/politics/vance-gop-economic-crossroads.html",
-      "pubDate": "2026-12-26T14:58:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26pol-gop-econ-01-gwcq/26pol-gop-econ-01-gwcq-mediumSquareAt3X.jpg",
-      "author": "Bayliss Wagner",
-      "excerpt": "Marginalized during the Trump era, old-school, small-government Republicans are hoping to wrest back influence before the 2028 presidential election.",
-      "source": "NYT"
-    },
-    {
-      "title": "Chi Phi Fraternity Sued by Cornell’s Jane Doe Had an Adviser. Where Was He?",
-      "link": "https://www.nytimes.com/2026/12/26/nyregion/cornell-jane-doe-chi-phi-adviser.html",
-      "pubDate": "2026-12-26T13:04:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26met-cornell-schuck-top-mtlj/26met-cornell-schuck-top-mtlj-mediumSquareAt3X.jpg",
-      "author": "Debra Kamin",
-      "excerpt": "The adviser, 52-year-old Rob Shuck, spent 13 years as a student, living for much of that time in the basement of the Chi Phi fraternity house.",
+      "title": "10 Ways Science Is Under Siege",
+      "link": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+      "pubDate": "2026-12-27T03:13:57.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18ScienceTimes-NL-web-02/18ScienceTimes-NL-web-02-mediumSquareAt3X.gif",
+      "author": "Peter Wallsten",
+      "excerpt": "President Trump has shaken the American research engine to its core.",
       "source": "NYT"
     }
   ]
