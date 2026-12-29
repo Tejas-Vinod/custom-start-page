@@ -1,6 +1,24 @@
 {
   "spaceNews": [
     {
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "pubDate": "2026-12-29T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&#038;h=925&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professio",
+      "source": "NASA"
+    },
+    {
+      "title": "Counting Down to 2027: Three",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "pubDate": "2026-12-29T05:00:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1440&#038;h=1600&#038;fit=clip",
+      "author": "",
+      "excerpt": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "source": "NASA"
+    },
+    {
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration ",
       "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
       "pubDate": "2026-12-28T20:58:44.000Z",
@@ -152,24 +170,6 @@
       "author": "Jacqueline Feldscher",
       "excerpt": "From Golden Dome to dogfighting in space to international actors ensuring they’re protected in orbit, here are some of our top national security stories of the year. The post Top 5 of 2026: National Security appeared first on Payload.",
       "source": "Payload"
-    },
-    {
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "pubDate": "2026-12-24T10:00:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
-      "source": "NASA"
-    },
-    {
-      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
-      "pubDate": "2026-12-24T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_ngc2264.jpg?w=864&#038;h=1282&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professiona",
-      "source": "NASA"
     },
     {
       "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
@@ -833,12 +833,75 @@
   ],
   "nytNews": [
     {
+      "title": "She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.",
+      "link": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
+      "pubDate": "2026-12-29T10:40:32.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/multimedia/29gessen-01-jtkp/29gessen-01-jtkp-mediumSquareAt3X.jpg",
+      "author": "M. Gessen",
+      "excerpt": "Sisterhood is powerful.",
+      "source": "NYT"
+    },
+    {
+      "title": "Havana Was Once Full of Life. It Can Be Again.",
+      "link": "https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html",
+      "pubDate": "2026-12-29T10:05:10.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/opinion/29gallo-Hannah-Smith-Allen/29gallo-Hannah-Smith-Allen-mediumSquareAt3X-v2.jpg",
+      "author": "Rubén Gallo",
+      "excerpt": "Cuba’s tallest tower was conceived for a different, more hopeful era. That era is not as far out of reach as it might seem.",
+      "source": "NYT"
+    },
+    {
+      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+      "pubDate": "2026-12-29T10:04:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-cfjg/29int-hezbollah-rebuilding-cfjg-mediumSquareAt3X-v2.jpg",
+      "author": "Christina Goldbaum and Saad Alnassife",
+      "excerpt": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+      "source": "NYT"
+    },
+    {
+      "title": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+      "pubDate": "2026-12-29T09:18:35.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-leadall-mhtw/28int-cuba-leadall-mhtw-mediumSquareAt3X.jpg",
+      "author": "Jack Nicas, Maggie Haberman and Thomas Fuller",
+      "excerpt": "The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
+      "source": "NYT"
+    },
+    {
+      "title": "2026 Was a Year of Gold-Fueled Chaos",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html",
+      "pubDate": "2026-12-29T05:01:22.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-gold-2026-promo/00int-gold-2026-promo-mediumSquareAt3X.jpg",
+      "author": "Justin Scheck and Abdi Latif Dahir",
+      "excerpt": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
+      "source": "NYT"
+    },
+    {
+      "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
+      "pubDate": "2026-12-29T05:01:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-dispatch-bchw/29int-hezbollah-rebuilding-dispatch-bchw-mediumSquareAt3X.jpg",
+      "author": "Christina Goldbaum",
+      "excerpt": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
+      "source": "NYT"
+    },
+    {
       "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
       "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
-      "pubDate": "2026-12-29T01:40:38.000Z",
+      "pubDate": "2026-12-29T04:17:40.000Z",
       "image": "https://static01.nyt.com/images/2026/01/27/multimedia/27xp-northeast-storm-01-lvzf/27xp-northeast-storm-01-lvzf-mediumSquareAt3X.jpg",
-      "author": "Johnny Diaz",
-      "excerpt": "The Mid-Atlantic and Northeast on Monday contended with what a forecaster called “just nasty” weather conditions, days after another storm disrupted holiday travel.",
+      "author": "Johnny Diaz and Jennifer Sinco Kelleher",
+      "excerpt": "Falling trees killed two people in Virginia and a driver in New York. The storm knocked out power for thousands of customers in several states.",
+      "source": "NYT"
+    },
+    {
+      "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
+      "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
+      "pubDate": "2026-12-29T03:01:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-assess-pfjv/28dc-assess-pfjv-mediumSquareAt3X.jpg",
+      "author": "David E. Sanger",
+      "excerpt": "The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
       "source": "NYT"
     },
     {
@@ -898,7 +961,7 @@
     {
       "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
       "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "pubDate": "2026-12-28T22:50:07.000Z",
+      "pubDate": "2026-12-28T22:50:08.000Z",
       "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-mediumSquareAt3X.jpg",
       "author": "Edward Wong",
       "excerpt": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
@@ -923,48 +986,12 @@
       "source": "NYT"
     },
     {
-      "title": "Trump’s Attack on Cuba Is Illegal and Undisciplined",
-      "link": "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html",
-      "pubDate": "2026-12-28T21:04:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/28cubaeditorial1-mpqt/28cubaeditorial1-mpqt-mediumSquareAt3X.jpg",
-      "author": "The Editorial Board",
-      "excerpt": "The president’s chaotic foreign policy continues to undermine America’s national interest.",
-      "source": "NYT"
-    },
-    {
-      "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
-      "pubDate": "2026-12-28T18:52:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-tiktok-thmv/28dc-tiktok-thmv-mediumSquareAt3X.jpg",
-      "author": "David A. Fahrenthold",
-      "excerpt": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.",
-      "source": "NYT"
-    },
-    {
       "title": "The Killer in the Family Might Help Save Her Life",
       "link": "https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html",
       "pubDate": "2026-12-28T18:28:56.000Z",
       "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28linde-update-lzcj/28linde-update-lzcj-mediumSquareAt3X.jpg",
       "author": "Virginia Hughes and Mike Kai Chen",
       "excerpt": "Linde Jacobs and her uncle shared a devastating genetic mutation. When he was nearing death, she dived into her family’s darkest secret.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
-      "link": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
-      "pubDate": "2026-12-28T18:18:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-public-power--01-blfm/20biz-public-power--01-blfm-mediumSquareAt3X.jpg",
-      "author": "Ivan Penn and Tim Gruber",
-      "excerpt": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Strikes on Cuba Are a Cold War Trap",
-      "link": "https://www.nytimes.com/2026/12/28/opinion/trump-cuba-regime-change.html",
-      "pubDate": "2026-12-28T18:10:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/opinion/28reid/28reid-mediumSquareAt3X.jpg",
-      "author": "Stuart A. Reid",
-      "excerpt": "Trump is courting the same fate in Cuba as his Cold War predecessors: tactical failure if regime change fails, strategic failure if it succeeds, lasting damage either way.",
       "source": "NYT"
     },
     {
