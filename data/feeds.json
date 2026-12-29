@@ -1,6 +1,51 @@
 {
   "spaceNews": [
     {
+      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+      "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+      "pubDate": "2026-12-29T17:56:06.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg",
+      "author": "Will Robinson-Smith",
+      "excerpt": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "Gemini South spots a nearby supernova in NGC 1433",
+      "link": "https://www.astronomy.com/science/gemini-south-spots-a-nearby-supernova-in-ngc-1433/",
+      "pubDate": "2026-12-29T15:50:03.000Z",
+      "image": null,
+      "author": "Alison Klesman",
+      "excerpt": "First spotted by the Asteroid Terrestrial-impact Last Alert System (ATLAS) Nov. 2, the bright blue light just to the lower right of this galaxy’s center isn’t a foreground star, but a “new” one: a supernova that recently appeared in NGC 1433, some 50 million light-years away. Despite that distance, it is one of the nea",
+      "source": "Astronomy Magazine"
+    },
+    {
+      "title": "Download your free guide to the night sky in 2027",
+      "link": "https://www.astronomy.com/observing/sky-guide-2027/",
+      "pubDate": "2026-12-29T15:31:52.000Z",
+      "image": null,
+      "author": "Astronomy Staff",
+      "excerpt": "Are you ready to make the most of your 2027 night skies? Our comprehensive annual guide, curated by Astronomy‘s observing experts, lists everything you need to know to catch eclipses, meteor showers, planetary conjunctions, comets, and more in the sky all year. Scroll down to the bottom of this page to download the 202",
+      "source": "Astronomy Magazine"
+    },
+    {
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "pubDate": "2026-12-29T15:23:02.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
+      "author": "HQ Web Team",
+      "excerpt": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and st",
+      "source": "NASA"
+    },
+    {
+      "title": "Top 5 of 2026: Satcom",
+      "link": "https://payloadspace.com/top-5-of-2026-satcom/",
+      "pubDate": "2026-12-29T13:30:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/07/Screenshot-2026-07-27-at-10.09.52-PM-200x200.png",
+      "author": "Victoria Woodburn",
+      "excerpt": "The launch crunch and orbital data centers may have hogged the space spotlight this year, but satcom had a big 2026 of its own. The post Top 5 of 2026: Satcom appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
       "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
       "pubDate": "2026-12-29T05:05:00.000Z",
@@ -143,15 +188,6 @@
       "author": "Alison Klesman",
       "excerpt": "Friday, December 25Some 45° high in the southeastern sky late this evening is the festive Christmas Tree Cluster in Monoceros: a bright grouping of stars within NGC 2264, which also contains the Cone Nebula. Part of a larger star-forming region, this group of young suns is arrayed in a distinctive triangular fir-tree-l",
       "source": "Astronomy Magazine"
-    },
-    {
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "pubDate": "2026-12-25T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/winter_sh2106.jpg?w=864&#038;h=627&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional ",
-      "source": "NASA"
     },
     {
       "title": "Stuck coolant line connector throws wrench into spacewalk timeline",
@@ -334,15 +370,6 @@
       "source": "Astronomy Magazine"
     },
     {
-      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing",
-      "link": "https://spaceflightnow.com/2026/12/18/spacex-places-first-starship-booster-on-florida-launch-pad-ahead-of-testing/",
-      "pubDate": "2026-12-18T02:17:01.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217-2Super-Heavy-at-Pad.jpg",
-      "author": "Houston Harwood",
-      "excerpt": "SpaceX moved the first Starship booster built for a Florida launch to Kennedy Space Center's Launch Complex 39A early Thursday, marking the first time a Starship booster has rolled to a launch pad outside Texas.",
-      "source": "Spaceflight Now"
-    },
-    {
       "title": "NASA Shares Details of its Moon Base Buildout Plan",
       "link": "https://payloadspace.com/nasa-shares-details-of-its-moon-base-buildout-plan/",
       "pubDate": "2026-12-18T01:29:56.000Z",
@@ -386,15 +413,6 @@
       "author": "Moog Inc.",
       "excerpt": "East Aurora, NY — Moog Inc. (NYSE: MOG.A and MOG.B) has been selected by NASA’s Jet Propulsion Laboratory (JPL) to deliver the Reaction Control System (RCS) thrusters for the agency’s […] The post Moog to Provide Cruise Stage Thrusters for NASA’s SkyFall Mars Mission appeared first on SpaceNews.",
       "source": "SpaceNews"
-    },
-    {
-      "title": "Lore Space Raises $10M Pre-Seed for 2028 Mars Mission",
-      "link": "https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission/",
-      "pubDate": "2026-12-17T13:55:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/Lore_Mars-1_payloads_highres2-200x200.jpeg",
-      "author": "Victoria Woodburn",
-      "excerpt": "Lore Space is challenging the notion that planetary exploration can’t be a commercial business. The post Lore Space Raises $10M Pre-Seed for 2028 Mars Mission appeared first on Payload.",
-      "source": "Payload"
     },
     {
       "title": "What was inside the hundreds of documents the US government released on UFOs?",
@@ -604,15 +622,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "Tardigrades make the grade on Mars, study says",
-      "link": "https://www.astronomy.com/science/tardigrades-make-the-grade-on-mars-study-says/",
-      "pubDate": "2026-12-10T21:31:08.000Z",
-      "image": null,
-      "author": "Brooks Mendenhall",
-      "excerpt": "Tardigrades, microscopic animals nicknamed “water bears,” could last more than a thousand years on Mars in their dormant state — as long as they stay buried just beneath the martian surface, according to a new study led by researchers at Penn State. On the Red Planet’s surface, tardigrades would quickly succumb to ultr",
-      "source": "Astronomy Magazine"
-    },
-    {
       "title": "Air Force, Space Force teaming critical to fight at machine speed",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4673357/air-force-space-force-teaming-critical-to-fight-at-machine-speed/",
       "pubDate": "2026-12-10T19:19:00.000Z",
@@ -683,15 +692,6 @@
       "author": "Jason Kelly",
       "excerpt": "USSF named Mission Delta 3’s Team B the Guardian Arena IV champion at the Space Force Association’s Spacepower Conference. The competition tested how well three-person teams solved problems and worked together through physical and academic challenges.",
       "source": "Space Force"
-    },
-    {
-      "title": "FAA examining 11 rules to streamline commercial space activity",
-      "link": "https://www.astronomy.com/space-exploration/faa-examining-11-rules-to-streamline-commercial-space-activity/",
-      "pubDate": "2026-12-08T19:18:19.000Z",
-      "image": null,
-      "author": "Brooks Mendenhall",
-      "excerpt": "The FAA is now considering 11 proposed changes to its Part 450 space launch and reentry license regulations as it seeks to enable 10,000 commercial space operations annually by 2035. The modifications are intended to streamline the licensing process for companies such as SpaceX and Blue Origin. They come after the agen",
-      "source": "Astronomy Magazine"
     },
     {
       "title": "DAF Civilian Annual Employee Survey now open",
@@ -833,174 +833,183 @@
   ],
   "nytNews": [
     {
+      "title": "Mark Kelly: Time to Stop This Reckless President",
+      "link": "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html",
+      "pubDate": "2026-12-29T18:17:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29kelly-qhgl/29kelly-qhgl-mediumSquareAt3X.jpg",
+      "author": "Mark Kelly",
+      "excerpt": "Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.",
+      "source": "NYT"
+    },
+    {
       "title": "She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.",
       "link": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
-      "pubDate": "2026-12-29T10:40:32.000Z",
+      "pubDate": "2026-12-29T17:29:51.000Z",
       "image": "https://static01.nyt.com/images/2027/01/03/multimedia/29gessen-01-jtkp/29gessen-01-jtkp-mediumSquareAt3X.jpg",
       "author": "M. Gessen",
       "excerpt": "Sisterhood is powerful.",
       "source": "NYT"
     },
     {
-      "title": "Havana Was Once Full of Life. It Can Be Again.",
-      "link": "https://www.nytimes.com/2026/12/29/opinion/cuba-attack-havana-tourism.html",
-      "pubDate": "2026-12-29T10:05:10.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/opinion/29gallo-Hannah-Smith-Allen/29gallo-Hannah-Smith-Allen-mediumSquareAt3X-v2.jpg",
-      "author": "Rubén Gallo",
-      "excerpt": "Cuba’s tallest tower was conceived for a different, more hopeful era. That era is not as far out of reach as it might seem.",
+      "title": "Why Trump Ordered Strikes on Cuba",
+      "link": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
+      "pubDate": "2026-12-29T17:26:38.000Z",
+      "image": null,
+      "author": "Eric Schmitt, Nour Idriss, Thomas Vollkommer, Jeff Ricker and Nikolay Nikolov",
+      "excerpt": "The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administratio",
+      "source": "NYT"
+    },
+    {
+      "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
+      "pubDate": "2026-12-29T17:19:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-portland-recycling-1-ptgh/29nat-portland-recycling-1-ptgh-mediumSquareAt3X.jpg",
+      "author": "Anna Griffin",
+      "excerpt": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
+      "source": "NYT"
+    },
+    {
+      "title": "A Brutal Killing, a Vitriolic Response and a Fractured City",
+      "link": "https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html",
+      "pubDate": "2026-12-29T17:00:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28met-subway-online-top-01-bfhg/28met-subway-online-top-01-bfhg-mediumSquareAt3X.jpg",
+      "author": "Troy Closson and Santul Nerkar",
+      "excerpt": "The fatal beating of Liang Jiecai on a New York subway platform provoked an intense reaction online and in person, exposing long-running racial tensions.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "pubDate": "2026-12-29T16:48:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
+      "author": "Paul Mozur, Sui-Lee Wee, Tripp Mickle, Ana Swanson and Xinyun Wu",
+      "excerpt": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
+      "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+      "pubDate": "2026-12-29T16:47:55.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg",
+      "author": "Chris Buckley and Lily Kuo",
+      "excerpt": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
+      "source": "NYT"
+    },
+    {
+      "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+      "pubDate": "2026-12-29T16:47:42.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg",
+      "author": "Shuaib Almosawa, Abdi Latif Dahir and James McManagan",
+      "excerpt": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
+      "source": "NYT"
+    },
+    {
+      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+      "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
+      "pubDate": "2026-12-29T16:27:25.000Z",
+      "image": null,
+      "author": "Cecilia Kang",
+      "excerpt": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
+      "source": "NYT"
+    },
+    {
+      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+      "pubDate": "2026-12-29T16:11:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-crisis-bqft/29int-cuba-crisis-bqft-mediumSquareAt3X.jpg",
+      "author": "Frances Robles",
+      "excerpt": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
+      "source": "NYT"
+    },
+    {
+      "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
+      "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+      "pubDate": "2026-12-29T15:53:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
+      "author": "Chloe W. Shakin",
+      "excerpt": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
       "source": "NYT"
     },
     {
       "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
       "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-      "pubDate": "2026-12-29T10:04:29.000Z",
+      "pubDate": "2026-12-29T15:51:46.000Z",
       "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-cfjg/29int-hezbollah-rebuilding-cfjg-mediumSquareAt3X-v2.jpg",
       "author": "Christina Goldbaum and Saad Alnassife",
       "excerpt": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
       "source": "NYT"
     },
     {
-      "title": "After U.S. Strikes Cuba, Trump Warns, ‘We’re Not Finished’",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
-      "pubDate": "2026-12-29T09:18:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-leadall-mhtw/28int-cuba-leadall-mhtw-mediumSquareAt3X.jpg",
-      "author": "Jack Nicas, Maggie Haberman and Thomas Fuller",
-      "excerpt": "The predawn strike on a Cuban facility that the Trump administration said contained offensive weaponry came as the president pushed for regime change in the country. But experts questioned the threat posed by Havana’s weapons.",
+      "title": "Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?",
+      "link": "https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html",
+      "pubDate": "2026-12-29T15:00:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/Birman-Folo-01-stillpromo/Birman-Folo-01-stillpromo-mediumSquareAt3X.jpg",
+      "author": "Gregory Barber",
+      "excerpt": "Her note to a 92-year-old neighbor led to a remarkable partnership — and a career ambition in mathematics. But no one knows what will become of the field.",
       "source": "NYT"
     },
     {
-      "title": "2026 Was a Year of Gold-Fueled Chaos",
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/2026-was-a-year-of-gold-fueled-chaos.html",
-      "pubDate": "2026-12-29T05:01:22.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-gold-2026-promo/00int-gold-2026-promo-mediumSquareAt3X.jpg",
-      "author": "Justin Scheck and Abdi Latif Dahir",
-      "excerpt": "Around the world, the authorities struggled to contain the fallout from an out-of-control gold rush. Years of high prices have had unexpected, deadly consequences.",
-      "source": "NYT"
-    },
-    {
-      "title": "Inside Our Search for Hezbollah’s New Arms Smugglers and Recruits",
+      "title": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
       "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-      "pubDate": "2026-12-29T05:01:05.000Z",
+      "pubDate": "2026-12-29T13:56:48.000Z",
       "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-dispatch-bchw/29int-hezbollah-rebuilding-dispatch-bchw-mediumSquareAt3X.jpg",
       "author": "Christina Goldbaum",
       "excerpt": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
       "source": "NYT"
     },
     {
-      "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
-      "link": "https://www.nytimes.com/2026/12/27/weather/noreaster-storm-snow-rain-wind.html",
-      "pubDate": "2026-12-29T04:17:40.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/27/multimedia/27xp-northeast-storm-01-lvzf/27xp-northeast-storm-01-lvzf-mediumSquareAt3X.jpg",
-      "author": "Johnny Diaz and Jennifer Sinco Kelleher",
-      "excerpt": "Falling trees killed two people in Virginia and a driver in New York. The storm knocked out power for thousands of customers in several states.",
+      "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+      "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+      "pubDate": "2026-12-29T13:35:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
+      "author": "The New York Times",
+      "excerpt": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
       "source": "NYT"
     },
     {
-      "title": "Tactical Necessity or Strategic Ploy, Cuba Strike Serves Trump’s Hemispheric Vision",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-strike-donroe-doctrine.html",
-      "pubDate": "2026-12-29T03:01:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-assess-pfjv/28dc-assess-pfjv-mediumSquareAt3X.jpg",
-      "author": "David E. Sanger",
-      "excerpt": "The bombing of drone and missile stores in Havana reflected President Trump’s version of the Monroe Doctrine: “The bottom line is, they will do as we say.”",
+      "title": "Cuba Libre?",
+      "link": "https://www.nytimes.com/2026/12/29/briefing/justifying-cuba-attacks.html",
+      "pubDate": "2026-12-29T11:35:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29themorning-nl-CUBA-01-tkqp/29themorning-nl-CUBA-01-tkqp-mediumSquareAt3X-v6.jpg",
+      "author": "Evan Gorelick",
+      "excerpt": "We’re taking a closer look at the attacks on Cuba.",
       "source": "NYT"
     },
     {
-      "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
-      "link": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
-      "pubDate": "2026-12-29T01:09:43.000Z",
-      "image": null,
-      "author": "Tiffany Hsu and Christopher Smith",
-      "excerpt": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
+      "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+      "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
+      "pubDate": "2026-12-29T10:01:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-crimea-1-tkzg/00int-crimea-1-tkzg-mediumSquareAt3X-v2.jpg",
+      "author": "Polina Ivanova",
+      "excerpt": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
       "source": "NYT"
     },
     {
-      "title": "One Dead in Sikh Temple Shooting as Detained Person Is Released",
-      "link": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html",
-      "pubDate": "2026-12-29T00:50:59.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-temple-shooting-pfgb/28nat-temple-shooting-pfgb-mediumSquareAt3X.jpg",
-      "author": "Billy Witz and Soumya Karlamangla",
-      "excerpt": "The attack at the house of worship in Northern California, which also wounded five men, is not being investigated as a hate crime, the authorities said.",
+      "title": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
+      "link": "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html",
+      "pubDate": "2026-12-29T10:00:28.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/00nat-newsom-legacy-zqlw/00nat-newsom-legacy-zqlw-mediumSquareAt3X.jpg",
+      "author": "Laurel Rosenhall",
+      "excerpt": "From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.",
       "source": "NYT"
     },
     {
-      "title": "In Striking Cuba, Trump Defies Post-Midterm Politics",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-cuba-lame-duck.html",
-      "pubDate": "2026-12-29T00:15:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-Trump-Cuba-qtjv/28dc-Trump-Cuba-qtjv-mediumSquareAt3X.jpg",
-      "author": "Maggie Haberman",
-      "excerpt": "The president has made clear that he will ignore the sharp shift against him in the political climate and that he has no intention of governing like a lame duck.",
+      "title": "The Best Longevity Advice of 2026",
+      "link": "https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html",
+      "pubDate": "2026-12-29T10:00:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/well/29WELL-LONGEVITY-ROUNDUP-image/29WELL-LONGEVITY-ROUNDUP-image-mediumSquareAt3X.jpg",
+      "author": "Dana G. Smith",
+      "excerpt": "These nine tips are backed by research and surprisingly simple.",
       "source": "NYT"
     },
     {
-      "title": "California Storms Bring Heavy Rain, Snow and Winds This Week",
-      "link": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
-      "pubDate": "2026-12-28T23:25:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28wea-castorm-vcwq/28wea-castorm-vcwq-mediumSquareAt3X.jpg",
-      "author": "Erin McCann",
-      "excerpt": "Eye-popping amounts of snow and rain are expected over the next few days. Here’s how it all breaks down.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Strikes on Cuba Divide Potential 2028 Presidential Candidates",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/cuba-us-strikes-2028-potential-president-candidates.html",
-      "pubDate": "2026-12-28T23:22:33.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/us/28pol-cuba-2028-reaction-promo/28pol-cuba-2028-reaction-promo-mediumSquareAt3X.png",
-      "author": "Bayliss Wagner and John Yoon",
-      "excerpt": "The U.S. airstrikes on Cuba prompted potential Democratic presidential candidates to demand impeachment and subpoenas, while Republicans were divided.",
-      "source": "NYT"
-    },
-    {
-      "title": "How DNA From 1970 Helped Crack a Long-Cold Murder Case",
-      "link": "https://www.nytimes.com/2026/12/28/us/marilee-burt-murder-arrest-littleton-colorado.html",
-      "pubDate": "2026-12-28T23:10:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00xp-littleton-coldcase/00xp-littleton-coldcase-mediumSquareAt3X.jpg",
-      "author": "Adeel Hassan",
-      "excerpt": "Investigators made an arrest nearly 57 years after the body of a teenage girl, who had been sexually assaulted and strangled, was found in Colorado.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump’s Remarks on Taiwan Hint at Major Policy Change",
-      "link": "https://www.nytimes.com/2026/12/28/us/politics/trump-taiwan-china.html",
-      "pubDate": "2026-12-28T22:50:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28dc-trump-taiwan-tlqj/28dc-trump-taiwan-tlqj-mediumSquareAt3X.jpg",
-      "author": "Edward Wong",
-      "excerpt": "President Trump has said twice that Taiwan is a part of China. That goes against a half-century of U.S. policy and reinforces the Chinese Communist Party’s claims to the democratic island.",
-      "source": "NYT"
-    },
-    {
-      "title": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
-      "link": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-      "pubDate": "2026-12-28T22:15:01.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-israel-protests-arab-top-lwbq/28int-israel-protests-arab-top-lwbq-mediumSquareAt3X.jpg",
-      "author": "Johnatan Reiss, Aaron Boxerman and Natan Odenheimer",
-      "excerpt": "A spate of violence, mostly during antigovernment protests encouraged by former Prime Minister Benjamin Netanyahu, has left some Arabs afraid for their lives.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Cold-Case Detectives Turn DNA Into Solved Crimes",
-      "link": "https://www.nytimes.com/2026/12/28/us/cold-cases-dna.html",
-      "pubDate": "2026-12-28T22:09:50.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28xp-cold-cases-01-vzmw/28xp-cold-cases-01-vzmw-mediumSquareAt3X.jpg",
-      "author": "Adeel Hassan",
-      "excerpt": "There’s more hope because of forensic investigative genetic genealogy, a relatively new technique that uses DNA matches to find potential suspects.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Killer in the Family Might Help Save Her Life",
-      "link": "https://www.nytimes.com/2026/12/28/us/frontotemporal-dementia-mutation-linde-jacobs.html",
-      "pubDate": "2026-12-28T18:28:56.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28linde-update-lzcj/28linde-update-lzcj-mediumSquareAt3X.jpg",
-      "author": "Virginia Hughes and Mike Kai Chen",
-      "excerpt": "Linde Jacobs and her uncle shared a devastating genetic mutation. When he was nearing death, she dived into her family’s darkest secret.",
-      "source": "NYT"
-    },
-    {
-      "title": "A Woman With a Rare Gene Mutation Fights to Avoid Her Mother’s Fate",
-      "link": "https://www.nytimes.com/2024/12/22/health/frontotemporal-dementia-genetic-mutation-linde-jacobs.html",
-      "pubDate": "2025-01-02T16:23:42.000Z",
-      "image": "https://static01.nyt.com/images/2024/12/22/multimedia/22linde-promo-lmkz/22linde-promo-lmkz-mediumSquareAt3X.jpg",
-      "author": "Virginia Hughes",
-      "excerpt": "A mutant gene is coming to steal Linde Jacobs’s mind. Can she find a way to stop it?",
+      "title": "The 92-Year-Old Mathematician and the Teenage Apprentice",
+      "link": "https://www.nytimes.com/2026/09/06/science/92-year-old-mathematician-apprentice.html",
+      "pubDate": "2026-09-06T10:36:31.000Z",
+      "image": "https://static01.nyt.com/images/2026/09/06/multimedia/06SCI-MATH-APPRENTICE-stillpromo-hcbg/06SCI-MATH-APPRENTICE-stillpromo-hcbg-mediumSquareAt3X.jpg",
+      "author": "Gregory Barber",
+      "excerpt": "Joan Birman thought her major discoveries were behind her. Then came an email from a young neighbor — a girl who knew little but wanted to learn.",
       "source": "NYT"
     }
   ]
