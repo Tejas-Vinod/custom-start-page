@@ -1,6 +1,33 @@
 {
   "spaceNews": [
     {
+      "title": "Successful spacewalk complete; replacement coolant pump up and running",
+      "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
+      "pubDate": "2026-12-29T22:00:53.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_Menon_module_relocation.jpg",
+      "author": "William Harwood",
+      "excerpt": "he spacewalkers ran into problem disconnecting a broken 780-pound ammonia coolant pump during their first outing on Christmas Eve and finally managed to install a replacement pump Sunday. During Tuesday's excursion, they successfully re-connected ammonia coolant lines to the new pump, clearing the way for flight contro",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "As it happened: Third spacewalk to complete repairs to space station cooling system",
+      "link": "https://spaceflightnow.com/2026/12/29/as-it-happened-third-spacewalk-underway-to-complete-repairs-to-space-station-cooling-system/",
+      "pubDate": "2026-12-29T21:47:58.000Z",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229-in-airlock.jpg",
+      "author": "Will Robinson-Smith",
+      "excerpt": "Live launch coverage and running updates from the Spaceflight Now team. Between broadcasts, Launch Pad Live streams 24/7 from Cape Canaveral.",
+      "source": "Spaceflight Now"
+    },
+    {
+      "title": "NASA Awards Program Analysis, Support Services Contract",
+      "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+      "pubDate": "2026-12-29T21:05:59.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
+      "author": "Lauren E. Low",
+      "excerpt": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’",
+      "source": "NASA"
+    },
+    {
       "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
       "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
       "pubDate": "2026-12-29T17:56:06.000Z",
@@ -163,15 +190,6 @@
       "source": "Spaceflight Now"
     },
     {
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "pubDate": "2026-12-26T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/ag-obj-52945-001-pub-large.jpg?w=1920&#038;h=1542&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional ",
-      "source": "NASA"
-    },
-    {
       "title": "Top 5 of 2026: Lunar",
       "link": "https://payloadspace.com/top-5-of-2026-lunar/",
       "pubDate": "2026-12-25T13:30:00.000Z",
@@ -313,24 +331,6 @@
       "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261217_metop-sg-b1-ready.jpeg",
       "author": "Will Robinson-Smith",
       "excerpt": "The satellite is the second in a pair of polar-orbiting spacecraft to monitor weather and climate impacts. The launch was delayed to no earlier than early January.",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "SpaceX catches first Version 3 Super Heavy booster on Starship Flight 16",
-      "link": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
-      "pubDate": "2026-12-20T14:24:25.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261221_Booster-23_catch.jpg",
-      "author": "Will Robinson-Smith",
-      "excerpt": "The mission follows a similar plan as Starship Flight 15 in November with a ship upper stage catch planned for 22.5 hours after liftoff. Launch on Dec. 21 occurred at 3:13 p.m. CST (4:13 p.m. EST / 2113 UTC).",
-      "source": "Spaceflight Now"
-    },
-    {
-      "title": "SpaceX launches Amazon Leo satellites from Florida",
-      "link": "https://spaceflightnow.com/2026/12/18/live-coverage-spacex-to-launch-amazon-leo-satellites-from-florida/",
-      "pubDate": "2026-12-18T22:46:37.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261219-LF-04-Launch.jpg",
-      "author": "Will Robinson-Smith",
-      "excerpt": "The Leo Falcon 4 mission is the fourth out of 13 launches booked by Amazon onboard SpaceX Falcon 9 rockets. Liftoff from pad 40 at Cape Canaveral Space Force Station occurred at 6:18 a.m. EST (1118 UTC).",
       "source": "Spaceflight Now"
     },
     {
@@ -833,111 +833,120 @@
   ],
   "nytNews": [
     {
-      "title": "Mark Kelly: Time to Stop This Reckless President",
-      "link": "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html",
-      "pubDate": "2026-12-29T18:17:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29kelly-qhgl/29kelly-qhgl-mediumSquareAt3X.jpg",
-      "author": "Mark Kelly",
-      "excerpt": "Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.",
+      "title": "A Houseboat Floated into Logan Airport in Boston",
+      "link": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
+      "pubDate": "2026-12-30T00:14:57.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-houseboat-lbct/29nat-houseboat-lbct-mediumSquareAt3X.jpg",
+      "author": "Mark Arsenault",
+      "excerpt": "A houseboat is lodged near the runways at Boston Logan after floating in on high waters during an intense storm this week.",
       "source": "NYT"
     },
     {
-      "title": "She Survived 903 Days of Torture. Then She and Her Sister Got Back to Work.",
-      "link": "https://www.nytimes.com/2026/12/29/opinion/elizabeth-tsurkov-iraq-sisterhood.html",
-      "pubDate": "2026-12-29T17:29:51.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/03/multimedia/29gessen-01-jtkp/29gessen-01-jtkp-mediumSquareAt3X.jpg",
-      "author": "M. Gessen",
-      "excerpt": "Sisterhood is powerful.",
+      "title": "Xi Jinping Is Creating a Succession Crisis for China",
+      "link": "https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html",
+      "pubDate": "2026-12-30T00:00:04.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-mediumSquareAt3X-v2.jpg",
+      "author": "Julian Gewirtz",
+      "excerpt": "The Chinese leader’s relentless purges might make China ungovernable.",
       "source": "NYT"
     },
     {
-      "title": "Why Trump Ordered Strikes on Cuba",
-      "link": "https://www.nytimes.com/video/us/100000011368192/why-trump-ordered-strikes-on-cuba.html",
-      "pubDate": "2026-12-29T17:26:38.000Z",
+      "title": "Attacking Cuba Was a Serious Mistake",
+      "link": "https://www.nytimes.com/video/opinion/100000011370130/attacking-cuba-was-a-serious-mistake.html",
+      "pubDate": "2026-12-29T22:58:32.000Z",
       "image": null,
-      "author": "Eric Schmitt, Nour Idriss, Thomas Vollkommer, Jeff Ricker and Nikolay Nikolov",
-      "excerpt": "The U.S. government released images that may have been Cuban drones targeted in strikes ordered by President Trump. According to independent analysts, these drones did not pose an immediate security risk to the mainland United States. Our national security correspondent Eric Schmitt explains why the Trump administratio",
+      "author": "Nicholas Kristof",
+      "excerpt": "”Sometimes it’s better to let problems lie than to drop bombs on them,” the columnist Nick Kristof argues in this video, in which he says the Trump administration’s choice to attack Cuba was a serious mistake.",
       "source": "NYT"
     },
     {
-      "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
-      "link": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
-      "pubDate": "2026-12-29T17:19:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-portland-recycling-1-ptgh/29nat-portland-recycling-1-ptgh-mediumSquareAt3X.jpg",
-      "author": "Anna Griffin",
-      "excerpt": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
+      "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
+      "pubDate": "2026-12-29T22:49:36.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-americans-voices-2-tmgw/29nat-americans-voices-2-tmgw-mediumSquareAt3X.jpg",
+      "author": "Jack Healy, Campbell Robertson and Anna Griffin",
+      "excerpt": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.",
       "source": "NYT"
     },
     {
-      "title": "A Brutal Killing, a Vitriolic Response and a Fractured City",
-      "link": "https://www.nytimes.com/2026/12/29/nyregion/subway-killing-response-online-in-person.html",
-      "pubDate": "2026-12-29T17:00:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28met-subway-online-top-01-bfhg/28met-subway-online-top-01-bfhg-mediumSquareAt3X.jpg",
-      "author": "Troy Closson and Santul Nerkar",
-      "excerpt": "The fatal beating of Liang Jiecai on a New York subway platform provoked an intense reaction online and in person, exposing long-running racial tensions.",
+      "title": "The Pope Got a Surprise Present: A Puppy",
+      "link": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+      "pubDate": "2026-12-29T22:46:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29xp-vatican-dog-ltwv/29xp-vatican-dog-ltwv-mediumSquareAt3X.jpg",
+      "author": "Amanda Holpuch and Elisabetta Povoledo",
+      "excerpt": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
       "source": "NYT"
     },
     {
-      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-      "pubDate": "2026-12-29T16:48:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-      "author": "Paul Mozur, Sui-Lee Wee, Tripp Mickle, Ana Swanson and Xinyun Wu",
-      "excerpt": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+      "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+      "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
+      "pubDate": "2026-12-29T22:32:24.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-cong1-pjth/29int-cuba-live-cong1-pjth-mediumSquareAt3X.jpg",
+      "author": "Michael Gold",
+      "excerpt": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
       "source": "NYT"
     },
     {
-      "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-      "link": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-      "pubDate": "2026-12-29T16:47:55.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-taiwan-cuba-01-hwvk/29int-taiwan-cuba-01-hwvk-mediumSquareAt3X.jpg",
-      "author": "Chris Buckley and Lily Kuo",
-      "excerpt": "Xi Jinping could use President Trump’s claim to dominance over the Western Hemisphere to assert Chinese power in Asia.",
-      "source": "NYT"
-    },
-    {
-      "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
-      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
-      "pubDate": "2026-12-29T16:47:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg",
-      "author": "Shuaib Almosawa, Abdi Latif Dahir and James McManagan",
-      "excerpt": "Saudi Arabia has not commented on the Iran-backed militia’s claims. The Yemeni government began an operation months ago to retake the city, Mokha, from the Houthis, with Saudi support.",
+      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
+      "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+      "pubDate": "2026-12-29T22:24:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/00SCI-META-AI-01-vlph/00SCI-META-AI-01-vlph-mediumSquareAt3X.jpg",
+      "author": "Cade Metz",
+      "excerpt": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
       "source": "NYT"
     },
     {
       "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
       "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-      "pubDate": "2026-12-29T16:27:25.000Z",
+      "pubDate": "2026-12-29T21:31:26.000Z",
       "image": null,
       "author": "Cecilia Kang",
       "excerpt": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
       "source": "NYT"
     },
     {
-      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
-      "pubDate": "2026-12-29T16:11:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-crisis-bqft/29int-cuba-crisis-bqft-mediumSquareAt3X.jpg",
-      "author": "Frances Robles",
-      "excerpt": "For months before Monday’s military strike, Cubans endured blackouts, food lines and soaring prices. Those hardships also represent a threat to the Cuban government’s survival.",
+      "title": "The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?",
+      "link": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
+      "pubDate": "2026-12-29T20:35:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00met-minimum-wage-01-hqtw/00met-minimum-wage-01-hqtw-mediumSquareAt3X.jpg",
+      "author": "Emma G. Fitzsimmons",
+      "excerpt": "Mayor Zohran Mamdani wants to work with state lawmakers to raise New York City’s minimum wage. His progressive allies are frustrated that a scheduled increase was paused.",
+      "source": "NYT"
+    },
+    {
+      "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
+      "pubDate": "2026-12-29T20:28:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-corey-lbjw/24dc-corey-lbjw-mediumSquareAt3X.jpg",
+      "author": "Tyler Pager and Hamed Aleaziz",
+      "excerpt": "Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.",
+      "source": "NYT"
+    },
+    {
+      "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
+      "pubDate": "2026-12-29T20:23:58.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-portland-recycling-1-ptgh/29nat-portland-recycling-1-ptgh-mediumSquareAt3X.jpg",
+      "author": "Anna Griffin",
+      "excerpt": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
       "source": "NYT"
     },
     {
       "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
       "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-      "pubDate": "2026-12-29T15:53:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
+      "pubDate": "2026-12-29T20:01:57.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
       "author": "Chloe W. Shakin",
       "excerpt": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
       "source": "NYT"
     },
     {
-      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-      "pubDate": "2026-12-29T15:51:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-cfjg/29int-hezbollah-rebuilding-cfjg-mediumSquareAt3X-v2.jpg",
-      "author": "Christina Goldbaum and Saad Alnassife",
-      "excerpt": "Bashar al-Assad’s fall in Syria was seen as a blow for the Lebanese militants and their backer, Iran. A Times investigation found that Hezbollah used the wreckage of the regime to rebuild.",
+      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
+      "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
+      "pubDate": "2026-12-29T19:39:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-findland-russia-01-gvtc/29int-findland-russia-01-gvtc-mediumSquareAt3X.jpg",
+      "author": "Ivan Nechepurenko, Polina Ivanova and Johanna Lemola",
+      "excerpt": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
       "source": "NYT"
     },
     {
@@ -950,30 +959,12 @@
       "source": "NYT"
     },
     {
-      "title": "Hezbollah Has New Arms Smugglers. Here’s How We Met Them.",
-      "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
-      "pubDate": "2026-12-29T13:56:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-hezbollah-rebuilding-dispatch-bchw/29int-hezbollah-rebuilding-dispatch-bchw-mediumSquareAt3X.jpg",
-      "author": "Christina Goldbaum",
-      "excerpt": "We spent months meeting with jumpy weapons traders and bitter soldiers from Syria’s ousted Assad regime. They described a clandestine world of arms stashes, cash shipments and dreams of insurgency.",
-      "source": "NYT"
-    },
-    {
-      "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-      "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-      "pubDate": "2026-12-29T13:35:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
-      "author": "The New York Times",
-      "excerpt": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
-      "source": "NYT"
-    },
-    {
-      "title": "Cuba Libre?",
-      "link": "https://www.nytimes.com/2026/12/29/briefing/justifying-cuba-attacks.html",
-      "pubDate": "2026-12-29T11:35:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29themorning-nl-CUBA-01-tkqp/29themorning-nl-CUBA-01-tkqp-mediumSquareAt3X-v6.jpg",
-      "author": "Evan Gorelick",
-      "excerpt": "We’re taking a closer look at the attacks on Cuba.",
+      "title": "New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay",
+      "link": "https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html",
+      "pubDate": "2026-12-29T13:58:49.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/nyregion/03met-new-laws-zbml/00met-new-laws-zbml-mediumSquareAt3X.jpg",
+      "author": "Benjamin Oreskes",
+      "excerpt": "New York State is regulating A.I. developers, setting rules to protect children who use chatbots and social media, and limiting lawmakers’ outside income.",
       "source": "NYT"
     },
     {
