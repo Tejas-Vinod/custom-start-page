@@ -1,6 +1,15 @@
 {
   "spaceNews": [
     {
+      "title": "Top 5 of 2026: Commercial Deep Space",
+      "link": "https://payloadspace.com/top-5-of-2026-commercial-deep-space/",
+      "pubDate": "2026-12-30T13:30:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/09/2_FermiExplorer_HeroShot_06-200x200.png",
+      "author": "Victoria Woodburn",
+      "excerpt": "This year, several commercial-space players, including rocket builders and satellite manufacturers, decided to try their hands at planetary-science missions. The post Top 5 of 2026: Commercial Deep Space appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
       "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
       "pubDate": "2026-12-30T05:05:00.000Z",
@@ -247,7 +256,7 @@
       "title": "A long-standing myth about giant planets may finally be proved wrong",
       "link": "https://www.newscientist.com/article/2605657-a-long-standing-myth-about-giant-planets-may-finally-be-proved-wrong/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
       "pubDate": "2026-12-23T12:00:00.000Z",
-      "image": null,
+      "image": "https://www.newscientist.com/wp-content/uploads/2025/06/16102049/launchpad_2025_ed_newsletter_landingtiles_2400px4.jpg?w=600&amp;h=450&amp;crop=1",
       "author": "Leah Crane",
       "excerpt": "It has long been thought that as giant planets form, they may make it difficult or impossible for smaller worlds to grow in the same planetary system – but it seems the opposite is true",
       "source": "New Scientist"
@@ -368,15 +377,6 @@
       "author": "Alison Klesman",
       "excerpt": "Friday, December 18The Moon passes 7° north of Saturn at 5 A.M. EST. You can catch them together in the early evening sky, high in the south, with the Moon in central Pisces and naked-eye Saturn to its lower right, just over the celestial border in Cetus. Later tonight, look east for the sky’s brightestContinue reading",
       "source": "Astronomy Magazine"
-    },
-    {
-      "title": "NASA Shares Details of its Moon Base Buildout Plan",
-      "link": "https://payloadspace.com/nasa-shares-details-of-its-moon-base-buildout-plan/",
-      "pubDate": "2026-12-18T01:29:56.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/in-situ-resrouce-utilization-region-200x200.jpeg",
-      "author": "Douglas Gorman",
-      "excerpt": "NASA outlined more details on Artemis, the Moon Base, and Mars missions— highlighting gaps in the tech and data needed to reach those goals. The post NASA Shares Details of its Moon Base Buildout Plan appeared first on Payload.",
-      "source": "Payload"
     },
     {
       "title": "Japan’s moon lander has found a rock from the lunar mantle for the first time",
@@ -833,129 +833,147 @@
   ],
   "nytNews": [
     {
-      "title": "Peace in the Middle East Is Not a Zero-Sum Game",
-      "link": "https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html",
-      "pubDate": "2026-12-30T06:00:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30ross-zvht/30ross-zvht-mediumSquareAt3X.jpg",
-      "author": "Dennis B. Ross",
-      "excerpt": "Any real progress toward peace in the Middle East will come only when Israeli and Palestinian leaders compromise to meet both parties’ legitimate needs.",
+      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "pubDate": "2026-12-30T15:52:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
+      "author": "Kim Barker and Oleksandra Mykolyshyn",
+      "excerpt": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+      "source": "NYT"
+    },
+    {
+      "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+      "link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+      "pubDate": "2026-12-30T15:48:14.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-mediumSquareAt3X.jpg",
+      "author": "Michael S. Schmidt, Adam Goldman and Julian E. Barnes",
+      "excerpt": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
+      "source": "NYT"
+    },
+    {
+      "title": "California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day",
+      "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+      "pubDate": "2026-12-30T15:31:37.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
+      "author": "Nazaneen Ghaffar",
+      "excerpt": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "pubDate": "2026-12-30T15:27:25.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
+      "author": "Grace Kay and Cory Weinberg",
+      "excerpt": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+      "source": "NYT"
+    },
+    {
+      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
+      "link": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
+      "pubDate": "2026-12-30T14:56:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/08/27/multimedia/00biz-snap-settlement-hfo-cmhl/00biz-snap-settlement-hfo-cmhl-mediumSquareAt3X.jpg",
+      "author": "Emmy Martin and Cecilia Kang",
+      "excerpt": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
+      "source": "NYT"
+    },
+    {
+      "title": "The A.I. Risks Are Real. America Can Act Even if Trump Won’t.",
+      "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
+      "pubDate": "2026-12-30T14:22:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
+      "author": "The Editorial Board",
+      "excerpt": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
+      "source": "NYT"
+    },
+    {
+      "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
+      "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
+      "pubDate": "2026-12-30T13:54:41.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-dsa-cuba-01-zwft/30pol-dsa-cuba-01-zwft-mediumSquareAt3X.jpg",
+      "author": "Tim Balk",
+      "excerpt": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
       "source": "NYT"
     },
     {
       "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
       "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-      "pubDate": "2026-12-30T05:01:05.000Z",
+      "pubDate": "2026-12-30T13:33:52.000Z",
       "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
       "author": "Maria Abi-Habib",
       "excerpt": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
       "source": "NYT"
     },
     {
-      "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
-      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-      "pubDate": "2026-12-30T01:13:03.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-mediumSquareAt3X.jpg",
-      "author": "Anton Troianovski and Edward Wong",
-      "excerpt": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+      "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
+      "pubDate": "2026-12-30T12:55:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/int-portugal-drugs-promo/int-portugal-drugs-hzlb-mediumSquareAt3X.jpg",
+      "author": "Azam Ahmed and Tara Todras-Whitehill",
+      "excerpt": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
       "source": "NYT"
     },
     {
-      "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
-      "link": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
-      "pubDate": "2026-12-30T00:21:26.000Z",
-      "image": null,
-      "author": "Brooks Barnes",
-      "excerpt": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
+      "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
+      "pubDate": "2026-12-30T12:31:35.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X.jpg",
+      "author": "Mark Landler",
+      "excerpt": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
       "source": "NYT"
     },
     {
-      "title": "A Houseboat Floated into Logan Airport in Boston",
-      "link": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
-      "pubDate": "2026-12-30T00:14:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-houseboat-lbct/29nat-houseboat-lbct-mediumSquareAt3X.jpg",
-      "author": "Mark Arsenault",
-      "excerpt": "A houseboat is lodged near the runways at Boston Logan after floating in on high waters during an intense storm this week.",
+      "title": "The Year in Photos",
+      "link": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
+      "pubDate": "2026-12-30T12:11:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/xxthemorning-year-in-photos-TOP-pbgw/xxthemorning-year-in-photos-TOP-pbgw-mediumSquareAt3X.jpg",
+      "author": "Evan Gorelick and Brent Lewis",
+      "excerpt": "We look back on some of the best images captured by Times photojournalists.",
       "source": "NYT"
     },
     {
-      "title": "Xi Jinping Is Creating a Succession Crisis for China",
-      "link": "https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html",
-      "pubDate": "2026-12-30T00:00:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-mediumSquareAt3X-v2.jpg",
-      "author": "Julian Gewirtz",
-      "excerpt": "The Chinese leader’s relentless purges might make China ungovernable.",
+      "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+      "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+      "pubDate": "2026-12-30T11:00:23.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
+      "author": "Ben Rhodes",
+      "excerpt": "The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.",
       "source": "NYT"
     },
     {
-      "title": "The Pope Got a Surprise Present: A Puppy",
-      "link": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
-      "pubDate": "2026-12-29T22:46:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29xp-vatican-dog-ltwv/29xp-vatican-dog-ltwv-mediumSquareAt3X.jpg",
-      "author": "Amanda Holpuch and Elisabetta Povoledo",
-      "excerpt": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
+      "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
+      "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+      "pubDate": "2026-12-30T10:18:27.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/business/30biz-jensen-alice-fall-lead/30biz-jensen-alice-fall-lead-mediumSquareAt3X.jpg",
+      "author": "Paul Mozur, Tripp Mickle, Ana Swanson, Jonathan Swan, Maggie Haberman, Sui-Lee Wee and Julian E. Barnes",
+      "excerpt": "Investigators closed in on the Megaspeed executive Alice Huang, with whom Nvidia’s chief was having an affair, setting a spectacular fallout into motion.",
       "source": "NYT"
     },
     {
-      "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-      "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-      "pubDate": "2026-12-29T22:24:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/00SCI-META-AI-01-vlph/00SCI-META-AI-01-vlph-mediumSquareAt3X.jpg",
-      "author": "Cade Metz",
-      "excerpt": "In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders that artificial intelligence would replace them all.",
+      "title": "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
+      "link": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
+      "pubDate": "2026-12-30T10:01:53.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-hamilton-tmlc/30dc-hamilton-tmlc-mediumSquareAt3X.jpg",
+      "author": "Catie Edmondson",
+      "excerpt": "The Kansas Democrat and megachurch pastor elected to represent his conservative state is among the fresh faces bringing a new perspective to Capitol Hill.",
       "source": "NYT"
     },
     {
-      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-      "pubDate": "2026-12-29T21:30:47.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-      "author": "Paul Mozur, Sui-Lee Wee, Tripp Mickle, Ana Swanson and Xinyun Wu",
-      "excerpt": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+      "title": "What Just Happened? Wrapping Up a Pivotal Election Year.",
+      "link": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
+      "pubDate": "2026-12-30T10:01:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-12-15-elections-wrapped-index/2026-12-15-elections-wrapped-index-mediumSquareAt3X-v17.png",
+      "author": "Caroline Soler, Ruth Igielnik and Christine Zhang",
+      "excerpt": "As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.",
       "source": "NYT"
     },
     {
-      "title": "Corey Lewandowski Got D.H.S. Badges Through an Unusual ‘High Priority’ Request",
-      "link": "https://www.nytimes.com/2026/12/29/us/politics/corey-lewandowski-dhs-badge.html",
-      "pubDate": "2026-12-29T20:28:26.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24dc-corey-lbjw/24dc-corey-lbjw-mediumSquareAt3X.jpg",
-      "author": "Tyler Pager and Hamed Aleaziz",
-      "excerpt": "Mr. Lewandowski, who served as acting chief of staff to the homeland security secretary, later flashed a federal law enforcement credential after leaving government. Former officials said such badges had not been offered to D.H.S. secretaries or their staff in the past.",
-      "source": "NYT"
-    },
-    {
-      "title": "Portland Names a New Villain in Its Drug Crisis: Recycling",
-      "link": "https://www.nytimes.com/2026/12/29/us/politics/portland-recycling-drugs-crime.html",
-      "pubDate": "2026-12-29T20:23:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-portland-recycling-1-ptgh/29nat-portland-recycling-1-ptgh-mediumSquareAt3X.jpg",
-      "author": "Anna Griffin",
-      "excerpt": "Portland, Ore., no stranger to urban ills started by good intentions, is now confronting the blight that seems to follow a 50-year-old program that offers cash for recyclables.",
-      "source": "NYT"
-    },
-    {
-      "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
-      "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
-      "pubDate": "2026-12-29T13:35:23.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
-      "author": "The New York Times",
-      "excerpt": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
-      "source": "NYT"
-    },
-    {
-      "title": "6 Ways Newsom Led California That Could Shape a Presidential Campaign",
-      "link": "https://www.nytimes.com/2026/12/29/us/newsom-california-president-campaign.html",
-      "pubDate": "2026-12-29T10:00:28.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/00nat-newsom-legacy-zqlw/00nat-newsom-legacy-zqlw-mediumSquareAt3X.jpg",
-      "author": "Laurel Rosenhall",
-      "excerpt": "From the death penalty to health care to homelessness, Gov. Gavin Newsom created a legacy that will help define him in future campaigns.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Best Longevity Advice of 2026",
-      "link": "https://www.nytimes.com/2026/12/29/well/best-longevity-advice-2026.html",
-      "pubDate": "2026-12-29T10:00:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/well/29WELL-LONGEVITY-ROUNDUP-image/29WELL-LONGEVITY-ROUNDUP-image-mediumSquareAt3X.jpg",
-      "author": "Dana G. Smith",
-      "excerpt": "These nine tips are backed by research and surprisingly simple.",
+      "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
+      "link": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html",
+      "pubDate": "2026-12-30T10:00:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-oz-vapes-cbql/00int-oz-vapes-cbql-mediumSquareAt3X.jpg",
+      "author": "Victoria Kim and Matt Richtel",
+      "excerpt": "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.",
       "source": "NYT"
     }
   ]
