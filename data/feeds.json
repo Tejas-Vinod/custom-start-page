@@ -1,6 +1,24 @@
 {
   "spaceNews": [
     {
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "pubDate": "2026-12-30T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional ",
+      "source": "NASA"
+    },
+    {
+      "title": "Counting Down to 2027: Two",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "pubDate": "2026-12-30T05:00:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&#038;h=1600&#038;fit=clip",
+      "author": "",
+      "excerpt": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "source": "NASA"
+    },
+    {
       "title": "Successful spacewalk complete; replacement coolant pump up and running",
       "link": "https://spaceflightnow.com/2026/12/29/successful-spacewalk-complete-replacement-coolant-pump-up-and-running/",
       "pubDate": "2026-12-29T22:00:53.000Z",
@@ -28,12 +46,12 @@
       "source": "NASA"
     },
     {
-      "title": "Live coverage: SpaceX Falcon 9 to launch data satellite for U.S. Space Force",
+      "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
       "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
       "pubDate": "2026-12-29T17:56:06.000Z",
-      "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261106-F9-File-Feature-Image.jpg",
+      "image": "https://spaceflightnow.com/wp-content/uploads/2026/12/20261229_USSF_494_Vertical.jpg",
       "author": "Will Robinson-Smith",
-      "excerpt": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 5:28 p.m. PST (8:28 p.m. EST / 0128 UTC).",
+      "excerpt": "The USSF-494 mission will carry satellites supporting the U.S. Space Force’s Space Data Network (SDN) Backbone constellation. Liftoff from pad 4E at Vandenberg Space Force Base is delayed to no earlier than Jan. 3, 2027.",
       "source": "Spaceflight Now"
     },
     {
@@ -145,15 +163,6 @@
       "source": "NASA"
     },
     {
-      "title": "Counting Down to 2027: Four",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-      "pubDate": "2026-12-28T05:01:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--four/countdownfour_oli2_20260925.jpg?w=1440&#038;h=1600&#038;fit=clip",
-      "author": "",
-      "excerpt": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-      "source": "NASA"
-    },
-    {
       "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
       "link": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/",
       "pubDate": "2026-12-27T21:16:14.000Z",
@@ -170,15 +179,6 @@
       "author": "Spaceflight Now",
       "excerpt": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
       "source": "Spaceflight Now"
-    },
-    {
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "pubDate": "2026-12-27T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/Geminids26_Luo_2880.jpg?w=2880&#038;h=3840&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional a",
-      "source": "NASA"
     },
     {
       "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
@@ -833,6 +833,42 @@
   ],
   "nytNews": [
     {
+      "title": "Peace in the Middle East Is Not a Zero-Sum Game",
+      "link": "https://www.nytimes.com/2026/12/30/opinion/middle-east-gaza-peace-israel.html",
+      "pubDate": "2026-12-30T06:00:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30ross-zvht/30ross-zvht-mediumSquareAt3X.jpg",
+      "author": "Dennis B. Ross",
+      "excerpt": "Any real progress toward peace in the Middle East will come only when Israeli and Palestinian leaders compromise to meet both parties’ legitimate needs.",
+      "source": "NYT"
+    },
+    {
+      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
+      "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
+      "pubDate": "2026-12-30T05:01:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
+      "author": "Maria Abi-Habib",
+      "excerpt": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
+      "source": "NYT"
+    },
+    {
+      "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
+      "pubDate": "2026-12-30T01:13:03.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29dc-cuba-russia-china-mfzk/29dc-cuba-russia-china-mfzk-mediumSquareAt3X.jpg",
+      "author": "Anton Troianovski and Edward Wong",
+      "excerpt": "The president’s desire to bond with Vladimir Putin and Xi Jinping makes for a whiplashing foreign policy, raising risks.",
+      "source": "NYT"
+    },
+    {
+      "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+      "link": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+      "pubDate": "2026-12-30T00:21:26.000Z",
+      "image": null,
+      "author": "Brooks Barnes",
+      "excerpt": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
+      "source": "NYT"
+    },
+    {
       "title": "A Houseboat Floated into Logan Airport in Boston",
       "link": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
       "pubDate": "2026-12-30T00:14:57.000Z",
@@ -844,28 +880,10 @@
     {
       "title": "Xi Jinping Is Creating a Succession Crisis for China",
       "link": "https://www.nytimes.com/2026/12/29/opinion/china-purges-xi-jinping.html",
-      "pubDate": "2026-12-30T00:00:04.000Z",
+      "pubDate": "2026-12-30T00:00:05.000Z",
       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30gewirtz-pfqk/30gewirtz-pfqk-mediumSquareAt3X-v2.jpg",
       "author": "Julian Gewirtz",
       "excerpt": "The Chinese leader’s relentless purges might make China ungovernable.",
-      "source": "NYT"
-    },
-    {
-      "title": "Attacking Cuba Was a Serious Mistake",
-      "link": "https://www.nytimes.com/video/opinion/100000011370130/attacking-cuba-was-a-serious-mistake.html",
-      "pubDate": "2026-12-29T22:58:32.000Z",
-      "image": null,
-      "author": "Nicholas Kristof",
-      "excerpt": "”Sometimes it’s better to let problems lie than to drop bombs on them,” the columnist Nick Kristof argues in this video, in which he says the Trump administration’s choice to attack Cuba was a serious mistake.",
-      "source": "NYT"
-    },
-    {
-      "title": "U.S. Public Grapples With Trump’s Latest Military Action in Cuba",
-      "link": "https://www.nytimes.com/2026/12/29/us/politics/cuba-us-attack-war-reactions.html",
-      "pubDate": "2026-12-29T22:49:36.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-americans-voices-2-tmgw/29nat-americans-voices-2-tmgw-mediumSquareAt3X.jpg",
-      "author": "Jack Healy, Campbell Robertson and Anna Griffin",
-      "excerpt": "President Trump still has support for his military ventures, but many Americans are growing distrustful of the lengthening list of countries the administration has struck in the last two years.",
       "source": "NYT"
     },
     {
@@ -878,15 +896,6 @@
       "source": "NYT"
     },
     {
-      "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
-      "link": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html",
-      "pubDate": "2026-12-29T22:32:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-cong1-pjth/29int-cuba-live-cong1-pjth-mediumSquareAt3X.jpg",
-      "author": "Michael Gold",
-      "excerpt": "Democrats who had already planned to push through a measure to end the war with Iran said they would also put forward a resolution to shut down military action in Cuba.",
-      "source": "NYT"
-    },
-    {
       "title": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
       "link": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
       "pubDate": "2026-12-29T22:24:29.000Z",
@@ -896,21 +905,12 @@
       "source": "NYT"
     },
     {
-      "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-      "link": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-      "pubDate": "2026-12-29T21:31:26.000Z",
-      "image": null,
-      "author": "Cecilia Kang",
-      "excerpt": "In the first major hearing before the new Democratic-led House, lawmakers are set to grill tech executives in February as anxiety mounts over their technology.",
-      "source": "NYT"
-    },
-    {
-      "title": "The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?",
-      "link": "https://www.nytimes.com/2026/12/29/nyregion/mamdani-nyc-minimum-wage-increase.html",
-      "pubDate": "2026-12-29T20:35:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00met-minimum-wage-01-hqtw/00met-minimum-wage-01-hqtw-mediumSquareAt3X.jpg",
-      "author": "Emma G. Fitzsimmons",
-      "excerpt": "Mayor Zohran Mamdani wants to work with state lawmakers to raise New York City’s minimum wage. His progressive allies are frustrated that a scheduled increase was paused.",
+      "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
+      "link": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
+      "pubDate": "2026-12-29T21:30:47.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
+      "author": "Paul Mozur, Sui-Lee Wee, Tripp Mickle, Ana Swanson and Xinyun Wu",
+      "excerpt": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
       "source": "NYT"
     },
     {
@@ -932,48 +932,12 @@
       "source": "NYT"
     },
     {
-      "title": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
-      "link": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
-      "pubDate": "2026-12-29T20:01:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/29insider-cuba-facts-image/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
-      "author": "Chloe W. Shakin",
-      "excerpt": "Our reporters and visual investigations journalists are drawing on sources, photos, satellite imagery and other information to shed new light on the U.S. strikes in Cuba.",
-      "source": "NYT"
-    },
-    {
-      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
-      "link": "https://www.nytimes.com/2026/12/29/world/europe/finland-russia-missile-putin-apology.html",
-      "pubDate": "2026-12-29T19:39:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-findland-russia-01-gvtc/29int-findland-russia-01-gvtc-mediumSquareAt3X.jpg",
-      "author": "Ivan Nechepurenko, Polina Ivanova and Johanna Lemola",
-      "excerpt": "A downed missile and a rare apology from President Vladimir V. Putin of Russia have unsettled Finland at a time when Europe is already on edge.",
-      "source": "NYT"
-    },
-    {
-      "title": "Human Mentorship Brought Her to Math. What Will A.I. Mean for Her Future?",
-      "link": "https://www.nytimes.com/2026/12/29/science/ai-mentorship-math-future.html",
-      "pubDate": "2026-12-29T15:00:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/Birman-Folo-01-stillpromo/Birman-Folo-01-stillpromo-mediumSquareAt3X.jpg",
-      "author": "Gregory Barber",
-      "excerpt": "Her note to a 92-year-old neighbor led to a remarkable partnership — and a career ambition in mathematics. But no one knows what will become of the field.",
-      "source": "NYT"
-    },
-    {
-      "title": "New Year, New Laws: From A.I. Safety to Caps on Legislators’ Pay",
-      "link": "https://www.nytimes.com/2026/12/29/nyregion/new-york-laws-2027-ai-health-insurance.html",
-      "pubDate": "2026-12-29T13:58:49.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/03/nyregion/03met-new-laws-zbml/00met-new-laws-zbml-mediumSquareAt3X.jpg",
-      "author": "Benjamin Oreskes",
-      "excerpt": "New York State is regulating A.I. developers, setting rules to protect children who use chatbots and social media, and limiting lawmakers’ outside income.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
-      "link": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html",
-      "pubDate": "2026-12-29T10:01:46.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/23/multimedia/00int-crimea-1-tkzg/00int-crimea-1-tkzg-mediumSquareAt3X-v2.jpg",
-      "author": "Polina Ivanova",
-      "excerpt": "As Russia pummels Ukraine, Kyiv has fought back by striking transport links to the occupied Crimean Peninsula, destabilizing its residents.",
+      "title": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
+      "link": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+      "pubDate": "2026-12-29T13:35:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/climate/29cli-hope-new/29cli-hope-new-mediumSquareAt3X.jpg",
+      "author": "The New York Times",
+      "excerpt": "Global temperatures kept rising, but so did electric vehicle sales, and an endangered antelope made a big comeback.",
       "source": "NYT"
     },
     {
@@ -992,15 +956,6 @@
       "image": "https://static01.nyt.com/images/2026/12/29/well/29WELL-LONGEVITY-ROUNDUP-image/29WELL-LONGEVITY-ROUNDUP-image-mediumSquareAt3X.jpg",
       "author": "Dana G. Smith",
       "excerpt": "These nine tips are backed by research and surprisingly simple.",
-      "source": "NYT"
-    },
-    {
-      "title": "The 92-Year-Old Mathematician and the Teenage Apprentice",
-      "link": "https://www.nytimes.com/2026/09/06/science/92-year-old-mathematician-apprentice.html",
-      "pubDate": "2026-09-06T10:36:31.000Z",
-      "image": "https://static01.nyt.com/images/2026/09/06/multimedia/06SCI-MATH-APPRENTICE-stillpromo-hcbg/06SCI-MATH-APPRENTICE-stillpromo-hcbg-mediumSquareAt3X.jpg",
-      "author": "Gregory Barber",
-      "excerpt": "Joan Birman thought her major discoveries were behind her. Then came an email from a young neighbor — a girl who knew little but wanted to learn.",
       "source": "NYT"
     }
   ]
