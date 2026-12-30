@@ -1,6 +1,42 @@
 {
   "spaceNews": [
     {
+      "title": "2026 NASA Engineering & Safety Center Honor Awards",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
+      "pubDate": "2026-12-30T20:20:27.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/group-lrc-2026-ocio-p-03825.jpg?w=2048",
+      "author": "Alexandra Walker",
+      "excerpt": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making. Susana P. Douglas In recognition of visionary leadership advancing NESC commercial parts assessments and recommenda",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained ",
+      "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
+      "pubDate": "2026-12-30T19:21:39.000Z",
+      "image": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&amp;h=1280&amp;fit=clip&amp;crop=faces%2Cfocalpoint",
+      "author": "Antonia Jaramillo",
+      "excerpt": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space",
+      "source": "NASA"
+    },
+    {
+      "title": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
+      "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
+      "pubDate": "2026-12-30T19:07:59.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/tb-26-11-table.png?w=490",
+      "author": "Alexandra Walker",
+      "excerpt": "For more information, contact Kamili J. Shaw, Langley Research Center, kamili.j.shaw@nasa.gov. Download PDF here Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric ",
+      "source": "NASA"
+    },
+    {
+      "title": "Snowy Chicago",
+      "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "pubDate": "2026-12-30T16:33:12.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=2048",
+      "author": "HQ Web Team",
+      "excerpt": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station a",
+      "source": "NASA"
+    },
+    {
       "title": "Top 5 of 2026: Commercial Deep Space",
       "link": "https://payloadspace.com/top-5-of-2026-commercial-deep-space/",
       "pubDate": "2026-12-30T13:30:00.000Z",
@@ -118,33 +154,6 @@
       "source": "NASA"
     },
     {
-      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration ",
-      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
-      "pubDate": "2026-12-28T20:58:44.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/hua5pxixmaarj-g.jpg?w=2048",
-      "author": "Elizabeth Shaw",
-      "excerpt": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to the 1967 Outer Space Treaty also have signed the Artemis Accords",
-      "source": "NASA"
-    },
-    {
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "pubDate": "2026-12-28T15:25:51.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/csda/images/image%20(9).png?w=1800&#038;h=1030&#038;fit=clip",
-      "author": "",
-      "excerpt": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-      "source": "NASA"
-    },
-    {
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "pubDate": "2026-12-28T15:13:01.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/55716231374-e720c2fe31-o.jpg?w=2016",
-      "author": "HQ Web Team",
-      "excerpt": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA’s James Webb Space Telescope. This region likely began its star-formation journey 8 million years ago, when two shells of hydrogen gas crashed into one another. The first stars here began to shine 4 or 5 million […]",
-      "source": "NASA"
-    },
-    {
       "title": "Top 5 of 2026: Nuclear",
       "link": "https://payloadspace.com/top-5-of-2026-nuclear/",
       "pubDate": "2026-12-28T13:30:00.000Z",
@@ -161,15 +170,6 @@
       "author": "Astronomy Staff",
       "excerpt": "The February 2027 issue of Astronomy is our second digital-only issue, with all the content you expect in formats for all devices — now available as a seamless, single-page experience. The issue is now live for all subscribers. Here’s how to read it. February 2027 Digital Issue → The digital magazine: start here You ca",
       "source": "Astronomy Magazine"
-    },
-    {
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "pubDate": "2026-12-28T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/MoonHalo_Mckean_5612.jpg?w=1280&#038;h=1182&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional ",
-      "source": "NASA"
     },
     {
       "title": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
@@ -833,93 +833,120 @@
   ],
   "nytNews": [
     {
-      "title": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-      "pubDate": "2026-12-30T15:52:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-strikes-01-khgb/30int-ukraine-strikes-01-khgb-mediumSquareAt3X.jpg",
-      "author": "Kim Barker and Oleksandra Mykolyshyn",
-      "excerpt": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+      "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
+      "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
+      "pubDate": "2026-12-30T21:11:36.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
+      "author": "Ben Rhodes",
+      "excerpt": "The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.",
       "source": "NYT"
     },
     {
       "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
       "link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
-      "pubDate": "2026-12-30T15:48:14.000Z",
+      "pubDate": "2026-12-30T20:58:41.000Z",
       "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-mediumSquareAt3X.jpg",
       "author": "Michael S. Schmidt, Adam Goldman and Julian E. Barnes",
       "excerpt": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
       "source": "NYT"
     },
     {
-      "title": "California Storm Threatens Heavy Rain and Significant Flooding Through New Year’s Day",
-      "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
-      "pubDate": "2026-12-30T15:31:37.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
-      "author": "Nazaneen Ghaffar",
-      "excerpt": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "pubDate": "2026-12-30T15:27:25.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
-      "author": "Grace Kay and Cory Weinberg",
-      "excerpt": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
-      "source": "NYT"
-    },
-    {
-      "title": "Snap Will Pay $350 Million and Change Snapchat App Over Social Media Addiction Claims",
-      "link": "https://www.nytimes.com/2026/12/30/technology/snapchat-child-safety-claims-penalties.html",
-      "pubDate": "2026-12-30T14:56:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/08/27/multimedia/00biz-snap-settlement-hfo-cmhl/00biz-snap-settlement-hfo-cmhl-mediumSquareAt3X.jpg",
-      "author": "Emmy Martin and Cecilia Kang",
-      "excerpt": "The company said it would introduce limits on how much time teens could spend on Snapchat as it seeks to fend off more lawsuits.",
-      "source": "NYT"
-    },
-    {
-      "title": "The A.I. Risks Are Real. America Can Act Even if Trump Won’t.",
+      "title": "We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.",
       "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
-      "pubDate": "2026-12-30T14:22:20.000Z",
+      "pubDate": "2026-12-30T20:55:04.000Z",
       "image": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
       "author": "The Editorial Board",
       "excerpt": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
       "source": "NYT"
     },
     {
+      "title": "12 Trend Predictions for Life in 2027",
+      "link": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
+      "pubDate": "2026-12-30T20:54:21.000Z",
+      "image": null,
+      "author": "the Styles Desk",
+      "excerpt": "What we’ll eat, wear and worry about next year.",
+      "source": "NYT"
+    },
+    {
+      "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
+      "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
+      "pubDate": "2026-12-30T20:10:28.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
+      "author": "Nazaneen Ghaffar and Shawn Hubler",
+      "excerpt": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow.",
+      "source": "NYT"
+    },
+    {
+      "title": "FlyDubai Pilot Faces Trial on Terrorism Charges for Attack in Flight to Tel Aviv",
+      "link": "https://www.nytimes.com/2026/12/30/world/middleeast/flydubai-pilot-israel-terrorism-charges.html",
+      "pubDate": "2026-12-30T20:05:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-uae-flydubai-hlmf/30int-uae-flydubai-hlmf-mediumSquareAt3X.jpg",
+      "author": "Ephrat Livni",
+      "excerpt": "The co-pilot who attacked the captain in the cockpit was inspired by Al Qaeda to try to hijack the plane, the Emirati authorities say.",
+      "source": "NYT"
+    },
+    {
+      "title": "Turkey, Seeking U.S. Stealth Jets, Says It Rid Itself of Russian Missiles",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/turkey-russia-missiles-f-35.html",
+      "pubDate": "2026-12-30T19:59:42.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-turkey-s400-1-mzkv/30int-turkey-s400-1-mzkv-mediumSquareAt3X.jpg",
+      "author": "Safak Timur",
+      "excerpt": "The Turkish government has long coveted the American-made F-35 fighter, but was forbidden to acquire it while the Russian weapons were on its soil.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "pubDate": "2026-12-30T18:35:08.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
+      "author": "Grace Kay and Cory Weinberg",
+      "excerpt": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
+      "source": "NYT"
+    },
+    {
+      "title": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
+      "link": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
+      "pubDate": "2026-12-30T18:29:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00biz-pharma-factories--02-qlvz/00biz-pharma-factories--02-qlvz-mediumSquareAt3X.jpg",
+      "author": "Lydia DePillis",
+      "excerpt": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
+      "link": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
+      "pubDate": "2026-12-30T18:18:42.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-avalanche/30wea-avalanche-mediumSquareAt3X.jpg",
+      "author": "Erin McCann",
+      "excerpt": "Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.",
+      "source": "NYT"
+    },
+    {
+      "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
+      "link": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
+      "pubDate": "2026-12-30T17:27:28.000Z",
+      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00dc-scotus-speeches-top-tkqf/00dc-scotus-speeches-top-tkqf-mediumSquareAt3X.jpg",
+      "author": "Abbie VanSickle, Ann E. Marimow and Dylan Freedman",
+      "excerpt": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
+      "source": "NYT"
+    },
+    {
+      "title": "Searching for Meaning in a ‘Biological Age Test’",
+      "link": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
+      "pubDate": "2026-12-30T15:00:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/10/08/multimedia/00SCI-BIO-TEST-FOLO-stillpromo/00SCI-BIO-TEST-FOLO-stillpromo-mediumSquareAt3X.jpg",
+      "author": "Emily Baumgaertner Nunn",
+      "excerpt": "The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.",
+      "source": "NYT"
+    },
+    {
       "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
       "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
-      "pubDate": "2026-12-30T13:54:41.000Z",
+      "pubDate": "2026-12-30T13:54:42.000Z",
       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-dsa-cuba-01-zwft/30pol-dsa-cuba-01-zwft-mediumSquareAt3X.jpg",
       "author": "Tim Balk",
       "excerpt": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-      "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
-      "pubDate": "2026-12-30T13:33:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-military-03-mtcw/29int-cuba-military-03-mtcw-mediumSquareAt3X.jpg",
-      "author": "Maria Abi-Habib",
-      "excerpt": "The Cubans used to send troops across the globe to challenge the U.S. Now, one veteran intelligence officer said, “their boats don’t float, their planes don’t fly.”",
-      "source": "NYT"
-    },
-    {
-      "title": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
-      "pubDate": "2026-12-30T12:55:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/17/multimedia/int-portugal-drugs-promo/int-portugal-drugs-hzlb-mediumSquareAt3X.jpg",
-      "author": "Azam Ahmed and Tara Todras-Whitehill",
-      "excerpt": "Portugal pioneered a novel approach to addiction, showing that decriminalization can work better than prosecution. Could it still work in the age of synthetics?",
-      "source": "NYT"
-    },
-    {
-      "title": "How a Far-Right President in France Would Deliver a New Kind of Shock to Europe",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-      "pubDate": "2026-12-30T12:31:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-france-europe-01-cvfm/30int-france-europe-01-cvfm-mediumSquareAt3X.jpg",
-      "author": "Mark Landler",
-      "excerpt": "A win for Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
       "source": "NYT"
     },
     {
@@ -932,15 +959,6 @@
       "source": "NYT"
     },
     {
-      "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
-      "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
-      "pubDate": "2026-12-30T11:00:23.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
-      "author": "Ben Rhodes",
-      "excerpt": "The president has taken custody of a very American impulse to treat Iran and Cuba as permanent enemies, launching wars to settle some of Washington’s oldest scores.",
-      "source": "NYT"
-    },
-    {
       "title": "A Spy Warning, Trump’s Silence and the Undoing of Nvidia CEO Jensen Huang",
       "link": "https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
       "pubDate": "2026-12-30T10:18:27.000Z",
@@ -950,30 +968,21 @@
       "source": "NYT"
     },
     {
-      "title": "After Senate Win, Adam Hamilton Prepares for Swearing-In and Says He Aims to Unite Americans",
-      "link": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
-      "pubDate": "2026-12-30T10:01:53.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-hamilton-tmlc/30dc-hamilton-tmlc-mediumSquareAt3X.jpg",
-      "author": "Catie Edmondson",
-      "excerpt": "The Kansas Democrat and megachurch pastor elected to represent his conservative state is among the fresh faces bringing a new perspective to Capitol Hill.",
+      "title": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
+      "link": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html",
+      "pubDate": "2026-12-29T22:04:05.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-young-cubans-1-lgqk/29nat-young-cubans-1-lgqk-mediumSquareAt3X.jpg",
+      "author": "Ernesto Londoño, Christina Morales and David Ovalle",
+      "excerpt": "Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.",
       "source": "NYT"
     },
     {
-      "title": "What Just Happened? Wrapping Up a Pivotal Election Year.",
-      "link": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
-      "pubDate": "2026-12-30T10:01:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-12-15-elections-wrapped-index/2026-12-15-elections-wrapped-index-mediumSquareAt3X-v17.png",
-      "author": "Caroline Soler, Ruth Igielnik and Christine Zhang",
-      "excerpt": "As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.",
-      "source": "NYT"
-    },
-    {
-      "title": "How Dealers Hooked Australians on Opioids With Vapes as a Trojan Horse",
-      "link": "https://www.nytimes.com/2026/12/30/world/australia/sydney-opioid-marijuana-drug.html",
-      "pubDate": "2026-12-30T10:00:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00int-oz-vapes-cbql/00int-oz-vapes-cbql-mediumSquareAt3X.jpg",
-      "author": "Victoria Kim and Matt Richtel",
-      "excerpt": "In Sydney, an outbreak of tainted vape “juice,” sold as THC liquid, showed how easily the modern drug supply can be manipulated.",
+      "title": "What Can a Biological Age Test Actually Tell You?",
+      "link": "https://www.nytimes.com/2026/10/15/well/biological-age-tests.html",
+      "pubDate": "2026-10-15T09:00:26.000Z",
+      "image": null,
+      "author": "Dana G. Smith",
+      "excerpt": "Experts weigh in on the tests’ current accuracy and usefulness.",
       "source": "NYT"
     }
   ]
