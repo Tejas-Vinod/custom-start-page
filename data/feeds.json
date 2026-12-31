@@ -1,6 +1,24 @@
 {
   "spaceNews": [
     {
+      "title": "APOD: 2026 December 31 – A Year of Launches",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
+      "pubDate": "2026-12-31T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/LaunchpadWrapped-Orlando-StevenMadow.jpg?w=2000&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professiona",
+      "source": "NASA"
+    },
+    {
+      "title": "Counting Down to 2027: One",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+      "pubDate": "2026-12-31T05:00:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--one/countdownone_oli_20240907.jpg?w=1440&#038;h=1600&#038;fit=clip",
+      "author": "",
+      "excerpt": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
+      "source": "NASA"
+    },
+    {
       "title": "2026 NASA Engineering & Safety Center Honor Awards",
       "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
       "pubDate": "2026-12-30T20:20:27.000Z",
@@ -134,24 +152,6 @@
       "author": "Victoria Woodburn",
       "excerpt": "The launch crunch and orbital data centers may have hogged the space spotlight this year, but satcom had a big 2026 of its own. The post Top 5 of 2026: Satcom appeared first on Payload.",
       "source": "Payload"
-    },
-    {
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "pubDate": "2026-12-29T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/uranus.jpg?w=1280&#038;h=925&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professio",
-      "source": "NASA"
-    },
-    {
-      "title": "Counting Down to 2027: Three",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-      "pubDate": "2026-12-29T05:00:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--three/countdown_three_oli_20140906.jpg?w=1440&#038;h=1600&#038;fit=clip",
-      "author": "",
-      "excerpt": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
-      "source": "NASA"
     },
     {
       "title": "Top 5 of 2026: Nuclear",
@@ -833,12 +833,75 @@
   ],
   "nytNews": [
     {
-      "title": "Trump Weighing New Round of Major Strikes Against Iran",
+      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
+      "pubDate": "2026-12-31T10:23:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
+      "author": "Yeganeh Torbati and Sanam Mahoozi",
+      "excerpt": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Surprising Reason the World Escaped an Economic Crisis This Year",
+      "link": "https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.html",
+      "pubDate": "2026-12-31T06:37:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29brew-wzmb/29brew-wzmb-mediumSquareAt3X.jpg",
+      "author": "Gregory Brew",
+      "excerpt": "Resilience in the face of high oil prices was stretched to the limit, and ultimately held.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
+      "pubDate": "2026-12-31T06:15:14.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
+      "author": "Farnaz Fassihi",
+      "excerpt": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+      "source": "NYT"
+    },
+    {
+      "title": "Cuban Officials Say They Are Digging In for a Fight",
+      "link": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html",
+      "pubDate": "2026-12-31T05:01:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg",
+      "author": "Jack Nicas",
+      "excerpt": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
+      "source": "NYT"
+    },
+    {
+      "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
+      "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
+      "pubDate": "2026-12-31T05:01:11.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-quiet-american-01-pvwc/00int-quiet-american-01-pvwc-mediumSquareAt3X.jpg",
+      "author": "Damien Cave",
+      "excerpt": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
+      "source": "NYT"
+    },
+    {
+      "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+      "link": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
+      "pubDate": "2026-12-31T05:01:03.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+      "author": "Shawn Hubler",
+      "excerpt": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.",
+      "source": "NYT"
+    },
+    {
+      "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
+      "link": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
+      "pubDate": "2026-12-31T04:53:33.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/ST-GUCCI-APOLOGY-mkqt/ST-GUCCI-APOLOGY-mkqt-mediumSquareAt3X.jpg",
+      "author": "Vanessa Friedman and Jesse McKinley",
+      "excerpt": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Weighs New Round of Major Strikes Against Iran",
       "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-      "pubDate": "2026-12-31T02:16:17.000Z",
+      "pubDate": "2026-12-31T03:13:00.000Z",
       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-trump-iran-gkmh/30dc-trump-iran-gkmh-mediumSquareAt3X.jpg",
       "author": "David E. Sanger, Eric Schmitt and Ronen Bergman",
-      "excerpt": "Administration officials met to discuss options and the Israeli military was on high alert. President Trump has yet to make a final decision and the timing and scale of any attack remain unclear.",
+      "excerpt": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
       "source": "NYT"
     },
     {
@@ -860,21 +923,12 @@
       "source": "NYT"
     },
     {
-      "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
-      "link": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
-      "pubDate": "2026-12-31T00:01:04.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
-      "author": "Shawn Hubler",
-      "excerpt": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.",
-      "source": "NYT"
-    },
-    {
-      "title": "How a Reunion of Actors From ‘The Wire’ Led to a Social Media Firestorm",
-      "link": "https://www.nytimes.com/2026/12/30/nyregion/the-wire-cast-harlem-photo-shoot-police.html",
-      "pubDate": "2026-12-30T23:09:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/nyregion/30met-the-wire3/30met-the-wire3-mediumSquareAt3X.jpg",
-      "author": "Claire Fahy",
-      "excerpt": "Four members of the fourth season cast of the acclaimed HBO series staged a 20th anniversary photo shoot at a Harlem brownstone. Here’s what we know about what happened next.",
+      "title": "What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series",
+      "link": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html",
+      "pubDate": "2026-12-31T01:03:13.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/nyregion/30met-harrypotter-bar/30met-harrypotter-bar-mediumSquareAt3X.jpg",
+      "author": "Liam Stack and Rebecca Chao",
+      "excerpt": "Phoenix Bar in Manhattan was nearly empty when a bartender turned on HBO’s hit “Harry Potter” show at a customer’s request. Soon, the social media commenters were legion.",
       "source": "NYT"
     },
     {
@@ -914,15 +968,6 @@
       "source": "NYT"
     },
     {
-      "title": "We Can No Longer Ignore the Danger of A.I. This Is What We Need to Do in 2027.",
-      "link": "https://www.nytimes.com/2026/12/30/opinion/california-ai-regulation-assure-act.html",
-      "pubDate": "2026-12-30T20:55:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/opinion/30AIsafety-editorial/30AIsafety-editorial-mediumSquareAt3X.jpg",
-      "author": "The Editorial Board",
-      "excerpt": "What the country learns in California can lay the groundwork for the bipartisan congressional action that America and the world need.",
-      "source": "NYT"
-    },
-    {
       "title": "12 Trend Predictions for Life in 2027",
       "link": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
       "pubDate": "2026-12-30T20:54:21.000Z",
@@ -932,66 +977,12 @@
       "source": "NYT"
     },
     {
-      "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught",
-      "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-      "pubDate": "2026-12-30T18:35:08.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/11/multimedia/11biz-anthropic-xai-01-jwzq/11biz-anthropic-xai-01-jwzq-mediumSquareAt3X.jpg",
-      "author": "Grace Kay and Cory Weinberg",
-      "excerpt": "Engineers at Mr. Musk’s SpaceX covertly used Anthropic’s artificial intelligence models to train its Grok chatbot. Anthropic caught on, and access was cut off.",
-      "source": "NYT"
-    },
-    {
       "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
       "link": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
       "pubDate": "2026-12-30T18:18:42.000Z",
       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-avalanche/30wea-avalanche-mediumSquareAt3X.jpg",
       "author": "Erin McCann",
       "excerpt": "Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.",
-      "source": "NYT"
-    },
-    {
-      "title": "Supreme Court Justices Often Shielded From Increasingly Skeptical Public",
-      "link": "https://www.nytimes.com/2026/12/30/us/politics/supreme-court-public-appearances.html",
-      "pubDate": "2026-12-30T17:27:28.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/00dc-scotus-speeches-top-tkqf/00dc-scotus-speeches-top-tkqf-mediumSquareAt3X.jpg",
-      "author": "Abbie VanSickle, Ann E. Marimow and Dylan Freedman",
-      "excerpt": "A New York Times analysis found public appearances by the nine justices are highly choreographed, often limited to like-minded crowds and sometimes unannounced.",
-      "source": "NYT"
-    },
-    {
-      "title": "Searching for Meaning in a ‘Biological Age Test’",
-      "link": "https://www.nytimes.com/2026/12/30/science/biological-age-test-sisters.html",
-      "pubDate": "2026-12-30T15:00:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/10/08/multimedia/00SCI-BIO-TEST-FOLO-stillpromo/00SCI-BIO-TEST-FOLO-stillpromo-mediumSquareAt3X.jpg",
-      "author": "Emily Baumgaertner Nunn",
-      "excerpt": "The sisters took it together, after years of estrangement. Then one of them wondered if the results might shed light on another mystery about her health.",
-      "source": "NYT"
-    },
-    {
-      "title": "The D.S.A. Extols the Cuban Government, and Some Democrats Wince",
-      "link": "https://www.nytimes.com/2026/12/30/us/politics/dsa-cuban-government-statement.html",
-      "pubDate": "2026-12-30T13:54:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-dsa-cuba-01-zwft/30pol-dsa-cuba-01-zwft-mediumSquareAt3X.jpg",
-      "author": "Tim Balk",
-      "excerpt": "The Democratic Socialists of America said Cuba’s government was an “example” for the world. A Democratic congressman said the group was “absurdly naïve.”",
-      "source": "NYT"
-    },
-    {
-      "title": "Young Cuban Americans Have Mixed Feelings About the U.S. Attack",
-      "link": "https://www.nytimes.com/2026/12/29/us/young-cuban-americans-military-attack.html",
-      "pubDate": "2026-12-29T22:04:05.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29nat-young-cubans-1-lgqk/29nat-young-cubans-1-lgqk-mediumSquareAt3X.jpg",
-      "author": "Ernesto Londoño, Christina Morales and David Ovalle",
-      "excerpt": "Children of immigrants sometimes break with their parents on homeland politics. But many younger Cuban Americans share support for a hawkish approach.",
-      "source": "NYT"
-    },
-    {
-      "title": "What Can a Biological Age Test Actually Tell You?",
-      "link": "https://www.nytimes.com/2026/10/15/well/biological-age-tests.html",
-      "pubDate": "2026-10-15T09:00:26.000Z",
-      "image": null,
-      "author": "Dana G. Smith",
-      "excerpt": "Experts weigh in on the tests’ current accuracy and usefulness.",
       "source": "NYT"
     }
   ]
