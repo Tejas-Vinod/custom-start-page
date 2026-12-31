@@ -1,6 +1,51 @@
 {
   "spaceNews": [
     {
+      "title": "Space Force Year in Photos",
+      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4685011/space-force-year-in-photos/",
+      "pubDate": "2026-12-31T18:04:00.000Z",
+      "image": "https://media.defense.gov/2026/Dec/22/2004049826/700/700/0/260507-X-OF297-9009.JPG",
+      "author": "Pentagon News",
+      "excerpt": "The Space Force Year in Photos showcases the men and women of the U.S. Space Force participating in activities and operations necessary to develop and protect U.S. interests in space. The set highlights some of the memorable missions, achievements and events that helped shape the Space Force in 2026.",
+      "source": "Space Force"
+    },
+    {
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "pubDate": "2026-12-31T17:00:05.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&#038;h=2048&#038;fit=clip",
+      "author": "",
+      "excerpt": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke! Skywatching Highlights Transcript Venus shines near the crescent Moon before dawn, the first meteors of the new year, a su",
+      "source": "NASA"
+    },
+    {
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "pubDate": "2026-12-31T15:38:20.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261228-admin-0011orig.jpg?w=1365",
+      "author": "HQ Web Team",
+      "excerpt": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida. The short stack, consisting of the rocket’s core stage and twin solid rocket booster",
+      "source": "NASA"
+    },
+    {
+      "title": "Dark matter: More than meets the eye",
+      "link": "https://www.astronomy.com/science/dark-matter-more-than-meets-the-eye/",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "image": null,
+      "author": "Seth Shostak",
+      "excerpt": "Walking back from Caltech’s computer center, I felt uneasy. The universe wasn’t behaving as advertised, and I had believed the advertisements. It was the early 1970s, and I was an astronomy graduate student. Dave Rogstad (my thesis advisor) and I were using a pair of radio telescopes to map out the hydrogen gas in seve",
+      "source": "Astronomy Magazine"
+    },
+    {
+      "title": "Top 5 of 2026: ISAM",
+      "link": "https://payloadspace.com/2026-top-5-isam/",
+      "pubDate": "2026-12-31T13:30:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/ClearSpace_Infographics_Dev3_3-1896x991-1-200x200.jpg",
+      "author": "Douglas Gorman",
+      "excerpt": "Each part of the ISAM acronym is at a vastly different stage in development, and assembly, servicing, and manufacturing are quickly becoming subsectors in their own right. The post Top 5 of 2026: ISAM appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
       "title": "APOD: 2026 December 31 – A Year of Launches",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
       "pubDate": "2026-12-31T05:05:00.000Z",
@@ -100,15 +145,6 @@
       "source": "Spaceflight Now"
     },
     {
-      "title": "NASA Awards Program Analysis, Support Services Contract",
-      "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-      "pubDate": "2026-12-29T21:05:59.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
-      "author": "Lauren E. Low",
-      "excerpt": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million. The contract’",
-      "source": "NASA"
-    },
-    {
       "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
       "link": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
       "pubDate": "2026-12-29T17:56:06.000Z",
@@ -134,15 +170,6 @@
       "author": "Astronomy Staff",
       "excerpt": "Are you ready to make the most of your 2027 night skies? Our comprehensive annual guide, curated by Astronomy‘s observing experts, lists everything you need to know to catch eclipses, meteor showers, planetary conjunctions, comets, and more in the sky all year. Scroll down to the bottom of this page to download the 202",
       "source": "Astronomy Magazine"
-    },
-    {
-      "title": "Dramatic, Colorful Scene in Orion A",
-      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-      "pubDate": "2026-12-29T15:23:02.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
-      "author": "HQ Web Team",
-      "excerpt": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation. X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and st",
-      "source": "NASA"
     },
     {
       "title": "Top 5 of 2026: Satcom",
@@ -361,15 +388,6 @@
       "source": "Payload"
     },
     {
-      "title": "ESA Ends 2026 on a Path to Independence",
-      "link": "https://payloadspace.com/esa-ends-2026-on-a-path-to-independence/",
-      "pubDate": "2026-12-18T06:33:00.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2026/12/103298-Large-200x200.jpeg",
-      "author": "Douglas Gorman",
-      "excerpt": "ESA ended 2026 by declaring its pending independence from NASA. The post ESA Ends 2026 on a Path to Independence appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "The Sky This Week from December 18 to 25: The winter solstice",
       "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/",
       "pubDate": "2026-12-18T06:00:00.000Z",
@@ -559,15 +577,6 @@
       "source": "Space Force"
     },
     {
-      "title": "What comes next for the Space Development Agency",
-      "link": "https://spacenews.com/what-comes-next-for-the-space-development-agency/",
-      "pubDate": "2026-12-12T01:10:18.000Z",
-      "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/space-minds-spacepower-2000-1500-sandhoo-scaled.jpg?fit=1024%2C768&amp;ssl=1",
-      "author": "SpaceNews Editor",
-      "excerpt": "In this episode of Space Minds at Spacepower in Orlando, SpaceNews’ Mike Gruss sits down with GP Sandhoo, the director of the Space Development Agency and the U.S. Space Force […] The post What comes next for the Space Development Agency appeared first on SpaceNews.",
-      "source": "SpaceNews"
-    },
-    {
       "title": "Space Force teams put super intelligence to work ",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4674312/space-force-teams-put-super-intelligence-to-work/",
       "pubDate": "2026-12-11T22:53:00.000Z",
@@ -602,15 +611,6 @@
       "author": "Zainab Hussain",
       "excerpt": "In the year 1054, half the world's astronomers told of a star exploding in the sky. Nearly a millennium later, researchers think they may know why the other half kept quiet",
       "source": "New Scientist"
-    },
-    {
-      "title": "The Sky This Week from December 11 to 18: The Geminid meteor shower peaks",
-      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-11-to-18-2026/",
-      "pubDate": "2026-12-11T09:00:00.000Z",
-      "image": null,
-      "author": "Alison Klesman",
-      "excerpt": "Friday, December 11The Moon reaches apogee, the farthest point from Earth in its orbit, at 1:45 A.M. EST. At that time, our satellite will be 252,537 miles (406,419 kilometers) away. This evening, Saturn reaches a stationary point in Cetus at 6 P.M. EST, ending its retrograde motion across the sky. After today, Saturn ",
-      "source": "Astronomy Magazine"
     },
     {
       "title": "Spectacular Geminid meteor shower will peak in intensity this weekend",
@@ -728,15 +728,6 @@
       "author": "Pentagon News",
       "excerpt": "The initiative covers study materials, 24/7 tutoring, practice tests, academic advising and exam vouchers for active-duty, Guard, Reserve and retired Department of the Air Force families.",
       "source": "Space Force"
-    },
-    {
-      "title": "Space Force releases framework for senior master sergeants, chief master sergeants",
-      "link": "https://www.spaceforce.mil/News/Article-Display/Article/4663100/space-force-releases-framework-for-senior-master-sergeants-chief-master-sergean/",
-      "pubDate": "2026-12-03T17:00:00.000Z",
-      "image": null,
-      "author": "Pentagon News",
-      "excerpt": "The new document defines the five core competencies required of senior enlisted leaders and establishes a common baseline for mentoring and force development across the service, building upon the Core Enlisted Framework for grades E-1 through E-7 released in April.",
-      "source": "Space Force"
     }
   ],
   "industryNews": [
@@ -833,12 +824,156 @@
   ],
   "nytNews": [
     {
-      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as U.S. Considers Strikes",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-reaction-united-states-strikes.html",
-      "pubDate": "2026-12-31T10:23:26.000Z",
+      "title": "Powerful Storm Batters California, Forcing New Year’s Cancellations",
+      "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
+      "pubDate": "2026-12-31T18:33:59.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+      "author": "Nazaneen Ghaffar and Shawn Hubler",
+      "excerpt": "The worst of the rain will fall in Southern California, the National Weather Service said. Hundreds of residents in Los Angeles County were ordered to evacuate.",
+      "source": "NYT"
+    },
+    {
+      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+      "pubDate": "2026-12-31T18:14:48.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
+      "author": "David M. Halbfinger and Johnatan Reiss",
+      "excerpt": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
+      "source": "NYT"
+    },
+    {
+      "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
+      "link": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html",
+      "pubDate": "2026-12-31T18:09:44.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31INV-transplants-foreign-02/31INV-transplants-foreign-02-mediumSquareAt3X.jpg",
+      "author": "Brian M. Rosenthal",
+      "excerpt": "Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.",
+      "source": "NYT"
+    },
+    {
+      "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+      "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
+      "pubDate": "2026-12-31T18:01:58.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg",
+      "author": "Showkat Nanda, Hari Kumar and Jeremy W. Peters",
+      "excerpt": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
+      "source": "NYT"
+    },
+    {
+      "title": "New Year’s 2027: Celebrations Around the World",
+      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+      "pubDate": "2026-12-31T17:44:47.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-nye-top-art-wmgq/31xp-nye-top-art-wmgq-mediumSquareAt3X.jpg",
+      "author": "The New York Times",
+      "excerpt": "See how people across the globe ushered in the new year.",
+      "source": "NYT"
+    },
+    {
+      "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
+      "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
+      "pubDate": "2026-12-31T17:04:56.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg",
+      "author": "Rich Barbieri",
+      "excerpt": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
+      "source": "NYT"
+    },
+    {
+      "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+      "pubDate": "2026-12-31T16:10:28.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-dc-planning-01-lfpz/31xp-dc-planning-01-lfpz-mediumSquareAt3X.jpg",
+      "author": "Emily Badger and Claire Moses",
+      "excerpt": "The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.",
+      "source": "NYT"
+    },
+    {
+      "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
+      "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
+      "pubDate": "2026-12-31T15:44:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
+      "author": "Constant Méheut, Olha Konovalova and Johanna-Maria Fritz",
+      "excerpt": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
+      "source": "NYT"
+    },
+    {
+      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
+      "pubDate": "2026-12-31T15:08:32.000Z",
       "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
       "author": "Yeganeh Torbati and Sanam Mahoozi",
       "excerpt": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+      "source": "NYT"
+    },
+    {
+      "title": "Nearly 400 Readers Told Us Their Silliest New Year’s Resolutions. These Are Our Favorites.",
+      "link": "https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html",
+      "pubDate": "2026-12-31T14:56:26.000Z",
+      "image": null,
+      "author": "Nadja Spiegelman and Bruno Zocca",
+      "excerpt": "We asked for your silliest, most achievable New Year’s resolutions. 400 people wrote in.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
+      "pubDate": "2026-12-31T11:01:54.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
+      "author": "Farnaz Fassihi",
+      "excerpt": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
+      "source": "NYT"
+    },
+    {
+      "title": "What You Followed",
+      "link": "https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html",
+      "pubDate": "2026-12-31T10:49:56.000Z",
+      "image": null,
+      "author": "Jillian Rayfield",
+      "excerpt": "We look back at the year’s most-read stories.",
+      "source": "NYT"
+    },
+    {
+      "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
+      "link": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
+      "pubDate": "2026-12-31T10:01:45.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-cali-storm-01b-mjwg/31cli-cali-storm-01b-mjwg-mediumSquareAt3X.jpg",
+      "author": "Scott Dance and Raymond Zhong",
+      "excerpt": "This winter’s El Niño is helping to drive powerful weather systems.",
+      "source": "NYT"
+    },
+    {
+      "title": "What Are You Doing New Year’s Eve?",
+      "link": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html",
+      "pubDate": "2026-12-31T10:01:30.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/31nytoday-25cul-nyc-nye-roundup-balldrop-pbmv-copy/31nytoday-25cul-nyc-nye-roundup-balldrop-pbmv-copy-mediumSquareAt3X.jpg",
+      "author": "Ed Shanahan",
+      "excerpt": "Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.",
+      "source": "NYT"
+    },
+    {
+      "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
+      "link": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
+      "pubDate": "2026-12-31T10:01:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/2026-12-08-stock-market-yearend-index/2026-12-08-stock-market-yearend-index-mediumSquareAt3X-v14.png",
+      "author": "Joe Rennison, Aruni Soni and Christine Zhang",
+      "excerpt": "Entering the final trading day, the S&P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
+      "source": "NYT"
+    },
+    {
+      "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
+      "link": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+      "pubDate": "2026-12-31T10:01:21.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/science/30SCI-AI-IDEAS/30SCI-AI-IDEAS-mediumSquareAt3X-v2.png",
+      "author": "Cade Metz",
+      "excerpt": "A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.",
+      "source": "NYT"
+    },
+    {
+      "title": "In a Washington Suburb, an End to a War Over Décor",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
+      "pubDate": "2026-12-31T10:00:10.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/dc-frank-update-2-vhcm/dc-frank-update-2-vhcm-mediumSquareAt3X.jpg",
+      "author": "Elizabeth Williamson",
+      "excerpt": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
       "source": "NYT"
     },
     {
@@ -851,48 +986,12 @@
       "source": "NYT"
     },
     {
-      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/how-tehrans-secret-plans-and-a-critical-mistake-reshaped-the-iran-war.html",
-      "pubDate": "2026-12-31T06:15:14.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
-      "author": "Farnaz Fassihi",
-      "excerpt": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-      "source": "NYT"
-    },
-    {
-      "title": "Cuban Officials Say They Are Digging In for a Fight",
-      "link": "https://www.nytimes.com/2026/12/31/world/americas/cuban-officials-say-they-are-digging-in-for-a-fight.html",
-      "pubDate": "2026-12-31T05:01:19.000Z",
+      "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
+      "link": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
+      "pubDate": "2026-12-31T05:01:20.000Z",
       "image": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg",
       "author": "Jack Nicas",
       "excerpt": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘The Quiet American’ Is Popular Again, Even if America Has Changed",
-      "link": "https://www.nytimes.com/2026/12/31/world/asia/quiet-american-vietnam-changes.html",
-      "pubDate": "2026-12-31T05:01:11.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/10/multimedia/00int-quiet-american-01-pvwc/00int-quiet-american-01-pvwc-mediumSquareAt3X.jpg",
-      "author": "Damien Cave",
-      "excerpt": "Readers in Vietnam and beyond are finding new lessons in Graham Greene’s novel about American intervention abroad. This time for a less innocent America.",
-      "source": "NYT"
-    },
-    {
-      "title": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
-      "link": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html",
-      "pubDate": "2026-12-31T05:01:03.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
-      "author": "Shawn Hubler",
-      "excerpt": "Organizers said the parade in Pasadena, a New Year’s Day tradition for more than a century, is likely to be held one day later.",
-      "source": "NYT"
-    },
-    {
-      "title": "Luca de Meo, Kering CEO, Apologizes for Saying Clients Were Milked ‘Like Cows’",
-      "link": "https://www.nytimes.com/2026/12/30/style/luca-de-meo-kering-gucci-customers.html",
-      "pubDate": "2026-12-31T04:53:33.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/ST-GUCCI-APOLOGY-mkqt/ST-GUCCI-APOLOGY-mkqt-mediumSquareAt3X.jpg",
-      "author": "Vanessa Friedman and Jesse McKinley",
-      "excerpt": "Luca de Meo, the head of Kering, the parent company of Gucci, said his comments “went too far,” and a spokeswoman said they had been taken out of context.",
       "source": "NYT"
     },
     {
@@ -905,84 +1004,39 @@
       "source": "NYT"
     },
     {
-      "title": "California Storm Threatens Heavy Rain and Flooding Through New Year’s Day",
-      "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
-      "pubDate": "2026-12-31T02:06:57.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-socalstorm-tpkf/30wea-socalstorm-tpkf-mediumSquareAt3X.jpg",
-      "author": "Shawn Hubler and Nazaneen Ghaffar",
-      "excerpt": "Some cities are calling off New Year’s Eve celebrations amid dire warnings for rain and snow in California.",
-      "source": "NYT"
-    },
-    {
-      "title": "Bryan Kohberger’s Family Discussed Idaho Murders Before His Arrest",
-      "link": "https://www.nytimes.com/2026/12/30/us/kohberger-family-idaho-murders.html",
-      "pubDate": "2026-12-31T01:26:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-kohberger-vqcp/00nat-kohberger-vqcp-mediumSquareAt3X.jpg",
-      "author": "Kevin Fixler and Mike Baker",
-      "excerpt": "An audio recording of an F.B.I. interview reveals that Mr. Kohberger analyzed the 2022 killings with his family, and his sisters debated whether he was involved.",
-      "source": "NYT"
-    },
-    {
-      "title": "What Happened When a Gay Bar Aired the New ‘Harry Potter’ Series",
-      "link": "https://www.nytimes.com/2026/12/30/nyregion/harry-potter-phoenix-bar-nyc-lgbtq.html",
-      "pubDate": "2026-12-31T01:03:13.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/nyregion/30met-harrypotter-bar/30met-harrypotter-bar-mediumSquareAt3X.jpg",
-      "author": "Liam Stack and Rebecca Chao",
-      "excerpt": "Phoenix Bar in Manhattan was nearly empty when a bartender turned on HBO’s hit “Harry Potter” show at a customer’s request. Soon, the social media commenters were legion.",
+      "title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
+      "link": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
+      "pubDate": "2026-12-31T02:56:39.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-90miles/30xp-90miles-mediumSquareAt3X.jpg",
+      "author": "Mack Liederman",
+      "excerpt": "It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.",
       "source": "NYT"
     },
     {
       "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
       "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-      "pubDate": "2026-12-30T23:00:58.000Z",
+      "pubDate": "2026-12-30T23:00:59.000Z",
       "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-encryption-tmkq/30dc-encryption-tmkq-mediumSquareAt3X.jpg",
       "author": "Dustin Volz",
       "excerpt": "Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.",
       "source": "NYT"
     },
     {
-      "title": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
-      "link": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
-      "pubDate": "2026-12-30T21:49:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/pageoneplus/30nat-burns-shooting-timmerman/28nat-police-shooting-mediumSquareAt3X.jpg",
-      "author": "Anna Griffin",
-      "excerpt": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
+      "title": "What Just Happened? Wrapping Up a Pivotal Election Year.",
+      "link": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
+      "pubDate": "2026-12-30T10:01:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-12-15-elections-wrapped-index/2026-12-15-elections-wrapped-index-mediumSquareAt3X-v18.png",
+      "author": "Caroline Soler, Ruth Igielnik and Christine Zhang",
+      "excerpt": "As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.",
       "source": "NYT"
     },
     {
-      "title": "I Negotiated the Deal Trump Just Blew Up. This Is Why He Did It.",
-      "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
-      "pubDate": "2026-12-30T21:11:36.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/03/multimedia/30rhodes1-vtlj/30rhodes1-vtlj-mediumSquareAt3X.jpg",
-      "author": "Ben Rhodes",
-      "excerpt": "The president has followed a very American impulse to treat Iran and Cuba as permanent enemies, starting wars to settle old Washington scores.",
-      "source": "NYT"
-    },
-    {
-      "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
-      "link": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
-      "pubDate": "2026-12-30T20:58:41.000Z",
-      "image": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-mediumSquareAt3X.jpg",
-      "author": "Michael S. Schmidt, Adam Goldman and Julian E. Barnes",
-      "excerpt": "The woman’s access to the U.S. Embassy in Beijing let her cultivate American contacts and try to collect secrets until the authorities found out. Her law firm, WilmerHale, fired her in 2024.",
-      "source": "NYT"
-    },
-    {
-      "title": "12 Trend Predictions for Life in 2027",
-      "link": "https://www.nytimes.com/2026/12/30/style/2027-trend-predictions.html",
-      "pubDate": "2026-12-30T20:54:21.000Z",
-      "image": null,
-      "author": "the Styles Desk",
-      "excerpt": "What we’ll eat, wear and worry about next year.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘Extreme’ Avalanche Threat in California Prompts Resort Closures Around Lake Tahoe",
-      "link": "https://www.nytimes.com/2026/12/30/weather/sierra-avalanche-tahoe-ski-storm.html",
-      "pubDate": "2026-12-30T18:18:42.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-avalanche/30wea-avalanche-mediumSquareAt3X.jpg",
-      "author": "Erin McCann",
-      "excerpt": "Resorts around Lake Tahoe closed and were calling off New Year’s Eve celebrations amid blizzard forecasts.",
+      "title": "Don’t Tread on Frank: How One Man’s Yard Became a Battlefield",
+      "link": "https://www.nytimes.com/2025/11/19/us/politics/hoa-politics.html",
+      "pubDate": "2025-11-19T10:00:55.000Z",
+      "image": "https://static01.nyt.com/images/2025/11/06/us/politics/dc-hoa-1/dc-hoa-1-mediumSquareAt3X.jpg",
+      "author": "Elizabeth Williamson",
+      "excerpt": "The clash is about strong personalities, an exacting homeowners’ association and a partisan divide that has reached the hyperlocal level.",
       "source": "NYT"
     }
   ]
