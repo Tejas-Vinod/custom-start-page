@@ -824,84 +824,147 @@
   ],
   "nytNews": [
     {
-      "title": "Powerful Storm Batters California, Forcing New Year’s Cancellations",
-      "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
-      "pubDate": "2026-12-31T18:33:59.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
-      "author": "Nazaneen Ghaffar and Shawn Hubler",
-      "excerpt": "The worst of the rain will fall in Southern California, the National Weather Service said. Hundreds of residents in Los Angeles County were ordered to evacuate.",
+      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+      "pubDate": "2027-01-01T00:21:33.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+      "author": "Ian Austen",
+      "excerpt": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
       "source": "NYT"
     },
     {
-      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-      "pubDate": "2026-12-31T18:14:48.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
-      "author": "David M. Halbfinger and Johnatan Reiss",
-      "excerpt": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
+      "title": "California Faces Flooding as Storm Disrupts New Years Plans",
+      "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
+      "pubDate": "2027-01-01T00:15:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+      "author": "Nazaneen Ghaffar, Shawn Hubler and Soumya Karlamangla",
+      "excerpt": "The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
+      "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
+      "pubDate": "2027-01-01T00:08:35.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg",
+      "author": "Tony Romm",
+      "excerpt": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+      "pubDate": "2026-12-31T23:45:29.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
+      "author": "Emily Badger",
+      "excerpt": "The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.",
+      "source": "NYT"
+    },
+    {
+      "title": "New Year’s 2027: Celebrations Around the World",
+      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+      "pubDate": "2026-12-31T23:10:45.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg",
+      "author": "Victor Mather",
+      "excerpt": "See how people across the globe ushered in the new year.",
+      "source": "NYT"
+    },
+    {
+      "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
+      "pubDate": "2026-12-31T23:09:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg",
+      "author": "Adam Liptak",
+      "excerpt": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
+      "source": "NYT"
+    },
+    {
+      "title": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
+      "pubDate": "2026-12-31T23:03:12.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-spy-lgmh/31dc-spy-lgmh-mediumSquareAt3X.jpg",
+      "author": "Michael S. Schmidt, Adam Goldman and Aric Toler",
+      "excerpt": "“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+      "pubDate": "2026-12-31T22:59:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg",
+      "author": "Erica L. Green and Maxine Joselow",
+      "excerpt": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.",
+      "source": "NYT"
+    },
+    {
+      "title": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
+      "link": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
+      "pubDate": "2026-12-31T21:46:51.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31nat-rose-parade-pkbh/31nat-rose-parade-pkbh-mediumSquareAt3X.jpg",
+      "author": "Shawn Hubler",
+      "excerpt": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.",
+      "source": "NYT"
+    },
+    {
+      "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
+      "link": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
+      "pubDate": "2026-12-31T21:26:23.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-upheaval-01-lkjv/31cli-upheaval-01-lkjv-mediumSquareAt3X.jpg",
+      "author": "David Gelles and Raymond Zhong",
+      "excerpt": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
+      "source": "NYT"
+    },
+    {
+      "title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
+      "link": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
+      "pubDate": "2026-12-31T20:34:16.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00obit-white-terri-zqwc/00obit-white-terri-zqwc-mediumSquareAt3X.jpg",
+      "author": "Fred Monyak",
+      "excerpt": "With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.",
+      "source": "NYT"
+    },
+    {
+      "title": "In a Washington Suburb, an End to a War Over Décor",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
+      "pubDate": "2026-12-31T20:21:55.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/dc-frank-update-2-vhcm/dc-frank-update-2-vhcm-mediumSquareAt3X.jpg",
+      "author": "Elizabeth Williamson",
+      "excerpt": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
       "source": "NYT"
     },
     {
       "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
       "link": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html",
-      "pubDate": "2026-12-31T18:09:44.000Z",
+      "pubDate": "2026-12-31T18:51:15.000Z",
       "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31INV-transplants-foreign-02/31INV-transplants-foreign-02-mediumSquareAt3X.jpg",
       "author": "Brian M. Rosenthal",
       "excerpt": "Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.",
       "source": "NYT"
     },
     {
-      "title": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
-      "link": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-      "pubDate": "2026-12-31T18:01:58.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-india-avalanche-jtgb/31int-india-avalanche-jtgb-mediumSquareAt3X.jpg",
-      "author": "Showkat Nanda, Hari Kumar and Jeremy W. Peters",
-      "excerpt": "At least 34 people were killed and dozens more possibly trapped after an avalanche struck a remote Himalayan community.",
+      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
+      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
+      "pubDate": "2026-12-31T18:14:49.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
+      "author": "David M. Halbfinger and Johnatan Reiss",
+      "excerpt": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
       "source": "NYT"
     },
     {
-      "title": "New Year’s 2027: Celebrations Around the World",
-      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "pubDate": "2026-12-31T17:44:47.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-nye-top-art-wmgq/31xp-nye-top-art-wmgq-mediumSquareAt3X.jpg",
-      "author": "The New York Times",
-      "excerpt": "See how people across the globe ushered in the new year.",
+      "title": "The Times’s Unofficial Superlatives for 2026: Longest Article, Most-Watched TikTok and More",
+      "link": "https://www.nytimes.com/2026/12/31/insider/2026-story-superlatives.html",
+      "pubDate": "2026-12-31T18:08:02.000Z",
+      "image": null,
+      "author": "The New York Times Trust Team",
+      "excerpt": "Longest article. Trickiest Connections game. Busiest live news day. We look back at stories that shaped the year.",
       "source": "NYT"
     },
     {
-      "title": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
-      "link": "https://www.nytimes.com/2026/12/31/business/oil-prices-iran-war.html",
-      "pubDate": "2026-12-31T17:04:56.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31Biz-oil-01-lhck/31Biz-oil-01-lhck-mediumSquareAt3X.jpg",
-      "author": "Rich Barbieri",
-      "excerpt": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
-      "source": "NYT"
-    },
-    {
-      "title": "Federal Planning Board Meets to Rush Approval of Trump’s Construction Projects",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-      "pubDate": "2026-12-31T16:10:28.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-dc-planning-01-lfpz/31xp-dc-planning-01-lfpz-mediumSquareAt3X.jpg",
-      "author": "Emily Badger and Claire Moses",
-      "excerpt": "The panel is expected to vote on some of the president’s prized projects at an unusual meeting on New Year’s Eve, days before Democrats take control of Congress.",
-      "source": "NYT"
-    },
-    {
-      "title": "Inside Ukraine’s Largest Counteroffensive of the Year",
-      "link": "https://www.nytimes.com/2026/12/31/world/europe/ukraine-counteroffensive-operation-whale.html",
-      "pubDate": "2026-12-31T15:44:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-ukraine-counteroffensive-01-cjzm/30int-ukraine-counteroffensive-01-cjzm-mediumSquareAt3X.jpg",
-      "author": "Constant Méheut, Olha Konovalova and Johanna-Maria Fritz",
-      "excerpt": "Operation Whale shows that momentum on the battlefield is no longer going Russia’s way.",
-      "source": "NYT"
-    },
-    {
-      "title": "Iran ‘Ready for War,’ Foreign Minister Says, as Trump Considers Renewed Strikes",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-war-reaction-trump-us-strikes.html",
-      "pubDate": "2026-12-31T15:08:32.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Iran-Reaction-gthz/31int-Iran-Reaction-gthz-mediumSquareAt3X.jpg",
-      "author": "Yeganeh Torbati and Sanam Mahoozi",
-      "excerpt": "The comments by the Iranian minister, Abbas Araghchi, came after reports that President Trump was thinking about new military action.",
+      "title": "‘An Imaginary Future Where I Am Not’: A.L.S. Strikes a Young Mother",
+      "link": "https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html",
+      "pubDate": "2026-12-31T15:09:02.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00ALS-EVAN-newedit-01-fwlc/00ALS-EVAN-newedit-01-fwlc-mediumSquareAt3X.jpg",
+      "author": "Pam Belluck and Sarah Rice",
+      "excerpt": "Evan Campa has lost most of her ability to walk, speak and eat. But she does everything she can to be there for her children.",
       "source": "NYT"
     },
     {
@@ -914,33 +977,6 @@
       "source": "NYT"
     },
     {
-      "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-      "pubDate": "2026-12-31T11:01:54.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-iran-militaryplanning-01-pmbl/31int-iran-militaryplanning-01-pmbl-mediumSquareAt3X.jpg",
-      "author": "Farnaz Fassihi",
-      "excerpt": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-      "source": "NYT"
-    },
-    {
-      "title": "What You Followed",
-      "link": "https://www.nytimes.com/2026/12/31/briefing/most-read-stories.html",
-      "pubDate": "2026-12-31T10:49:56.000Z",
-      "image": null,
-      "author": "Jillian Rayfield",
-      "excerpt": "We look back at the year’s most-read stories.",
-      "source": "NYT"
-    },
-    {
-      "title": "A Month’s Rain in a Few Days: What to Know About California’s Storm",
-      "link": "https://www.nytimes.com/2026/12/31/climate/california-storm-sierra-snow.html",
-      "pubDate": "2026-12-31T10:01:45.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-cali-storm-01b-mjwg/31cli-cali-storm-01b-mjwg-mediumSquareAt3X.jpg",
-      "author": "Scott Dance and Raymond Zhong",
-      "excerpt": "This winter’s El Niño is helping to drive powerful weather systems.",
-      "source": "NYT"
-    },
-    {
       "title": "What Are You Doing New Year’s Eve?",
       "link": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html",
       "pubDate": "2026-12-31T10:01:30.000Z",
@@ -950,84 +986,12 @@
       "source": "NYT"
     },
     {
-      "title": "Stock Investors Survived 2026, but Few of Their Early Assumptions Did",
-      "link": "https://www.nytimes.com/2026/12/31/business/stock-market-survival-2026-ai.html",
-      "pubDate": "2026-12-31T10:01:26.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/2026-12-08-stock-market-yearend-index/2026-12-08-stock-market-yearend-index-mediumSquareAt3X-v14.png",
-      "author": "Joe Rennison, Aruni Soni and Christine Zhang",
-      "excerpt": "Entering the final trading day, the S&P 500 is up 7 percent for the year, after nearly ending in the red two weeks ago as doubts about the A.I. trade intensified.",
-      "source": "NYT"
-    },
-    {
-      "title": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be.",
-      "link": "https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
-      "pubDate": "2026-12-31T10:01:21.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/science/30SCI-AI-IDEAS/30SCI-AI-IDEAS-mediumSquareAt3X-v2.png",
-      "author": "Cade Metz",
-      "excerpt": "A year ago, the technology seemed capable only of parroting or remixing concepts from the data it trained on. But recently it may have crossed a threshold.",
-      "source": "NYT"
-    },
-    {
-      "title": "In a Washington Suburb, an End to a War Over Décor",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
-      "pubDate": "2026-12-31T10:00:10.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/dc-frank-update-2-vhcm/dc-frank-update-2-vhcm-mediumSquareAt3X.jpg",
-      "author": "Elizabeth Williamson",
-      "excerpt": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
-      "source": "NYT"
-    },
-    {
       "title": "The Surprising Reason the World Escaped an Economic Crisis This Year",
       "link": "https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.html",
       "pubDate": "2026-12-31T06:37:12.000Z",
       "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29brew-wzmb/29brew-wzmb-mediumSquareAt3X.jpg",
       "author": "Gregory Brew",
       "excerpt": "Resilience in the face of high oil prices was stretched to the limit, and ultimately held.",
-      "source": "NYT"
-    },
-    {
-      "title": "Cuba’s Leaders Say They Are Ready for a Fight After U.S. Strikes on Havana",
-      "link": "https://www.nytimes.com/2026/12/31/world/americas/cuba-fight-us-trump.html",
-      "pubDate": "2026-12-31T05:01:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/31int-cuba-regime-01-mtcw/29int-cuba-military-01-mtcw-mediumSquareAt3X.jpg",
-      "author": "Jack Nicas",
-      "excerpt": "The Trump administration wants Cuba’s leaders to give up power. Those officials say over their dead bodies.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Weighs New Round of Major Strikes Against Iran",
-      "link": "https://www.nytimes.com/2026/12/30/us/politics/trump-iran-strikes.html",
-      "pubDate": "2026-12-31T03:13:00.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-trump-iran-gkmh/30dc-trump-iran-gkmh-mediumSquareAt3X.jpg",
-      "author": "David E. Sanger, Eric Schmitt and Ronen Bergman",
-      "excerpt": "Administration officials met to discuss options, and the Israeli military was on high alert. President Trump has yet to make a final decision, and the timing and scale of any attack remain unclear.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
-      "link": "https://www.nytimes.com/2026/12/30/us/presidents-us-cuba-distance.html",
-      "pubDate": "2026-12-31T02:56:39.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30xp-90miles/30xp-90miles-mediumSquareAt3X.jpg",
-      "author": "Mack Liederman",
-      "excerpt": "It’s a measure of distance, as well as diplomacy, and some have seen it as a reason to squeeze Cuba’s leaders, or to reach out to them.",
-      "source": "NYT"
-    },
-    {
-      "title": "N.S.A. Warns of A.I.’s Threat to Encryption for Messaging, Banking and More",
-      "link": "https://www.nytimes.com/2026/12/30/us/politics/ai-encryption-nsa-warning.html",
-      "pubDate": "2026-12-30T23:00:59.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30dc-encryption-tmkq/30dc-encryption-tmkq-mediumSquareAt3X.jpg",
-      "author": "Dustin Volz",
-      "excerpt": "Without security upgrades, officials fear, hackers could soon use A.I. to crack weaker encryption to steal secrets and siphon cash.",
-      "source": "NYT"
-    },
-    {
-      "title": "What Just Happened? Wrapping Up a Pivotal Election Year.",
-      "link": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
-      "pubDate": "2026-12-30T10:01:07.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/2026-12-15-elections-wrapped-index/2026-12-15-elections-wrapped-index-mediumSquareAt3X-v18.png",
-      "author": "Caroline Soler, Ruth Igielnik and Christine Zhang",
-      "excerpt": "As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.",
       "source": "NYT"
     },
     {
