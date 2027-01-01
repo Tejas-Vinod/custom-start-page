@@ -1,6 +1,24 @@
 {
   "spaceNews": [
     {
+      "title": "Top 5 of 2026: Reentry",
+      "link": "https://payloadspace.com/2026-top-5-reentry/",
+      "pubDate": "2027-01-01T13:30:00.000Z",
+      "image": "https://payloadspace.com/wp-content/uploads/2026/12/Tumbleweed_Oasis-Beta_RENDER-1896x1065-1-200x200.jpg",
+      "author": "Douglas Gorman",
+      "excerpt": "The reentry sector started off the year crowded, and ended packed to the gills. The post Top 5 of 2026: Reentry appeared first on Payload.",
+      "source": "Payload"
+    },
+    {
+      "title": "Why the 2027 total solar eclipse will be especially spectacular",
+      "link": "https://www.newscientist.com/article/2601907-why-the-2027-total-solar-eclipse-will-be-especially-spectacular/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
+      "pubDate": "2027-01-01T10:00:00.000Z",
+      "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322774106.jpg",
+      "author": "James Woodford",
+      "excerpt": "Millions of people across Spain, North Africa and the Arabian peninsula will look to the sky on 2 August 2027 for what is expected to be a truly exceptional total solar eclipse",
+      "source": "New Scientist"
+    },
+    {
       "title": "January 2027: What’s in the sky this month?",
       "link": "https://www.astronomy.com/observing/sky-this-month-january-2027/",
       "pubDate": "2027-01-01T06:01:00.000Z",
@@ -397,15 +415,6 @@
       "source": "Payload"
     },
     {
-      "title": "Democrats Question SpaceX Favoritism in Rural Broadband Program",
-      "link": "https://payloadspace.com/democrats-question-spacex-favoritism-in-rural-broadband-program/",
-      "pubDate": "2026-12-18T13:03:30.000Z",
-      "image": "https://payloadspace.com/wp-content/uploads/2025/03/starlink-mini-200x200.webp",
-      "author": "Jacqueline Feldscher",
-      "excerpt": "“At every turn, NTIA has moved the goalposts to favor SpaceX—by rewriting the rules, delaying the program, and most recently, coercing states into meeting the demands of one company,” the letter says. The post Democrats Question SpaceX Favoritism in Rural Broadband Program appeared first on Payload.",
-      "source": "Payload"
-    },
-    {
       "title": "The Sky This Week from December 18 to 25: The winter solstice",
       "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-december-18-to-25-2026/",
       "pubDate": "2026-12-18T06:00:00.000Z",
@@ -631,15 +640,6 @@
       "source": "Space Force"
     },
     {
-      "title": "The Milky Way might not collide with the Andromeda galaxy, after all",
-      "link": "https://www.newscientist.com/article/2603862-the-milky-way-might-not-collide-with-the-andromeda-galaxy-after-all/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
-      "pubDate": "2026-12-10T18:00:00.000Z",
-      "image": null,
-      "author": "Jonathan O’Callaghan",
-      "excerpt": "Our galaxy was expected to collide with Andromeda in 10 billion years' time, but that is now less certain",
-      "source": "New Scientist"
-    },
-    {
       "title": "Guardian Development Day advances Guardian ethos, warfighter development",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4672919/guardian-development-day-advances-guardian-ethos-warfighter-development/",
       "pubDate": "2026-12-10T16:29:59.000Z",
@@ -824,111 +824,165 @@
   ],
   "nytNews": [
     {
+      "title": "Forecasters Warn of Floods and Tornadoes as Storm Batters Southern California",
+      "link": "https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html",
+      "pubDate": "2027-01-01T16:29:15.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-california-storm-gzbq/01nat-california-storm-gzbq-mediumSquareAt3X.jpg",
+      "author": "Shawn Hubler, Mitch Smith and Tim Arango",
+      "excerpt": "The region has already been inundated with heavy rains and mudslides this week. Forecasters expect the worst of the storm to last until the afternoon.",
+      "source": "NYT"
+    },
+    {
+      "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+      "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+      "pubDate": "2027-01-01T16:06:53.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
+      "author": "Showkat Nanda and Jeremy W. Peters",
+      "excerpt": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+      "source": "NYT"
+    },
+    {
+      "title": "What Should Happen to Prisoners on Death Row? States Diverge Wildly on the Answer.",
+      "link": "https://www.nytimes.com/2027/01/01/magazine/death-row-governors-capital-punishment.html",
+      "pubDate": "2027-01-01T15:49:06.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-context-PROMO/10mag-context-PROMO-mediumSquareAt3X.jpg",
+      "author": "Pamela Colloff",
+      "excerpt": "Support for capital punishment is falling. And we’re putting more people to death.",
+      "source": "NYT"
+    },
+    {
+      "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+      "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+      "pubDate": "2027-01-01T14:29:38.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X-v2.jpg",
+      "author": "Laurel Rosenhall and Tim Arango",
+      "excerpt": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
+      "source": "NYT"
+    },
+    {
+      "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+      "pubDate": "2027-01-01T14:23:49.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
+      "author": "Adam Rasgon and Abu Bakr Bashir",
+      "excerpt": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
+      "source": "NYT"
+    },
+    {
+      "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
+      "pubDate": "2027-01-01T14:16:10.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
+      "author": "Yeganeh Torbati",
+      "excerpt": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
+      "source": "NYT"
+    },
+    {
+      "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+      "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+      "pubDate": "2027-01-01T13:48:21.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
+      "author": "Shawn Hubler",
+      "excerpt": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
+      "source": "NYT"
+    },
+    {
+      "title": "Your Anti-Resolutions",
+      "link": "https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html",
+      "pubDate": "2027-01-01T11:05:34.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01themorning-nl-Lead-tkzl/01themorning-nl-Lead-tkzl-mediumSquareAt3X.jpg",
+      "author": "Lauren Jackson",
+      "excerpt": "What readers are resolving not to do in 2027",
+      "source": "NYT"
+    },
+    {
+      "title": "Kevin McCarthy: My Advice to Hakeem Jeffries",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html",
+      "pubDate": "2027-01-01T11:00:25.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02mccarthy-chpg/02mccarthy-chpg-mediumSquareAt3X.jpg",
+      "author": "Kevin McCarthy",
+      "excerpt": "Lasting change is possible with clarity of purpose and cheerful persistence, even during a period of divided government.",
+      "source": "NYT"
+    },
+    {
+      "title": "How Democrats Form a Lasting Governing Majority",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html",
+      "pubDate": "2027-01-01T11:00:24.000Z",
+      "image": null,
+      "author": "Rotimi Adeoye, Sarah Andersen and Stephanie Shen",
+      "excerpt": "The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.",
+      "source": "NYT"
+    },
+    {
+      "title": "Attacks Bring War Home to Saudi Arabia’s Capital, Stirring Fear and Resolve",
+      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/riyadh-saudi-arabia-houthi-attacks.html",
+      "pubDate": "2027-01-01T10:08:46.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/00int-riyadh-dispatch01-photo-pwmg/00int-riyadh-dispatch01-photo-pwmg-mediumSquareAt3X.jpg",
+      "author": "Vivian Nereim",
+      "excerpt": "Missile and drone attacks by the Houthi militia of Yemen have killed and wounded dozens of people in Riyadh, and left scars on towers. Life, by necessity, goes on.",
+      "source": "NYT"
+    },
+    {
+      "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
+      "pubDate": "2027-01-01T10:02:06.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
+      "author": "Annie Correal",
+      "excerpt": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
+      "source": "NYT"
+    },
+    {
+      "title": "Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1",
+      "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+      "pubDate": "2027-01-01T10:01:43.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg",
+      "author": "Maia Spoto",
+      "excerpt": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
+      "source": "NYT"
+    },
+    {
+      "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
+      "link": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+      "pubDate": "2027-01-01T10:01:33.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31DC-Repubs-zbqv/31DC-Repubs-zbqv-mediumSquareAt3X.jpg",
+      "author": "Carl Hulse",
+      "excerpt": "G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.",
+      "source": "NYT"
+    },
+    {
+      "title": "The Coming Collision Between Congress’s Wish List and Social Security",
+      "link": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+      "pubDate": "2027-01-01T10:00:45.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/business/03entitlement-puzzle-illo/03entitlement-puzzle-illo-mediumSquareAt3X.jpg",
+      "author": "Eduardo Porter",
+      "excerpt": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+      "source": "NYT"
+    },
+    {
+      "title": "How A.I. Coaxes Us to Turn Our Brains Off",
+      "link": "https://www.nytimes.com/2027/01/01/magazine/ai-brain-learning-thinking-research.html",
+      "pubDate": "2027-01-01T10:00:25.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-Brain-01/10mag-Brain-01-mediumSquareAt3X.jpg",
+      "author": "Nicholas Carr",
+      "excerpt": "The alarming consequences of offloading our cognitive tasks to machines.",
+      "source": "NYT"
+    },
+    {
       "title": "New Year’s 2027: Celebrations Around the World",
       "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "pubDate": "2027-01-01T07:28:07.000Z",
+      "pubDate": "2027-01-01T08:55:18.000Z",
       "image": "https://static01.nyt.com/images/2027/01/31/multimedia/31xp-new-years-eve-photos-blwg/31xp-new-years-eve-photos-blwg-mediumSquareAt3X.jpg",
       "author": "Victor Mather",
       "excerpt": "See how people across the globe ushered in the new year.",
       "source": "NYT"
     },
     {
-      "title": "Who Will Keep Us Out of World War III?",
-      "link": "https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html",
-      "pubDate": "2027-01-01T06:52:50.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01myi-lgfq/01myi-lgfq-mediumSquareAt3X.jpg",
-      "author": "Thant Myint-U",
-      "excerpt": "With wars multiplying, the world is sorely in need of a global peacemaker.",
-      "source": "NYT"
-    },
-    {
-      "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
-      "link": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
-      "pubDate": "2027-01-01T06:29:32.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-perez/31xp-perez-mediumSquareAt3X.jpg",
-      "author": "Jennifer Sinco Kelleher and Yan Zhuang",
-      "excerpt": "The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.",
-      "source": "NYT"
-    },
-    {
-      "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-      "pubDate": "2027-01-01T06:08:43.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
-      "author": "Emily Badger",
-      "excerpt": "A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday.",
-      "source": "NYT"
-    },
-    {
-      "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
-      "link": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
-      "pubDate": "2027-01-01T05:00:25.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/Biz-Oz-Economy-01-jkpv/Biz-Oz-Economy-01-jkpv-mediumSquareAt3X.jpg",
-      "author": "Victoria Kim and Adam Ferguson for The New York Times",
-      "excerpt": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
-      "source": "NYT"
-    },
-    {
-      "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
-      "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
-      "pubDate": "2027-01-01T03:58:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X.jpg",
-      "author": "Laurel Rosenhall and Tim Arango",
-      "excerpt": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
-      "pubDate": "2027-01-01T03:51:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg",
-      "author": "Erica L. Green and Maxine Joselow",
-      "excerpt": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.",
-      "source": "NYT"
-    },
-    {
-      "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
-      "link": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html",
-      "pubDate": "2027-01-01T03:09:19.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31met-times-square-crowd-1/31met-times-square-crowd-1-mediumSquareAt3X.jpg",
-      "author": "Zane Irwin and Tara Terranova",
-      "excerpt": "Many New Yorkers can’t think of anything worse than being crammed into the crowd watching the ball drop. But those who attend say it’s a thrill.",
-      "source": "NYT"
-    },
-    {
-      "title": "California Faces Flooding as Storm Disrupts New Years Plans",
-      "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
-      "pubDate": "2027-01-01T02:43:21.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31wea-castorm-vid-cover-vltm/31wea-castorm-vid-cover-vltm-mediumSquareAt3X.jpg",
-      "author": "Nazaneen Ghaffar, Shawn Hubler and Soumya Karlamangla",
-      "excerpt": "The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.",
-      "source": "NYT"
-    },
-    {
       "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
       "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-      "pubDate": "2027-01-01T02:39:53.000Z",
+      "pubDate": "2027-01-01T02:39:54.000Z",
       "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
       "author": "Tony Romm",
       "excerpt": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-      "source": "NYT"
-    },
-    {
-      "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
-      "pubDate": "2027-01-01T02:10:06.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31pol-gop-iran-qkvg/31pol-gop-iran-qkvg-mediumSquareAt3X.jpg",
-      "author": "Tim Balk",
-      "excerpt": "The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.",
-      "source": "NYT"
-    },
-    {
-      "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
-      "link": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
-      "pubDate": "2027-01-01T01:16:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-newsom-vouchers-qwtk/28nat-newsom-vouchers-qwtk-mediumSquareAt3X.jpg",
-      "author": "Dana Goldstein",
-      "excerpt": "Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.",
       "source": "NYT"
     },
     {
@@ -938,51 +992,6 @@
       "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
       "author": "Ian Austen",
       "excerpt": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
-      "source": "NYT"
-    },
-    {
-      "title": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/chief-justice-roberts-supreme-court.html",
-      "pubDate": "2026-12-31T23:09:09.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-scotus-mktv/31dc-scotus-mktv-mediumSquareAt3X.jpg",
-      "author": "Adam Liptak",
-      "excerpt": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
-      "source": "NYT"
-    },
-    {
-      "title": "TingTing Liu, Lawyer Under Investigation as Chinese Spy, Asserts Innocence",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/lawyer-chinese-spying-liu-wilmerhale.html",
-      "pubDate": "2026-12-31T23:03:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-spy-lgmh/31dc-spy-lgmh-mediumSquareAt3X.jpg",
-      "author": "Michael S. Schmidt, Adam Goldman and Aric Toler",
-      "excerpt": "“I am not a spy,” she said. The Justice Department has been investigating whether the woman, TingTing Liu, used her position at an American law firm in Beijing to compromise U.S. diplomats with sex.",
-      "source": "NYT"
-    },
-    {
-      "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
-      "link": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
-      "pubDate": "2026-12-31T21:26:24.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-upheaval-01-lkjv/31cli-upheaval-01-lkjv-mediumSquareAt3X.jpg",
-      "author": "David Gelles and Raymond Zhong",
-      "excerpt": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Surprising Reason the World Escaped an Economic Crisis This Year",
-      "link": "https://www.nytimes.com/2026/12/31/opinion/strait-of-hormuz-economy-oil-prices.html",
-      "pubDate": "2026-12-31T06:37:12.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29brew-wzmb/29brew-wzmb-mediumSquareAt3X.jpg",
-      "author": "Gregory Brew",
-      "excerpt": "Resilience in the face of high oil prices was stretched to the limit, and ultimately held.",
-      "source": "NYT"
-    },
-    {
-      "title": "He Moved to Ohio to Die. Then an Odd Thing Happened.",
-      "link": "https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html",
-      "pubDate": "2026-12-30T08:00:09.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/03/nyregion/03met-cancerfriend-update-top-01-gftk/00met-cancerfriend-update-top-01-gftk-mediumSquareAt3X.jpg",
-      "author": "John Leland and Maddie McGarvey",
-      "excerpt": "Brian Cahill had accepted that prostate cancer was going to end his life. Now he’s not so sure about that — or how to handle having a future.",
       "source": "NYT"
     }
   ]
