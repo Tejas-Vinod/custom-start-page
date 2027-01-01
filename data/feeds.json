@@ -824,93 +824,111 @@
   ],
   "nytNews": [
     {
-      "title": "Forecasters Warn of Floods and Tornadoes as Storm Batters Southern California",
-      "link": "https://www.nytimes.com/2027/01/01/weather/southern-california-storms.html",
-      "pubDate": "2027-01-01T16:29:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-california-storm-gzbq/01nat-california-storm-gzbq-mediumSquareAt3X.jpg",
-      "author": "Shawn Hubler, Mitch Smith and Tim Arango",
-      "excerpt": "The region has already been inundated with heavy rains and mudslides this week. Forecasters expect the worst of the storm to last until the afternoon.",
+      "title": "California Storm Photos: See How the Rain and Flooding Have Impacted Travel and Businesses",
+      "link": "https://www.nytimes.com/2026/12/30/weather/california-storm-flooding-photos.html",
+      "pubDate": "2027-01-01T21:50:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30wea-calstorm-visuals-05-bvtm/30wea-calstorm-visuals-05-bvtm-mediumSquareAt3X.jpg",
+      "author": "The New York Times",
+      "excerpt": "People up and down the state are facing days of heavy rain and snow.",
+      "source": "NYT"
+    },
+    {
+      "title": "Box Truck Explosion in NYC Leaves 8 Injured",
+      "link": "https://www.nytimes.com/2027/01/01/nyregion/nyc-truck-explosion-east-village.html",
+      "pubDate": "2027-01-01T21:46:13.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01met-truck-explosion-czhv/01met-truck-explosion-czhv-mediumSquareAt3X.jpg",
+      "author": "Hurubie Meko and Chelsia Rose Marcius",
+      "excerpt": "The explosion, which occurred Friday in the East Village, appears to have been accidental and caused by a propane tank attached to a makeshift stove inside the vehicle, the police said.",
+      "source": "NYT"
+    },
+    {
+      "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
+      "link": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+      "pubDate": "2027-01-01T21:28:26.000Z",
+      "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
+      "author": "Ian Austen",
+      "excerpt": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
       "source": "NYT"
     },
     {
       "title": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
       "link": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
-      "pubDate": "2027-01-01T16:06:53.000Z",
+      "pubDate": "2027-01-01T20:25:15.000Z",
       "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-india-avalanche-4-kbfm/01int-india-avalanche-4-kbfm-mediumSquareAt3X.jpg",
       "author": "Showkat Nanda and Jeremy W. Peters",
       "excerpt": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
       "source": "NYT"
     },
     {
-      "title": "What Should Happen to Prisoners on Death Row? States Diverge Wildly on the Answer.",
-      "link": "https://www.nytimes.com/2027/01/01/magazine/death-row-governors-capital-punishment.html",
-      "pubDate": "2027-01-01T15:49:06.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/10/magazine/10mag-context-PROMO/10mag-context-PROMO-mediumSquareAt3X.jpg",
-      "author": "Pamela Colloff",
-      "excerpt": "Support for capital punishment is falling. And we’re putting more people to death.",
-      "source": "NYT"
-    },
-    {
-      "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
-      "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
-      "pubDate": "2027-01-01T14:29:38.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X-v2.jpg",
-      "author": "Laurel Rosenhall and Tim Arango",
-      "excerpt": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
-      "source": "NYT"
-    },
-    {
-      "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
-      "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
-      "pubDate": "2027-01-01T14:23:49.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Gaza-strikes-01-lmjc/01Gaza-strikes-01-lmjc-mediumSquareAt3X.jpg",
-      "author": "Adam Rasgon and Abu Bakr Bashir",
-      "excerpt": "The death toll was one of the highest since Prime Minister Gadi Eisenkot assumed office last month. The Israeli military said it had carried out attacks targeting militants.",
-      "source": "NYT"
-    },
-    {
       "title": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes",
       "link": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html",
-      "pubDate": "2027-01-01T14:16:10.000Z",
+      "pubDate": "2027-01-01T20:11:27.000Z",
       "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01Iran-talks-lwgj/01Iran-talks-lwgj-mediumSquareAt3X.jpg",
       "author": "Yeganeh Torbati",
       "excerpt": "The Iranian Foreign Ministry said it would meet with officials from Egypt, Pakistan, Qatar, Saudi Arabia and Turkey in Tehran, as President Trump considers renewing attacks after months of stalemate.",
       "source": "NYT"
     },
     {
-      "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
-      "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
-      "pubDate": "2027-01-01T13:48:21.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
-      "author": "Shawn Hubler",
-      "excerpt": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
+      "title": "Diet Pills, Pets and Jet Skis: New U.S. Laws Taking Effect on Jan. 1",
+      "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+      "pubDate": "2027-01-01T18:46:27.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg",
+      "author": "Maia Spoto",
+      "excerpt": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
       "source": "NYT"
     },
     {
-      "title": "Your Anti-Resolutions",
-      "link": "https://www.nytimes.com/2027/01/01/briefing/your-anti-resolutions.html",
-      "pubDate": "2027-01-01T11:05:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01themorning-nl-Lead-tkzl/01themorning-nl-Lead-tkzl-mediumSquareAt3X.jpg",
-      "author": "Lauren Jackson",
-      "excerpt": "What readers are resolving not to do in 2027",
+      "title": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+      "link": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+      "pubDate": "2027-01-01T18:18:52.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00dc-kc-board-pvbh/00dc-kc-board-pvbh-mediumSquareAt3X.jpg",
+      "author": "Elizabeth Williamson",
+      "excerpt": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
       "source": "NYT"
     },
     {
-      "title": "Kevin McCarthy: My Advice to Hakeem Jeffries",
-      "link": "https://www.nytimes.com/2027/01/01/opinion/kevin-mccarthy-advice-hakeem-jeffries.html",
-      "pubDate": "2027-01-01T11:00:25.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02mccarthy-chpg/02mccarthy-chpg-mediumSquareAt3X.jpg",
-      "author": "Kevin McCarthy",
-      "excerpt": "Lasting change is possible with clarity of purpose and cheerful persistence, even during a period of divided government.",
+      "title": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+      "link": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+      "pubDate": "2027-01-01T18:15:09.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-tx-ag-interview-1-plcw/01nat-tx-ag-interview-1-plcw-mediumSquareAt3X.jpg",
+      "author": "J. David Goodman and Lauren McGaughy",
+      "excerpt": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
       "source": "NYT"
     },
     {
-      "title": "How Democrats Form a Lasting Governing Majority",
+      "title": "How Democrats Can Form a Lasting Governing Majority",
       "link": "https://www.nytimes.com/2027/01/01/opinion/democrats-roadmap-majority.html",
-      "pubDate": "2027-01-01T11:00:24.000Z",
+      "pubDate": "2027-01-01T17:29:08.000Z",
       "image": null,
       "author": "Rotimi Adeoye, Sarah Andersen and Stephanie Shen",
       "excerpt": "The editorial board writer Rotimi Adeoye argues lasting power for Democrats lies in economic populism and cultural moderation.",
+      "source": "NYT"
+    },
+    {
+      "title": "Mamdani Ran on Big Promises. How Has He Done So Far?",
+      "link": "https://www.nytimes.com/2027/01/01/nyregion/mamdani-campaign-promises-report-card.html",
+      "pubDate": "2027-01-01T16:54:45.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/mamdani-promises-top-tbgv/mamdani-promises-top-tbgv-mediumSquareAt3X.jpg",
+      "author": "Sally Goldenberg and Dana Rubinstein",
+      "excerpt": "Mayor Zohran Mamdani vowed to make “relentless improvement” in New Yorkers’ lives as mayor. He has made good on some campaign promises but has abandoned others.",
+      "source": "NYT"
+    },
+    {
+      "title": "How One Democrat Overcame Attacks on Transgender Issues",
+      "link": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+      "pubDate": "2027-01-01T16:33:26.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30pol-trans-mcvw/30pol-trans-mcvw-mediumSquareAt3X.jpg",
+      "author": "Lisa Lerer",
+      "excerpt": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
+      "source": "NYT"
+    },
+    {
+      "title": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+      "link": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+      "pubDate": "2027-01-01T13:48:22.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01nat-tornado-trailer-glkw/01nat-tornado-trailer-glkw-mediumSquareAt3X.jpg",
+      "author": "Shawn Hubler",
+      "excerpt": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
       "source": "NYT"
     },
     {
@@ -923,30 +941,21 @@
       "source": "NYT"
     },
     {
-      "title": "Despite U.S. Strike, Many Cubans Doubt Their Leaders Will Give In to Trump",
-      "link": "https://www.nytimes.com/2027/01/01/world/americas/trump-us-strikes-cuba-government.html",
-      "pubDate": "2027-01-01T10:02:06.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01int-cuba-mood-01-pqkb/01int-cuba-mood-01-pqkb-mediumSquareAt3X.jpg",
-      "author": "Annie Correal",
-      "excerpt": "Whether they love or fear it, Cubans do not believe their Communist government is about to collapse. “Cuba doesn’t bow to much of anything,” one said.",
-      "source": "NYT"
-    },
-    {
-      "title": "Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1",
-      "link": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
-      "pubDate": "2027-01-01T10:01:43.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01nat-new-laws-wvtz/01nat-new-laws-wvtz-mediumSquareAt3X.jpg",
-      "author": "Maia Spoto",
-      "excerpt": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
-      "source": "NYT"
-    },
-    {
       "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
       "link": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
       "pubDate": "2027-01-01T10:01:33.000Z",
       "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31DC-Repubs-zbqv/31DC-Repubs-zbqv-mediumSquareAt3X.jpg",
       "author": "Carl Hulse",
       "excerpt": "G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.",
+      "source": "NYT"
+    },
+    {
+      "title": "Applying for Disaster Aid Will Be Easier in 2027",
+      "link": "https://www.nytimes.com/2027/01/01/climate/disaster-aid-applications-fema.html",
+      "pubDate": "2027-01-01T10:01:21.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01cli-disaster-aid-flbp/01cli-disaster-aid-flbp-mediumSquareAt3X.jpg",
+      "author": "Scott Dance",
+      "excerpt": "Congress stopped short of approving any major changes to the Federal Emergency Management Agency. But it did take steps to help disaster survivors access help.",
       "source": "NYT"
     },
     {
@@ -968,30 +977,12 @@
       "source": "NYT"
     },
     {
-      "title": "New Year’s 2027: Celebrations Around the World",
-      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "pubDate": "2027-01-01T08:55:18.000Z",
-      "image": "https://static01.nyt.com/images/2027/01/31/multimedia/31xp-new-years-eve-photos-blwg/31xp-new-years-eve-photos-blwg-mediumSquareAt3X.jpg",
-      "author": "Victor Mather",
-      "excerpt": "See how people across the globe ushered in the new year.",
-      "source": "NYT"
-    },
-    {
-      "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
-      "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-      "pubDate": "2027-01-01T02:39:54.000Z",
-      "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
-      "author": "Tony Romm",
-      "excerpt": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
-      "source": "NYT"
-    },
-    {
-      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-      "pubDate": "2027-01-01T00:21:34.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
-      "author": "Ian Austen",
-      "excerpt": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+      "title": "America Is Souring on Gambling. Democrats Stand to Gain.",
+      "link": "https://www.nytimes.com/2026/12/30/opinion/gambling-backlash-democrats-trump.html",
+      "pubDate": "2026-12-30T20:19:07.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/30/opinion/30Schmitz-first/30Schmitz-first-mediumSquareAt3X.jpg",
+      "author": "Matthew Schmitz",
+      "excerpt": "This should be a Republican issue.",
       "source": "NYT"
     }
   ]
