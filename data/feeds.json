@@ -1,6 +1,51 @@
 {
   "spaceNews": [
     {
+      "title": "January 2027: What’s in the sky this month?",
+      "link": "https://www.astronomy.com/observing/sky-this-month-january-2027/",
+      "pubDate": "2027-01-01T06:01:00.000Z",
+      "image": null,
+      "author": "Martin Ratcliffe",
+      "excerpt": "Mars is gaining size quickly and rises well before midnight, visible along with Jupiter in Leo. These late-night attractions are preceded by Mercury, Saturn, and Neptune. Viewing Mercury is a twilight-only hobby. Saturn is best in the early evening, and binoculars will show Neptune standing nearby. Venus dominates the ",
+      "source": "Astronomy Magazine"
+    },
+    {
+      "title": "The Sky This Week from January 1 to 8: The Quadrantid meteor shower peaks",
+      "link": "https://www.astronomy.com/the-sky-this-week/the-sky-this-week-from-january-1-to-8-2027/",
+      "pubDate": "2027-01-01T06:00:00.000Z",
+      "image": null,
+      "author": "Alison Klesman",
+      "excerpt": "Friday, January 1Mercury reaches superior conjunction at noon EST, rendering the planet invisible for now. Mars is growing larger in the eyepiece as it approaches its best early this year. The Red Planet currently rises around 9:30 P.M. local time in Leo and shines at magnitude –0.1; you’ll find it 14° east of brighter",
+      "source": "Astronomy Magazine"
+    },
+    {
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "pubDate": "2027-01-01T05:05:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&#038;h=1813&#038;fit=clip",
+      "author": "",
+      "excerpt": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional",
+      "source": "NASA"
+    },
+    {
+      "title": "2027 and Still Counting",
+      "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "pubDate": "2027-01-01T05:00:00.000Z",
+      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/2027-and-still-counting/newyears2027_amo_vir_iss_oli_20260306.jpg?w=1440&#038;h=600&#038;fit=clip",
+      "author": "",
+      "excerpt": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "source": "NASA"
+    },
+    {
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "link": "https://www.nasa.gov/news-release/nasa/",
+      "pubDate": "2027-01-01T03:02:03.000Z",
+      "image": "https://www.nasa.gov/wp-content/uploads/2026/09/cropped-nasa-meatball-1.jpg?w=1080",
+      "author": "Jennifer M. Dooren",
+      "excerpt": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and direc",
+      "source": "NASA"
+    },
+    {
       "title": "Space Force Year in Photos",
       "link": "https://www.spaceforce.mil/News/Article-Display/Article/4685011/space-force-year-in-photos/",
       "pubDate": "2026-12-31T18:04:00.000Z",
@@ -91,15 +136,6 @@
       "source": "NASA"
     },
     {
-      "title": "Snowy Chicago",
-      "link": "https://www.nasa.gov/image-article/snowy-chicago/",
-      "pubDate": "2026-12-30T16:33:12.000Z",
-      "image": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0327335orig.jpg?w=2048",
-      "author": "HQ Web Team",
-      "excerpt": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground. Keep up with space station a",
-      "source": "NASA"
-    },
-    {
       "title": "Top 5 of 2026: Commercial Deep Space",
       "link": "https://payloadspace.com/top-5-of-2026-commercial-deep-space/",
       "pubDate": "2026-12-30T13:30:00.000Z",
@@ -107,24 +143,6 @@
       "author": "Victoria Woodburn",
       "excerpt": "This year, several commercial-space players, including rocket builders and satellite manufacturers, decided to try their hands at planetary-science missions. The post Top 5 of 2026: Commercial Deep Space appeared first on Payload.",
       "source": "Payload"
-    },
-    {
-      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
-      "pubDate": "2026-12-30T05:05:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&#038;h=2048&#038;fit=clip",
-      "author": "",
-      "excerpt": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional ",
-      "source": "NASA"
-    },
-    {
-      "title": "Counting Down to 2027: Two",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
-      "pubDate": "2026-12-30T05:00:00.000Z",
-      "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&#038;h=1600&#038;fit=clip",
-      "author": "",
-      "excerpt": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
-      "source": "NASA"
     },
     {
       "title": "Successful spacewalk complete; replacement coolant pump up and running",
@@ -523,24 +541,6 @@
       "source": "New Scientist"
     },
     {
-      "title": "Winning images from Astronomy’s past photo contests",
-      "link": "https://www.astronomy.com/observing/winning-images-from-astronomys-past-photo-contests/",
-      "pubDate": "2026-12-14T19:20:43.000Z",
-      "image": null,
-      "author": "Brooks Mendenhall",
-      "excerpt": "Photography has been linked to astronomy since the art form’s beginnings. British astronomer John Herschel coined the term photography — Greek for “light” and “to write” — and his first photograph captured his father William Herschel’s 40-foot telescope, the instrument used to discover Enceladus. Astronomy magazine’s h",
-      "source": "Astronomy Magazine"
-    },
-    {
-      "title": "Is it possible to see meteors on Mars?",
-      "link": "https://www.astronomy.com/science/is-it-possible-to-see-meteors-on-mars/",
-      "pubDate": "2026-12-14T14:00:00.000Z",
-      "image": null,
-      "author": "Astronomy Staff",
-      "excerpt": "Is it possible to see meteors on Mars, or is the atmosphere too thin? Allan BurgerPassaic, New Jersey We use the term meteor to refer to the effect produced when material from space enters a planet’s atmosphere. Friction between the air and the fast-moving object creates light. If any part of the object survives to imp",
-      "source": "Astronomy Magazine"
-    },
-    {
       "title": "Will Titan be the first place humans dive in the ocean of another world?",
       "link": "https://www.newscientist.com/article/2603699-will-titan-be-the-first-place-humans-dive-in-the-ocean-of-another-world/?utm_campaign=RSS|NSNS&utm_content=space&utm_medium=RSS&utm_source=NSNS",
       "pubDate": "2026-12-14T09:00:00.000Z",
@@ -824,48 +824,120 @@
   ],
   "nytNews": [
     {
-      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
-      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-      "pubDate": "2027-01-01T00:21:33.000Z",
-      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
-      "author": "Ian Austen",
-      "excerpt": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
+      "title": "New Year’s 2027: Celebrations Around the World",
+      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+      "pubDate": "2027-01-01T07:28:07.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/31/multimedia/31xp-new-years-eve-photos-blwg/31xp-new-years-eve-photos-blwg-mediumSquareAt3X.jpg",
+      "author": "Victor Mather",
+      "excerpt": "See how people across the globe ushered in the new year.",
+      "source": "NYT"
+    },
+    {
+      "title": "Who Will Keep Us Out of World War III?",
+      "link": "https://www.nytimes.com/2027/01/01/opinion/war-peace-world-un.html",
+      "pubDate": "2027-01-01T06:52:50.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01myi-lgfq/01myi-lgfq-mediumSquareAt3X.jpg",
+      "author": "Thant Myint-U",
+      "excerpt": "With wars multiplying, the world is sorely in need of a global peacemaker.",
+      "source": "NYT"
+    },
+    {
+      "title": "Louie Pérez, Co-Founder of Los Lobos, Dies at 73",
+      "link": "https://www.nytimes.com/2026/12/31/arts/music/louie-perez-dead.html",
+      "pubDate": "2027-01-01T06:29:32.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-perez/31xp-perez-mediumSquareAt3X.jpg",
+      "author": "Jennifer Sinco Kelleher and Yan Zhuang",
+      "excerpt": "The band, best known for its chart-topping version of the Mexican folk song “La Bamba,” saw decades of success with music that spoke to the Mexican American experience.",
+      "source": "NYT"
+    },
+    {
+      "title": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+      "pubDate": "2027-01-01T06:08:43.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
+      "author": "Emily Badger",
+      "excerpt": "A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday.",
+      "source": "NYT"
+    },
+    {
+      "title": "Australia’s Economy Is Faltering and Fears of Recession Are Growing",
+      "link": "https://www.nytimes.com/2027/01/01/business/australia-economy-recession-real-estate.html",
+      "pubDate": "2027-01-01T05:00:25.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/01/multimedia/Biz-Oz-Economy-01-jkpv/Biz-Oz-Economy-01-jkpv-mediumSquareAt3X.jpg",
+      "author": "Victoria Kim and Adam Ferguson for The New York Times",
+      "excerpt": "Persistent inflation, high interest rates and falling property prices are straining Australian businesses and households, with more pain expected.",
+      "source": "NYT"
+    },
+    {
+      "title": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+      "link": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+      "pubDate": "2027-01-01T03:58:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/21/multimedia/00nat-ca-commutations-hfo-1-gptc/00nat-ca-commutations-hfo-1-gptc-mediumSquareAt3X.jpg",
+      "author": "Laurel Rosenhall and Tim Arango",
+      "excerpt": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
+      "source": "NYT"
+    },
+    {
+      "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+      "pubDate": "2027-01-01T03:51:20.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg",
+      "author": "Erica L. Green and Maxine Joselow",
+      "excerpt": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.",
+      "source": "NYT"
+    },
+    {
+      "title": "Who Are the People Celebrating New Year’s Eve in Times Square?",
+      "link": "https://www.nytimes.com/2026/12/31/nyregion/times-square-new-years-crowds.html",
+      "pubDate": "2027-01-01T03:09:19.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31met-times-square-crowd-1/31met-times-square-crowd-1-mediumSquareAt3X.jpg",
+      "author": "Zane Irwin and Tara Terranova",
+      "excerpt": "Many New Yorkers can’t think of anything worse than being crammed into the crowd watching the ball drop. But those who attend say it’s a thrill.",
       "source": "NYT"
     },
     {
       "title": "California Faces Flooding as Storm Disrupts New Years Plans",
       "link": "https://www.nytimes.com/2026/12/31/weather/california-storm-los-angeles.html",
-      "pubDate": "2027-01-01T00:15:20.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+      "pubDate": "2027-01-01T02:43:21.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31wea-castorm-vid-cover-vltm/31wea-castorm-vid-cover-vltm-mediumSquareAt3X.jpg",
       "author": "Nazaneen Ghaffar, Shawn Hubler and Soumya Karlamangla",
-      "excerpt": "The worst of the rain will fall in Southern California, forecasters said. Hundreds of residents in Los Angeles County were ordered to evacuate.",
+      "excerpt": "The storm has brought heavy rains, mudslides and even a tornado in Southern California, which is expected to bear the brunt of the impact, forecasters said.",
       "source": "NYT"
     },
     {
       "title": "Trump to Raise Tariffs on Canadian Cars, Reigniting Trade War",
       "link": "https://www.nytimes.com/2026/12/31/business/trump-canadian-tariffs-cars.html",
-      "pubDate": "2027-01-01T00:08:35.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00dc-hfo-canada-tariffs-qjvh/00dc-hfo-canada-tariffs-qjvh-mediumSquareAt3X.jpg",
+      "pubDate": "2027-01-01T02:39:53.000Z",
+      "image": "https://static01.nyt.com/images/2025/01/29/multimedia/31DC-HFO-CANADA-TARIFFS-1/31DC-HFO-CANADA-TARIFFS-1-mediumSquareAt3X.jpg",
       "author": "Tony Romm",
       "excerpt": "The move provoked a defiant response from Canada, raising the prospect of another damaging tit-for-tat escalation.",
       "source": "NYT"
     },
     {
-      "title": "Trump’s D.C. Golf Course Wins Approval by Board That His Allies Control",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-      "pubDate": "2026-12-31T23:45:29.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
-      "author": "Emily Badger",
-      "excerpt": "The board met on New Year’s Eve in a rush to advance four of President Trump’s pet projects before Democrats take control of Congress on Sunday.",
+      "title": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
+      "link": "https://www.nytimes.com/2026/12/31/us/politics/trump-republicans-iran-war-divisions.html",
+      "pubDate": "2027-01-01T02:10:06.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31pol-gop-iran-qkvg/31pol-gop-iran-qkvg-mediumSquareAt3X.jpg",
+      "author": "Tim Balk",
+      "excerpt": "The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.",
       "source": "NYT"
     },
     {
-      "title": "New Year’s 2027: Celebrations Around the World",
-      "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
-      "pubDate": "2026-12-31T23:10:45.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31xp-new-years-eve-photos-singapore-00-qzml/31xp-new-years-eve-photos-singapore-00-qzml-mediumSquareAt3X.jpg",
-      "author": "Victor Mather",
-      "excerpt": "See how people across the globe ushered in the new year.",
+      "title": "Newsom Opts California Into Trump’s Federal School Choice Program",
+      "link": "https://www.nytimes.com/2026/12/31/us/newsom-california-trump-school-vouchers.html",
+      "pubDate": "2027-01-01T01:16:35.000Z",
+      "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-newsom-vouchers-qwtk/28nat-newsom-vouchers-qwtk-mediumSquareAt3X.jpg",
+      "author": "Dana Goldstein",
+      "excerpt": "Several other Democratic governors have signed up for the program, which has divided the party. The federal scholarships will allow families to use taxpayer dollars for private schools, among other options.",
+      "source": "NYT"
+    },
+    {
+      "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+      "link": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
+      "pubDate": "2027-01-01T00:21:34.000Z",
+      "image": "https://static01.nyt.com/images/2026/01/01/multimedia/01int-canada-trade-01-lpqh/01int-canada-trade-01-lpqh-mediumSquareAt3X.jpg",
+      "author": "Ian Austen",
+      "excerpt": "Even before President Trump acted, some Canadians said the mere threat of tariffs was hurting business. Some said new ones might end up stalling the auto industry on both sides of the border.",
       "source": "NYT"
     },
     {
@@ -887,102 +959,12 @@
       "source": "NYT"
     },
     {
-      "title": "Trump Chooses E.P.A. Administrator Lee Zeldin as Acting Ambassador to the U.N.",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
-      "pubDate": "2026-12-31T22:59:52.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-zeldin-gwvh/31dc-zeldin-gwvh-mediumSquareAt3X.jpg",
-      "author": "Erica L. Green and Maxine Joselow",
-      "excerpt": "In a social media post, President Trump said that Mr. Zeldin would begin serving immediately in his new role. He will continue to lead the E.P.A.",
-      "source": "NYT"
-    },
-    {
-      "title": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
-      "link": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
-      "pubDate": "2026-12-31T21:46:51.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31nat-rose-parade-pkbh/31nat-rose-parade-pkbh-mediumSquareAt3X.jpg",
-      "author": "Shawn Hubler",
-      "excerpt": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.",
-      "source": "NYT"
-    },
-    {
       "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
       "link": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html",
-      "pubDate": "2026-12-31T21:26:23.000Z",
+      "pubDate": "2026-12-31T21:26:24.000Z",
       "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31cli-upheaval-01-lkjv/31cli-upheaval-01-lkjv-mediumSquareAt3X.jpg",
       "author": "David Gelles and Raymond Zhong",
       "excerpt": "In relentless storms, researchers see a preview of a hotter planet with more extreme weather.",
-      "source": "NYT"
-    },
-    {
-      "title": "Terri White, Theater Stalwart Who Came Back From Homelessness, Has Died",
-      "link": "https://www.nytimes.com/2026/12/31/theater/terri-white-dead.html",
-      "pubDate": "2026-12-31T20:34:16.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/00obit-white-terri-zqwc/00obit-white-terri-zqwc-mediumSquareAt3X.jpg",
-      "author": "Fred Monyak",
-      "excerpt": "With a soulful voice and impeccable phrasing, she could caress a pensive love song at a piano bar or belt a showstopper on Broadway. She was 73.",
-      "source": "NYT"
-    },
-    {
-      "title": "In a Washington Suburb, an End to a War Over Décor",
-      "link": "https://www.nytimes.com/2026/12/31/us/politics/washington-suburb-hoa-dispute.html",
-      "pubDate": "2026-12-31T20:21:55.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/dc-frank-update-2-vhcm/dc-frank-update-2-vhcm-mediumSquareAt3X.jpg",
-      "author": "Elizabeth Williamson",
-      "excerpt": "Frank Capone fought his HOA over bird feeders, holiday lights and parking rules. Six years later he’s out $40,000, but the birds are happy.",
-      "source": "NYT"
-    },
-    {
-      "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
-      "link": "https://www.nytimes.com/2026/12/31/us/organ-transplants-tourism-foreign.html",
-      "pubDate": "2026-12-31T18:51:15.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31INV-transplants-foreign-02/31INV-transplants-foreign-02-mediumSquareAt3X.jpg",
-      "author": "Brian M. Rosenthal",
-      "excerpt": "Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.",
-      "source": "NYT"
-    },
-    {
-      "title": "Netanyahu Refuses to Leave Israeli Prime Minister’s Home, Forcing Eisenkot to Stay at a Hotel",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/netanyahu-prime-minister-apartment-eisenkot.html",
-      "pubDate": "2026-12-31T18:14:49.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31int-Israel-Residence-01-cwzt/31int-Israel-Residence-01-cwzt-mediumSquareAt3X.jpg",
-      "author": "David M. Halbfinger and Johnatan Reiss",
-      "excerpt": "Benjamin Netanyahu has refused to move out of the apartment where he lived as prime minister and make way for his successor, Gadi Eisenkot.",
-      "source": "NYT"
-    },
-    {
-      "title": "The Times’s Unofficial Superlatives for 2026: Longest Article, Most-Watched TikTok and More",
-      "link": "https://www.nytimes.com/2026/12/31/insider/2026-story-superlatives.html",
-      "pubDate": "2026-12-31T18:08:02.000Z",
-      "image": null,
-      "author": "The New York Times Trust Team",
-      "excerpt": "Longest article. Trickiest Connections game. Busiest live news day. We look back at stories that shaped the year.",
-      "source": "NYT"
-    },
-    {
-      "title": "‘An Imaginary Future Where I Am Not’: A.L.S. Strikes a Young Mother",
-      "link": "https://www.nytimes.com/2026/12/31/well/an-imaginary-future-where-i-am-not-als-strikes-a-young-mother.html",
-      "pubDate": "2026-12-31T15:09:02.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/16/multimedia/00ALS-EVAN-newedit-01-fwlc/00ALS-EVAN-newedit-01-fwlc-mediumSquareAt3X.jpg",
-      "author": "Pam Belluck and Sarah Rice",
-      "excerpt": "Evan Campa has lost most of her ability to walk, speak and eat. But she does everything she can to be there for her children.",
-      "source": "NYT"
-    },
-    {
-      "title": "Nearly 400 Readers Told Us Their Silliest New Year’s Resolutions. These Are Our Favorites.",
-      "link": "https://www.nytimes.com/2026/12/31/opinion/new-years-resolutions.html",
-      "pubDate": "2026-12-31T14:56:26.000Z",
-      "image": null,
-      "author": "Nadja Spiegelman and Bruno Zocca",
-      "excerpt": "We asked for your silliest, most achievable New Year’s resolutions. 400 people wrote in.",
-      "source": "NYT"
-    },
-    {
-      "title": "What Are You Doing New Year’s Eve?",
-      "link": "https://www.nytimes.com/2026/12/31/nyregion/new-years-eve-activities-nyc.html",
-      "pubDate": "2026-12-31T10:01:30.000Z",
-      "image": "https://static01.nyt.com/images/2026/12/25/multimedia/31nytoday-25cul-nyc-nye-roundup-balldrop-pbmv-copy/31nytoday-25cul-nyc-nye-roundup-balldrop-pbmv-copy-mediumSquareAt3X.jpg",
-      "author": "Ed Shanahan",
-      "excerpt": "Here’s what to know about different ways to celebrate tonight, from a roller rink in Bushwick to an overnight run in Central Park — not to mention the ball drop in Times Square.",
       "source": "NYT"
     },
     {
@@ -995,12 +977,12 @@
       "source": "NYT"
     },
     {
-      "title": "Don’t Tread on Frank: How One Man’s Yard Became a Battlefield",
-      "link": "https://www.nytimes.com/2025/11/19/us/politics/hoa-politics.html",
-      "pubDate": "2025-11-19T10:00:55.000Z",
-      "image": "https://static01.nyt.com/images/2025/11/06/us/politics/dc-hoa-1/dc-hoa-1-mediumSquareAt3X.jpg",
-      "author": "Elizabeth Williamson",
-      "excerpt": "The clash is about strong personalities, an exacting homeowners’ association and a partisan divide that has reached the hyperlocal level.",
+      "title": "He Moved to Ohio to Die. Then an Odd Thing Happened.",
+      "link": "https://www.nytimes.com/2026/12/30/nyregion/prostate-cancer-diagnosis-brian-cahill.html",
+      "pubDate": "2026-12-30T08:00:09.000Z",
+      "image": "https://static01.nyt.com/images/2027/01/03/nyregion/03met-cancerfriend-update-top-01-gftk/00met-cancerfriend-update-top-01-gftk-mediumSquareAt3X.jpg",
+      "author": "John Leland and Maddie McGarvey",
+      "excerpt": "Brian Cahill had accepted that prostate cancer was going to end his life. Now he’s not so sure about that — or how to handle having a future.",
       "source": "NYT"
     }
   ]
